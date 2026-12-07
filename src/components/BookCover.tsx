@@ -18,7 +18,6 @@ export function BookCover({ title, src, eager = false }: BookCoverProps) {
           alt={`《${title}》封面`}
           loading={eager ? 'eager' : 'lazy'}
           decoding="async"
-          referrerPolicy="no-referrer"
           onError={() => setFailedSrc(src)}
         />
       ) : (

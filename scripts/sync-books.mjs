@@ -1,6 +1,6 @@
 import { execFileSync } from 'node:child_process';
-import { mkdirSync, writeFileSync } from 'node:fs';
-import { dirname, resolve } from 'node:path';
+import { existsSync, mkdirSync, readdirSync, writeFileSync } from 'node:fs';
+import { dirname, extname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const SOURCE = {
@@ -9,8 +9,11 @@ const SOURCE = {
   viewId: 'vewW3bUOVg',
 };
 const PAGE_SIZE = 200;
-const FIELDS = ['书名', '作者', '豆瓣链接', '豆瓣评分', '封面链接', '分类', '阅读状态', '收藏状态'];
+const FIELDS = ['书名', '作者', '豆瓣链接', '豆瓣评分', '分类', '阅读状态', '收藏状态'];
+const COVER_EXTENSIONS = new Set(['.jpg', '.jpeg', '.png', '.webp']);
+const COVER_OVERRIDES = new Map([['你的误区.webp', 'reczz28dMtj1kZcH']]);
 const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+const coversDirectory = resolve(projectRoot, 'public/covers');
 const outputPath = resolve(projectRoot, 'public/data/books.json');
 
 function readPage(offset) {
@@ -111,12 +114,17 @@ function selectValues(value) {
   return [...new Set(value.map(text).filter(Boolean))];
 }
 
+function normalizeTitle(value) {
+  return (text(value) ?? '')
+    .normalize('NFKC')
+    .toLocaleLowerCase('zh-CN')
+    .replace(/[^\p{L}\p{N}]/gu, '');
+}
+
 function normalizeBook({ id, record }) {
   const recordId = text(id);
   if (!recordId) return null;
 
-  const coverCandidate = httpUrl(record['封面链接']);
-  const cover = coverCandidate?.includes('book-default-lpic.gif') ? null : coverCandidate;
   const readingStatus = selectValues(record['阅读状态']);
   const collectionStatus = selectValues(record['收藏状态']);
 
@@ -125,12 +133,80 @@ function normalizeBook({ id, record }) {
     title: text(record['书名']) ?? '未命名书籍',
     author: text(record['作者']),
     categories: selectValues(record['分类']),
-    cover,
+    cover: null,
     rating: text(record['豆瓣评分']),
     doubanUrl: httpUrl(record['豆瓣链接']),
     readingStatus: readingStatus[0] ?? null,
     collectionStatus: collectionStatus[0] ?? null,
   };
+}
+
+function listCoverFiles() {
+  if (!existsSync(coversDirectory)) return [];
+  return readdirSync(coversDirectory, { withFileTypes: true })
+    .filter((entry) => entry.isFile() && COVER_EXTENSIONS.has(extname(entry.name).toLocaleLowerCase()))
+    .map((entry) => entry.name)
+    .sort((a, b) => a.localeCompare(b, 'zh-CN'));
+}
+
+function findCoverCandidates(fileName, books) {
+  const overrideId = COVER_OVERRIDES.get(fileName);
+  if (overrideId) return books.filter((book) => book.id === overrideId);
+
+  const extension = extname(fileName);
+  const baseName = fileName.slice(0, -extension.length);
+  const idMatch = books.filter((book) => book.id === baseName);
+  if (idMatch.length > 0) return idMatch;
+
+  const fileKey = normalizeTitle(baseName);
+  if (!fileKey) return [];
+
+  const exactMatches = books.filter((book) => normalizeTitle(book.title) === fileKey);
+  if (exactMatches.length > 0) return exactMatches;
+  return books.filter((book) => normalizeTitle(book.title).startsWith(fileKey));
+}
+
+function assignLocalCovers(books) {
+  const files = listCoverFiles();
+  const proposed = [];
+  const issues = [];
+
+  for (const fileName of files) {
+    const candidates = findCoverCandidates(fileName, books);
+    if (candidates.length === 0) {
+      issues.push({ fileName, reason: '没有找到对应书名' });
+    } else if (candidates.length > 1) {
+      issues.push({
+        fileName,
+        reason: `匹配到多条同名记录：${candidates.map((book) => `${book.title} (${book.id})`).join('、')}`,
+      });
+    } else {
+      proposed.push({ fileName, book: candidates[0] });
+    }
+  }
+
+  const filesByBook = new Map();
+  for (const item of proposed) {
+    const items = filesByBook.get(item.book.id) ?? [];
+    items.push(item);
+    filesByBook.set(item.book.id, items);
+  }
+
+  const matched = [];
+  for (const items of filesByBook.values()) {
+    if (items.length > 1) {
+      for (const item of items) {
+        issues.push({ fileName: item.fileName, reason: `《${item.book.title}》对应了多张封面，请只保留一张` });
+      }
+      continue;
+    }
+
+    const { book, fileName } = items[0];
+    book.cover = `covers/${encodeURIComponent(fileName)}`;
+    matched.push({ fileName, title: book.title });
+  }
+
+  return { matched, issues, fileCount: files.length };
 }
 
 try {
@@ -149,6 +225,7 @@ try {
     books.push(book);
   }
 
+  const coverReport = assignLocalCovers(books);
   const output = {
     generatedAt: new Date().toISOString(),
     total: books.length,
@@ -158,10 +235,17 @@ try {
   mkdirSync(dirname(outputPath), { recursive: true });
   writeFileSync(outputPath, `${JSON.stringify(output, null, 2)}\n`, 'utf8');
 
-  const remoteCovers = books.filter((book) => book.cover !== null).length;
   console.log(`已读取飞书记录：${rows.length} 条`);
   console.log(`已生成书籍数据：${books.length} 条，跳过无效或重复记录：${skipped} 条`);
-  console.log(`远程封面：${remoteCovers} 条；无有效封面：${books.length - remoteCovers} 条`);
+  console.log(
+    `本地封面：${coverReport.matched.length}/${coverReport.fileCount} 张；无封面书籍：${books.filter((book) => book.cover === null).length} 条`,
+  );
+  for (const match of coverReport.matched) {
+    console.log(`  ✓ ${match.fileName} -> ${match.title}`);
+  }
+  for (const issue of coverReport.issues) {
+    console.warn(`  ! ${issue.fileName}：${issue.reason}`);
+  }
   console.log(`输出文件：${outputPath}`);
 } catch (error) {
   console.error(`同步失败：${error instanceof Error ? error.message : String(error)}`);

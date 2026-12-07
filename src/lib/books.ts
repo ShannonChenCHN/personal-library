@@ -25,6 +25,12 @@ function toHttpUrl(value: unknown): string | null {
   }
 }
 
+function toCoverPath(value: unknown): string | null {
+  const text = toText(value);
+  if (!text || !/^covers\/[^/\\]+$/.test(text) || text.includes('..')) return null;
+  return text;
+}
+
 function toCategories(value: unknown): string[] {
   const values = Array.isArray(value) ? value : [value];
   return [...new Set(values.map(toText).filter((item): item is string => item !== null))];
@@ -45,7 +51,7 @@ export function normalizeBook(value: RawBook): Book | null {
     title: toText(value.title) ?? '未命名书籍',
     author: toText(value.author),
     categories: toCategories(value.categories),
-    cover: toHttpUrl(value.cover),
+    cover: toCoverPath(value.cover),
     rating: toRating(value.rating),
     doubanUrl: toHttpUrl(value.doubanUrl),
     readingStatus: toText(value.readingStatus),

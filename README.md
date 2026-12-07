@@ -9,7 +9,7 @@
 - 按现有分类筛选，支持与搜索组合使用
 - 书籍详情弹层、阅读状态和豆瓣链接
 - 桌面端与移动端响应式布局
-- 封面缺失或远程图片加载失败时自动显示占位封面
+- 使用仓库中的本地封面，缺失或加载失败时自动显示占位封面
 - 数据加载失败重试、无结果状态和分批加载
 
 网站只读展示，不提供书籍新增、编辑或删除功能。
@@ -18,6 +18,7 @@
 
 ```text
 .
+├── public/covers/               # 自己维护的本地书籍封面
 ├── public/data/books.json       # 从飞书同步的公开书籍数据
 ├── scripts/sync-books.mjs       # 本地飞书同步脚本
 ├── src/
@@ -66,34 +67,35 @@ lark-cli auth login
 npm run sync:books
 ```
 
-脚本会分页读取全部记录，并覆盖生成 `public/data/books.json`。输出包含记录总数、远程封面数量和空封面数量。脚本只读飞书，不会修改表格。
+脚本会分页读取全部记录，扫描 `public/covers/` 中的本地图片，并覆盖生成 `public/data/books.json`。输出包含记录总数、封面匹配结果和空封面数量。脚本只读飞书，不会修改表格，也不会请求第三方封面链接。
 
-数据更新后，在本地检查页面，再将 `public/data/books.json` 的变更提交并推送到 `main` 分支，即可触发网站重新部署。
+数据更新后，在本地检查页面，再将 `public/data/books.json` 和 `public/covers/` 的变更提交并推送到 `main` 分支，即可触发网站重新部署。
 
 ### 字段映射
 
-| 飞书字段 | JSON 字段 | 说明 |
+| 数据来源 | JSON 字段 | 说明 |
 | --- | --- | --- |
 | 系统 `record_id` | `id` | 稳定唯一标识 |
 | 书名 | `title` | 空值兜底为“未命名书籍” |
 | 作者 | `author` | 空值显示“作者不详” |
 | 分类 | `categories` | 字符串数组，支持多分类 |
-| 封面链接 | `cover` | 提取原始 HTTP/HTTPS 远程 URL |
+| 本地封面文件 | `cover` | `covers/` 下的 URL 编码相对路径 |
 | 豆瓣评分 | `rating` | 保留原始字符串和一位小数 |
 | 豆瓣链接 | `doubanUrl` | 详情页安全外链 |
 | 阅读状态 | `readingStatus` | 详情展示，不影响默认展示范围 |
 | 收藏状态 | `collectionStatus` | 非空时在详情展示 |
 
-飞书“封面”附件列目前为空，未纳入同步。纯 URL 和 `[url](url)` Markdown 链接均可解析。豆瓣通用默认图 `book-default-lpic.gif` 会按无封面处理。
+飞书“封面”附件和“封面链接”字段不再用于网站封面。同步脚本按以下优先级匹配 `public/covers/` 顶层文件：封面覆盖设置、记录 ID、规范化书名完全匹配、唯一书名前缀匹配。匹配时会忽略标点、空格和全半角差异；同名多条记录或一本书对应多张图片时不会自动选择，而会在终端列出待确认项。
 
-## 远程封面策略
+## 本地封面策略
 
-当前版本**不下载、不代理、不缓存封面**，直接试用飞书中保存的豆瓣、微信读书等远程图片 URL：
+网站只展示自己存放在 `public/covers/` 中的图片，不再加载豆瓣、微信读书等第三方封面 URL：
 
-- 图片使用 `loading="lazy"` 和 `decoding="async"`，避免首屏同时请求全部封面。
-- 使用 `referrerPolicy="no-referrer"`，降低第三方防盗链影响。
-- 图片为空、失效或加载失败时，自动替换为带书名的本地占位封面。
-- 第三方 CDN 的可用性和加载速度不受本站控制；如果后续大量图片失效，可考虑在同步阶段增加本地缓存。
+- 支持 JPG、JPEG、PNG 和 WebP，文件名推荐使用完整书名，例如 `观念的水位.webp`。
+- 主书名是完整书名前缀时可以自动匹配，例如 `八次危机.webp` 可匹配带副标题的书籍。
+- 同名书籍可使用 `<record_id>.webp` 精确指定，避免歧义。
+- 图片使用 `loading="lazy"` 和 `decoding="async"`，为空或加载失败时显示带书名的占位封面。
+- 新增图片后运行 `npm run sync:books`，检查终端输出的逐项匹配结果。
 
 ## 测试与构建
 
@@ -111,7 +113,7 @@ npm run preview
 
 仓库已包含 `.github/workflows/deploy.yml`，推送到 `main` 分支时自动测试、构建和部署。
 
-1. 将完整项目（包括 `public/data/books.json`）推送到 GitHub 仓库。
+1. 将完整项目（包括 `public/data/books.json` 和 `public/covers/`）推送到 GitHub 仓库。
 2. 打开仓库 **Settings → Pages**。
 3. 在 **Build and deployment → Source** 中选择 **GitHub Actions**。
 4. 打开 **Actions**，等待 `Deploy to GitHub Pages` 工作流完成。
@@ -133,7 +135,7 @@ Vite 使用相对资源路径（`base: './'`），适用于 `<用户名>.github.
 
 ### 部分封面无法显示
 
-远程图片可能失效或被第三方 CDN 限制。页面会自动显示占位封面，不影响搜索、分类和详情功能。重新同步只能更新 URL，无法修复源站本身不可用的图片。
+确认图片位于 `public/covers/` 顶层目录且扩展名为 JPG、JPEG、PNG 或 WebP，再运行 `npm run sync:books` 查看匹配结果。同名多条记录不会自动选择，可改用 `<record_id>.webp` 精确指定。图片为空或读取失败时，页面会显示占位封面，不影响搜索、分类和详情功能。
 
 ## 数据与凭证安全
 

@@ -15,7 +15,7 @@ function makeBook(overrides: Partial<Book> = {}): Book {
     title: 'How Finance Works',
     author: 'Mihir A. Desai',
     categories: ['政治·经济·金融'],
-    cover: 'https://img3.doubanio.com/cover.webp',
+    cover: 'covers/how-finance-works.webp',
     rating: '9.8',
     doubanUrl: 'https://book.douban.com/subject/32391694/',
     readingStatus: '想读(P2)',
@@ -96,6 +96,13 @@ describe('normalizeBook', () => {
       readingStatus: null,
       collectionStatus: null,
     });
+  });
+
+  it('仅接受 covers 目录中的本地封面路径', () => {
+    const localPath = 'covers/%E8%A7%82%E5%BF%B5%E7%9A%84%E6%B0%B4%E4%BD%8D.webp';
+    expect(normalizeBook({ id: 'local', cover: localPath })?.cover).toBe(localPath);
+    expect(normalizeBook({ id: 'remote', cover: 'https://img3.doubanio.com/cover.webp' })?.cover).toBeNull();
+    expect(normalizeBook({ id: 'traversal', cover: 'covers/../secret.webp' })?.cover).toBeNull();
   });
 
   it('拒绝缺少 ID 的记录', () => {
