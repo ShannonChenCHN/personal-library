@@ -1,10 +1,14 @@
 import { describe, expect, it } from 'vitest';
 import {
   ALL_CATEGORIES,
+  ALL_RATINGS,
   filterBooks,
   getCategoryOptions,
+  getRatingTier,
+  getRatingTierOptions,
   normalizeBook,
   normalizeLibrary,
+  parseRating,
   UNCATEGORIZED,
 } from './books';
 import type { Book } from '../types';
@@ -71,6 +75,81 @@ describe('getCategoryOptions', () => {
     expect(options.find((option) => option.value === '教育')?.count).toBe(1);
     expect(options.find((option) => option.value === '英语·雅思')?.count).toBe(1);
     expect(new Set(options.map((option) => option.value)).size).toBe(options.length);
+  });
+});
+
+describe('parseRating', () => {
+  it('接受 0 到 10 之间的数字', () => {
+    expect(parseRating('9.2')).toBe(9.2);
+    expect(parseRating(' 7 ')).toBe(7);
+    expect(parseRating('10')).toBe(10);
+  });
+
+  it('拒绝空值与非法值', () => {
+    expect(parseRating(null)).toBeNull();
+    expect(parseRating('')).toBeNull();
+    expect(parseRating('暂无')).toBeNull();
+    expect(parseRating('11')).toBeNull();
+    expect(parseRating('0')).toBeNull();
+  });
+});
+
+describe('getRatingTier', () => {
+  it('按半开区间划分档位', () => {
+    expect(getRatingTier('9.0')).toBe('top');
+    expect(getRatingTier('8.9')).toBe('great');
+    expect(getRatingTier('8.5')).toBe('great');
+    expect(getRatingTier('8.4')).toBe('good');
+    expect(getRatingTier('8.0')).toBe('good');
+    expect(getRatingTier('7.9')).toBe('fair');
+    expect(getRatingTier('7.0')).toBe('fair');
+    expect(getRatingTier('6.9')).toBe('low');
+    expect(getRatingTier(null)).toBeNull();
+  });
+});
+
+describe('getRatingTierOptions', () => {
+  it('统计各档数量并按档位顺序返回', () => {
+    const options = getRatingTierOptions([
+      makeBook({ id: 'a', rating: '9.2' }),
+      makeBook({ id: 'b', rating: '9.0' }),
+      makeBook({ id: 'c', rating: '8.5' }),
+      makeBook({ id: 'd', rating: '7.5' }),
+      makeBook({ id: 'e', rating: null }),
+    ]);
+
+    expect(options.map((option) => [option.value, option.count])).toEqual([
+      ['top', 2],
+      ['great', 1],
+      ['good', 0],
+      ['fair', 1],
+      ['low', 0],
+    ]);
+  });
+});
+
+describe('filterBooks 评分档位', () => {
+  const tieredBooks = [
+    makeBook({ id: 'top', title: '高分书', rating: '9.4' }),
+    makeBook({ id: 'great', title: '次高分书', rating: '8.6' }),
+    makeBook({ id: 'low', title: '低分书', rating: '6.2' }),
+    makeBook({ id: 'none', title: '无评分书', rating: null }),
+  ];
+
+  it('按评分档筛选并排除无评分书籍', () => {
+    expect(filterBooks(tieredBooks, '', ALL_CATEGORIES, 'great').map((book) => book.id)).toEqual(['great']);
+    expect(filterBooks(tieredBooks, '', ALL_CATEGORIES, 'low').map((book) => book.id)).toEqual(['low']);
+    expect(filterBooks(tieredBooks, '', ALL_CATEGORIES, 'good')).toEqual([]);
+  });
+
+  it('与关键词条件叠加', () => {
+    expect(filterBooks(tieredBooks, '次高分', ALL_CATEGORIES, 'great').map((book) => book.id)).toEqual(['great']);
+    expect(filterBooks(tieredBooks, '次高分', ALL_CATEGORIES, 'top')).toEqual([]);
+  });
+
+  it('默认不限制评分档位', () => {
+    expect(filterBooks(tieredBooks, '', ALL_CATEGORIES, ALL_RATINGS)).toHaveLength(4);
+    expect(filterBooks(tieredBooks, '', ALL_CATEGORIES)).toHaveLength(4);
   });
 });
 

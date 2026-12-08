@@ -1,7 +1,23 @@
-import type { Book, CategoryOption, RawBook } from '../types';
+import type { Book, CategoryOption, RawBook, RatingTierId, RatingTierOption } from '../types';
 
 export const ALL_CATEGORIES = '';
 export const UNCATEGORIZED = '__uncategorized__';
+export const ALL_RATINGS = '';
+
+interface RatingTierDefinition {
+  id: RatingTierId;
+  label: string;
+  min: number;
+}
+
+// 按分数从高到低排列，采用「含下界、不含上界」的半开区间，保证 9.0 等边界值只命中一个档位
+export const RATING_TIERS: RatingTierDefinition[] = [
+  { id: 'top', label: '9.0 分及以上', min: 9 },
+  { id: 'great', label: '8.5–8.9 分', min: 8.5 },
+  { id: 'good', label: '8.0–8.4 分', min: 8 },
+  { id: 'fair', label: '7.0–7.9 分', min: 7 },
+  { id: 'low', label: '7.0 分以下', min: -Infinity },
+];
 
 function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === 'object' && value !== null && !Array.isArray(value);
@@ -82,15 +98,45 @@ export function normalizeSearchText(value: string): string {
   return value.normalize('NFKC').trim().toLocaleLowerCase('zh-CN');
 }
 
-export function filterBooks(books: Book[], query: string, category: string): Book[] {
+export function parseRating(value: string | null): number | null {
+  if (!value) return null;
+  const rating = Number(value.trim());
+  if (!Number.isFinite(rating)) return null;
+  return rating > 0 && rating <= 10 ? rating : null;
+}
+
+export function getRatingTier(rating: string | null): RatingTierId | null {
+  const value = parseRating(rating);
+  if (value === null) return null;
+  return RATING_TIERS.find((tier) => value >= tier.min)?.id ?? null;
+}
+
+export function getRatingTierOptions(books: Book[]): RatingTierOption[] {
+  const counts = new Map<RatingTierId, number>();
+
+  for (const book of books) {
+    const tier = getRatingTier(book.rating);
+    if (tier) counts.set(tier, (counts.get(tier) ?? 0) + 1);
+  }
+
+  return RATING_TIERS.map(({ id, label }) => ({ value: id, label, count: counts.get(id) ?? 0 }));
+}
+
+export function filterBooks(
+  books: Book[],
+  query: string,
+  category: string,
+  ratingTier: RatingTierId | typeof ALL_RATINGS = ALL_RATINGS,
+): Book[] {
   const keyword = normalizeSearchText(query);
 
   return books.filter((book) => {
     const categoryMatches =
       category === ALL_CATEGORIES ||
       (category === UNCATEGORIZED ? book.categories.length === 0 : book.categories.includes(category));
+    const ratingMatches = ratingTier === ALL_RATINGS || getRatingTier(book.rating) === ratingTier;
 
-    if (!categoryMatches) return false;
+    if (!categoryMatches || !ratingMatches) return false;
     if (!keyword) return true;
 
     const searchable = [book.title, book.author ?? '', ...book.categories].join(' ');

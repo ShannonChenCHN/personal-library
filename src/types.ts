@@ -35,3 +35,11 @@ export interface CategoryOption {
   label: string;
   count: number;
 }
+
+export type RatingTierId = 'top' | 'great' | 'good' | 'fair' | 'low';
+
+export interface RatingTierOption {
+  value: RatingTierId;
+  label: string;
+  count: number;
+}

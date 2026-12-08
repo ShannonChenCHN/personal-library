@@ -3,12 +3,14 @@ import { BookCard } from './components/BookCard';
 import { BookDetail } from './components/BookDetail';
 import {
   ALL_CATEGORIES,
+  ALL_RATINGS,
   filterBooks,
   getCategoryOptions,
+  getRatingTierOptions,
   normalizeLibrary,
   UNCATEGORIZED,
 } from './lib/books';
-import type { Book } from './types';
+import type { Book, RatingTierId } from './types';
 
 const PAGE_SIZE = 60;
 type LoadStatus = 'loading' | 'ready' | 'error';
@@ -19,6 +21,7 @@ export default function App() {
   const [reloadKey, setReloadKey] = useState(0);
   const [query, setQuery] = useState('');
   const [category, setCategory] = useState(ALL_CATEGORIES);
+  const [ratingTier, setRatingTier] = useState<RatingTierId | typeof ALL_RATINGS>(ALL_RATINGS);
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
   const [selectedId, setSelectedId] = useState<string | null>(null);
 
@@ -49,12 +52,17 @@ export default function App() {
     };
   }, [reloadKey]);
 
-  const filteredBooks = useMemo(() => filterBooks(books, query, category), [books, query, category]);
+  const filteredBooks = useMemo(
+    () => filterBooks(books, query, category, ratingTier),
+    [books, query, category, ratingTier],
+  );
   const categoryOptions = useMemo(() => getCategoryOptions(books), [books]);
+  const ratingTierOptions = useMemo(() => getRatingTierOptions(books), [books]);
   const visibleBooks = filteredBooks.slice(0, visibleCount);
   const selectedBook = selectedId ? books.find((book) => book.id === selectedId) : undefined;
   const hasUncategorized = books.some((book) => book.categories.length === 0);
-  const hasFilters = Boolean(query.trim()) || category !== ALL_CATEGORIES;
+  const hasFilters =
+    Boolean(query.trim()) || category !== ALL_CATEGORIES || ratingTier !== ALL_RATINGS;
   const remaining = Math.max(filteredBooks.length - visibleBooks.length, 0);
 
   function updateQuery(value: string) {
@@ -67,9 +75,15 @@ export default function App() {
     setVisibleCount(PAGE_SIZE);
   }
 
+  function updateRatingTier(value: RatingTierId | typeof ALL_RATINGS) {
+    setRatingTier(value);
+    setVisibleCount(PAGE_SIZE);
+  }
+
   function clearFilters() {
     setQuery('');
     setCategory(ALL_CATEGORIES);
+    setRatingTier(ALL_RATINGS);
     setVisibleCount(PAGE_SIZE);
   }
 
@@ -109,6 +123,21 @@ export default function App() {
                 </option>
               ))}
               {hasUncategorized && <option value={UNCATEGORIZED}>未分类</option>}
+            </select>
+          </label>
+          <label className="rating-field">
+            <span className="sr-only">按豆瓣评分档位筛选</span>
+            <select
+              value={ratingTier}
+              onChange={(event) => updateRatingTier(event.target.value as RatingTierId | typeof ALL_RATINGS)}
+              disabled={status !== 'ready'}
+            >
+              <option value={ALL_RATINGS}>全部评分</option>
+              {ratingTierOptions.map((option) => (
+                <option key={option.value} value={option.value}>
+                  {option.label}（{option.count}）
+                </option>
+              ))}
             </select>
           </label>
         </div>

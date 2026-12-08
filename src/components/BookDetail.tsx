@@ -1,6 +1,8 @@
 import { useEffect, useRef } from 'react';
 import type { Book } from '../types';
+import { parseRating } from '../lib/books';
 import { BookCover } from './BookCover';
+import { RatingStars } from './RatingStars';
 
 interface BookDetailProps {
   book: Book;
@@ -9,7 +11,7 @@ interface BookDetailProps {
 
 export function BookDetail({ book, onClose }: BookDetailProps) {
   const dialogRef = useRef<HTMLDialogElement>(null);
-  const ratingText = book.rating ? `豆瓣评分 ${book.rating}` : '暂无豆瓣评分';
+  const rating = parseRating(book.rating);
 
   useEffect(() => {
     const dialog = dialogRef.current;
@@ -49,19 +51,32 @@ export function BookDetail({ book, onClose }: BookDetailProps) {
           <p className="book-dialog__eyebrow">BOOK DETAILS</p>
           <h2 id="book-dialog-title">{book.title}</h2>
           <p className="book-dialog__author">{book.author ?? '作者不详'}</p>
-          {book.doubanUrl ? (
-            <a
-              className="book-dialog__rating book-dialog__rating--link"
-              href={book.doubanUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              title="在豆瓣查看"
-            >
-              <img className="brand-icon" src="icons/douban.png" alt="" width="16" height="16" />
-              <span>{ratingText}</span>
-            </a>
+          {rating !== null ? (
+            <div className="book-dialog__rating">
+              {book.doubanUrl ? (
+                <a
+                  className="book-dialog__rating-source book-dialog__rating-source--link"
+                  href={book.doubanUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  title="在豆瓣查看"
+                >
+                  <img className="brand-icon" src="icons/douban.png" alt="" width="16" height="16" />
+                  <span>豆瓣评分</span>
+                </a>
+              ) : (
+                <span className="book-dialog__rating-source">
+                  <img className="brand-icon" src="icons/douban.png" alt="" width="16" height="16" />
+                  <span>豆瓣评分</span>
+                </span>
+              )}
+              <div className="book-dialog__rating-score">
+                <RatingStars rating={rating} />
+                <strong>{book.rating}</strong>
+              </div>
+            </div>
           ) : (
-            <p className="book-dialog__rating">{ratingText}</p>
+            <p className="book-dialog__rating-empty">暂无豆瓣评分</p>
           )}
 
           {book.categories.length > 0 && (
