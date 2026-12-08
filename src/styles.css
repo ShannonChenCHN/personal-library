@@ -411,9 +411,25 @@ select:disabled {
 }
 
 .book-dialog__rating {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: fit-content;
   margin: 10px 0 0;
   color: #8a8a82;
   font-size: 12px;
+  text-decoration: none;
+}
+
+.book-dialog__rating--link:hover {
+  color: #007722;
+}
+
+.brand-icon {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 3px;
 }
 
 .detail-tags {
@@ -465,7 +481,9 @@ select:disabled {
 }
 
 .detail-link {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   padding-bottom: 4px;
   border-bottom: 1px solid #a9ada2;
   color: #61695b;

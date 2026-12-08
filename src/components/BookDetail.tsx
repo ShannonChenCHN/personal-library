@@ -9,6 +9,7 @@ interface BookDetailProps {
 
 export function BookDetail({ book, onClose }: BookDetailProps) {
   const dialogRef = useRef<HTMLDialogElement>(null);
+  const ratingText = book.rating ? `豆瓣评分 ${book.rating}` : '暂无豆瓣评分';
 
   useEffect(() => {
     const dialog = dialogRef.current;
@@ -48,7 +49,20 @@ export function BookDetail({ book, onClose }: BookDetailProps) {
           <p className="book-dialog__eyebrow">BOOK DETAILS</p>
           <h2 id="book-dialog-title">{book.title}</h2>
           <p className="book-dialog__author">{book.author ?? '作者不详'}</p>
-          <p className="book-dialog__rating">{book.rating ? `豆瓣评分 ${book.rating}` : '暂无豆瓣评分'}</p>
+          {book.doubanUrl ? (
+            <a
+              className="book-dialog__rating book-dialog__rating--link"
+              href={book.doubanUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              title="在豆瓣查看"
+            >
+              <img className="brand-icon" src="icons/douban.png" alt="" width="16" height="16" />
+              <span>{ratingText}</span>
+            </a>
+          ) : (
+            <p className="book-dialog__rating">{ratingText}</p>
+          )}
 
           {book.categories.length > 0 && (
             <ul className="detail-tags" aria-label="书籍分类">
@@ -71,20 +85,13 @@ export function BookDetail({ book, onClose }: BookDetailProps) {
             )}
           </dl>
 
-          {(book.doubanUrl || book.wereadUrl) && (
+          {book.wereadUrl && (
             <div className="detail-links">
-              {book.doubanUrl && (
-                <a className="detail-link" href={book.doubanUrl} target="_blank" rel="noopener noreferrer">
-                  在豆瓣查看
-                  <span aria-hidden="true"> ↗</span>
-                </a>
-              )}
-              {book.wereadUrl && (
-                <a className="detail-link" href={book.wereadUrl} target="_blank" rel="noopener noreferrer">
-                  去阅读
-                  <span aria-hidden="true"> ↗</span>
-                </a>
-              )}
+              <a className="detail-link" href={book.wereadUrl} target="_blank" rel="noopener noreferrer">
+                <img className="brand-icon" src="icons/weread.png" alt="" width="16" height="16" />
+                <span>去阅读</span>
+                <span aria-hidden="true">↗</span>
+              </a>
             </div>
           )}
         </div>
