@@ -14,6 +14,8 @@ const COVER_EXTENSIONS = new Set(['.jpg', '.jpeg', '.png', '.webp']);
 const COVER_OVERRIDES = new Map([
   ['你的误区.webp', 'reczz28dMtj1kZcH'],
   ['经济学通识课.webp', 'reczz28dMtbVptRw'],
+  // 封面为林毅夫《解读中国经济》2025 版（副标题「百年变局加速演进下的民族复兴之路」）
+  ['解读中国经济_2.webp', 'reczz28dMtbVpJv1'],
 ]);
 const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const coversDirectory = resolve(projectRoot, 'public/covers');

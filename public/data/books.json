@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T03:37:34.579Z",
+  "generatedAt": "2026-12-08T05:30:06.310Z",
   "total": 1629,
   "books": [
     {
@@ -9,7 +9,7 @@
       "categories": [
         "政治·经济·金融"
       ],
-      "cover": null,
+      "cover": "covers/How%20Finance%20Works.webp",
       "rating": "9.8",
       "doubanUrl": "https://book.douban.com/subject/32391694/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=db842fc3643425f47365934716b346e58335773373771373958374e69306f4b554",
@@ -1059,7 +1059,7 @@
       "categories": [
         "政治·经济·金融"
       ],
-      "cover": null,
+      "cover": "covers/%E8%B5%84%E6%9C%AC5000%E5%B9%B4%EF%BC%9A%E8%B5%84%E6%9C%AC%E7%A7%A9%E5%BA%8F%E5%A6%82%E4%BD%95%E5%A1%91%E9%80%A0%E4%BA%BA%E7%B1%BB%E6%96%87%E6%98%8E%EF%BC%88%E5%85%B8%E8%97%8F%E7%89%88%EF%BC%89.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/36871789/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=c0332d807221fcacc0362ac",
@@ -1073,7 +1073,7 @@
       "categories": [
         "政治·经济·金融"
       ],
-      "cover": null,
+      "cover": "covers/%E6%AF%8F%E4%B8%AA%E4%BA%BA%E7%9A%84%E7%BB%8F%E6%B5%8E%E5%AD%A6.webp",
       "rating": "8.5",
       "doubanUrl": "https://book.douban.com/subject/35152152/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=7ad32c30720257427adff61",
@@ -1101,7 +1101,7 @@
       "categories": [
         "政治·经济·金融"
       ],
-      "cover": null,
+      "cover": "covers/%E5%85%A8%E7%90%83%E5%8C%96%E4%B8%8E%E8%BD%AF%E5%AE%9E%E5%8A%9B%E7%AB%9E%E4%BA%89.webp",
       "rating": "9.3",
       "doubanUrl": "https://book.douban.com/subject/37055116/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=deb32020813abb665g012c90",
@@ -1115,7 +1115,7 @@
       "categories": [
         "政治·经济·金融"
       ],
-      "cover": null,
+      "cover": "covers/%E5%91%8A%E5%88%AB%E7%99%BE%E5%B9%B4%E6%BF%80%E8%BF%9B.webp",
       "rating": "9.0",
       "doubanUrl": "https://book.douban.com/subject/26806801/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=346321705ced11346f47b2a",
@@ -1129,7 +1129,7 @@
       "categories": [
         "政治·经济·金融"
       ],
-      "cover": null,
+      "cover": "covers/%E6%8A%8A%E8%84%89%EF%BC%9A%E5%85%A8%E7%90%83%E5%B7%A8%E5%8F%98%E4%B8%8E%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E.webp",
       "rating": "7.6",
       "doubanUrl": "https://book.douban.com/subject/37021265/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=78532270813abb947g015a3d",
@@ -1143,7 +1143,7 @@
       "categories": [
         "政治·经济·金融"
       ],
-      "cover": null,
+      "cover": "covers/%E5%8F%AF%E8%83%BD%E6%80%A7%E7%9A%84%E8%89%BA%E6%9C%AF%EF%BC%9A%E6%AF%94%E8%BE%83%E6%94%BF%E6%B2%BB%E5%AD%A630%E8%AE%B2.webp",
       "rating": "9.2",
       "doubanUrl": "https://book.douban.com/subject/35819419/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=9ea325a0813ab6d00g01640c",
@@ -1157,7 +1157,7 @@
       "categories": [
         "政治·经济·金融"
       ],
-      "cover": null,
+      "cover": "covers/%E7%B9%81%E8%8D%A3%E4%B8%8E%E8%A1%B0%E9%80%80.webp",
       "rating": "8.4",
       "doubanUrl": "https://book.douban.com/subject/33478543/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=e3a324107188dd8fe3a7947",
@@ -1171,7 +1171,7 @@
       "categories": [
         "政治·经济·金融"
       ],
-      "cover": null,
+      "cover": "covers/%E8%B4%A7%E5%B8%81%E4%B9%8B%E6%89%8B.webp",
       "rating": "6.8",
       "doubanUrl": "https://book.douban.com/subject/37360326/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=47c32880813aba225g011bac",
@@ -1185,7 +1185,7 @@
       "categories": [
         "政治·经济·金融"
       ],
-      "cover": null,
+      "cover": "covers/Breakneck%20Chinas%20Quest%20to%20Engineer%20the%20Future%20(Dan%20Wang)%20(Z-Library).webp",
       "rating": "7.2",
       "doubanUrl": "https://book.douban.com/subject/4051815/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=8f142053643425f363164437833437842344d49373153373146366745474f742b8",
@@ -1199,7 +1199,7 @@
       "categories": [
         "政治·经济·金融"
       ],
-      "cover": null,
+      "cover": "covers/%E8%B4%A7%E5%B8%81%E6%88%98%E4%BA%89%EF%BC%88%E5%85%A85%E5%86%8C%EF%BC%89.webp",
       "rating": "7.2",
       "doubanUrl": "https://book.douban.com/subject/2081876/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=a7b324105c35e0a7bf8ad21",
@@ -1213,7 +1213,7 @@
       "categories": [
         "政治·经济·金融"
       ],
-      "cover": null,
+      "cover": "covers/%E5%B0%8F%E9%95%87%E9%87%91%E8%9E%8D%E5%AD%A6.webp",
       "rating": "8.0",
       "doubanUrl": "https://book.douban.com/subject/35501063/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=0e832280725bf86e0e8346e",
@@ -1227,7 +1227,7 @@
       "categories": [
         "政治·经济·金融"
       ],
-      "cover": null,
+      "cover": "covers/21%E4%B8%96%E7%BA%AA%E8%B5%84%E6%9C%AC%E8%AE%BA.webp",
       "rating": "8.1",
       "doubanUrl": "https://book.douban.com/subject/25947310/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=7e932d4058c2417e9d91f1a",
@@ -1241,7 +1241,7 @@
       "categories": [
         "政治·经济·金融"
       ],
-      "cover": null,
+      "cover": "covers/%E6%88%98%E7%95%A5%E4%B8%8E%E8%B7%AF%E5%BE%84%EF%BC%9A%E9%BB%84%E5%A5%87%E5%B8%86%E7%9A%84%E5%8D%81%E4%BA%8C%E5%A0%82%E7%BB%8F%E6%B5%8E%E8%AF%BE.webp",
       "rating": "8.5",
       "doubanUrl": "https://book.douban.com/subject/36139006/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=c0b32310813ab7746g019e68",
@@ -1255,7 +1255,7 @@
       "categories": [
         "政治·经济·金融"
       ],
-      "cover": null,
+      "cover": "covers/%E8%A7%A3%E8%AF%BB%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E_2.webp",
       "rating": "8.0",
       "doubanUrl": "https://book.douban.com/subject/37146345/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=ee242533643425f376f5131675931676b44573937376c37354f38346339576e20d",
@@ -1269,7 +1269,7 @@
       "categories": [
         "政治·经济·金融"
       ],
-      "cover": null,
+      "cover": "covers/%E5%AE%8F%E8%A7%82%E7%BB%8F%E6%B5%8E%E5%AD%A6%E4%BA%8C%E5%8D%81%E4%BA%94%E8%AE%B2%EF%BC%9A%E4%B8%AD%E5%9B%BD%E8%A7%86%E8%A7%92.webp",
       "rating": "9.6",
       "doubanUrl": "https://book.douban.com/subject/30468563/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=a2c427d3643425f31633743584843614a44573937376c37354f354f4d31504c9a1",
@@ -1283,7 +1283,7 @@
       "categories": [
         "政治·经济·金融"
       ],
-      "cover": null,
+      "cover": "covers/%E7%BB%8F%E6%B5%8E%E5%AD%A6%E5%8E%9F%E7%90%86%EF%BC%9A%E5%AE%8F%E8%A7%82%E7%BB%8F%E6%B5%8E%E5%AD%A6%E5%88%86%E5%86%8C.webp",
       "rating": "9.5",
       "doubanUrl": "https://book.douban.com/subject/11530079/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=6cf42cc3643425f34385044427844446444533237376d37354f30356a4544538a9",
@@ -1465,7 +1465,7 @@
       "categories": [
         "搞钱·自由职业·一人公司"
       ],
-      "cover": null,
+      "cover": "covers/%E5%B0%8F%E8%80%8C%E7%BE%8E%EF%BC%9A%E6%8C%81%E7%BB%AD%E7%9B%88%E5%88%A9%E7%9A%84%E7%BB%8F%E8%90%A5%E6%B3%95%E5%88%99.webp",
       "rating": "7.8",
       "doubanUrl": "https://book.douban.com/subject/36280425/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=02932980813ab7a43g012e77",
@@ -1479,7 +1479,7 @@
       "categories": [
         "搞钱·自由职业·一人公司"
       ],
-      "cover": null,
+      "cover": "covers/%E5%88%A9%E6%B6%A6%E4%B8%BA%E7%8E%8B%2B%E7%94%9F%E6%84%8F%E7%BB%8F%2B%E7%8E%B0%E9%87%91%E4%B8%BA%E7%8E%8B%2B%E5%B0%8F%E8%80%8C%E7%BE%8E%EF%BC%88%E5%A5%97%E8%A3%85%E5%85%B14%E5%86%8C%EF%BC%89.webp",
       "rating": "7.4",
       "doubanUrl": "https://book.douban.com/subject/36782696/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=96232900813ab9b48g017740",
@@ -6295,7 +6295,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E5%BD%B1%E5%93%8D%E5%95%86%E4%B8%9A%E7%9A%8450%E6%9C%AC%E4%B9%A6.webp",
       "rating": "7.6",
       "doubanUrl": "https://book.douban.com/subject/35047171/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=14732f4071d8d604147696d",
@@ -6309,7 +6309,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E5%8F%AA%E6%9C%89%E5%81%8F%E6%89%A7%E7%8B%82%E6%89%8D%E8%83%BD%E7%94%9F%E5%AD%98.webp",
       "rating": "7.4",
       "doubanUrl": "https://book.douban.com/subject/5362909/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=faf32320597c65faf1d56e6",
@@ -6323,7 +6323,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E9%9E%8B%E7%8B%97%EF%BC%9A%E8%80%90%E5%85%8B%E5%88%9B%E5%A7%8B%E4%BA%BA%E8%8F%B2%E5%B0%94%C2%B7%E5%A5%88%E7%89%B9%E4%BA%B2%E7%AC%94%E8%87%AA%E4%BC%A0.webp",
       "rating": "8.3",
       "doubanUrl": "https://book.douban.com/subject/26860776/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=8c5328305cd3e18c5c5dfbb",
@@ -6337,7 +6337,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E5%A4%A7%E8%B4%A5%E5%B1%80%EF%BC%88%E7%BA%AA%E5%BF%B5%E7%89%88%EF%BC%89%EF%BC%88%E5%A5%97%E8%A3%85%E5%85%B12%E5%86%8C%EF%BC%89.webp",
       "rating": "8.3",
       "doubanUrl": "https://book.douban.com/subject/1072438/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=b2f324507192b33db2f8146",
@@ -6351,7 +6351,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E6%BF%80%E8%8D%A1%E5%9B%9B%E5%8D%81%E5%B9%B4%EF%BC%9A%E4%B8%AD%E5%9B%BD%E4%BC%81%E4%B8%9A1978%E2%80%942018%EF%BC%88%E5%85%A8%E4%B8%89%E5%86%8C%EF%BC%89.webp",
       "rating": "8.5",
       "doubanUrl": "https://book.douban.com/subject/30175590/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=43832f205e15a04382cf82e",
@@ -6365,7 +6365,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E9%87%8D%E6%9D%A5%EF%BC%9A%E6%9B%B4%E4%B8%BA%E7%AE%80%E5%8D%95%E6%9C%89%E6%95%88%E7%9A%84%E5%95%86%E4%B8%9A%E6%80%9D%E7%BB%B4.webp",
       "rating": "8.2",
       "doubanUrl": "https://book.douban.com/subject/5320866/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=0363228059b4000363b29e9",
@@ -6379,7 +6379,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E9%87%8D%E6%9D%A52%EF%BC%9A%E6%9B%B4%E4%B8%BA%E7%AE%80%E5%8D%95%E9%AB%98%E6%95%88%E7%9A%84%E8%BF%9C%E7%A8%8B%E5%B7%A5%E4%BD%9C%E6%96%B9%E5%BC%8F.webp",
       "rating": "7.2",
       "doubanUrl": "https://book.douban.com/subject/25861795/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=46b3220059b34946b517012",
@@ -6393,7 +6393,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E8%A7%89%E9%86%92%E8%83%96%E4%B8%9C%E6%9D%A5.webp",
       "rating": "6.3",
       "doubanUrl": "https://book.douban.com/subject/36480904/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=1fe322b0813ab8132g011354",
@@ -6407,7 +6407,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BB%A5%E5%AE%A2%E6%88%B7%E4%B8%BA%E4%B8%AD%E5%BF%83.webp",
       "rating": "7.4",
       "doubanUrl": "https://book.douban.com/subject/26838799/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=995320005ccc9d995c55b5b",
@@ -6421,7 +6421,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E5%9B%A0%E4%B8%BA%E7%8B%AC%E7%89%B9.webp",
       "rating": "8.6",
       "doubanUrl": "https://book.douban.com/subject/37105779/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=55e32900813ab9640g017ec0",
@@ -6435,7 +6435,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E5%88%9B%E4%BA%AC%E4%B8%9C%EF%BC%88%E5%88%98%E5%BC%BA%E4%B8%9C%E4%BA%B2%E8%BF%B0%E5%88%9B%E4%B8%9A%E4%B9%8B%E8%B7%AF%EF%BC%89.webp",
       "rating": "7.0",
       "doubanUrl": "https://book.douban.com/subject/26400900/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=ee8323005a234fee83bef12",
@@ -6449,7 +6449,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E4%B8%93%E4%B8%9A%E6%9C%8D%E5%8A%A1%E5%85%AC%E5%8F%B8%E7%9A%84%E7%AE%A1%E7%90%86%EF%BC%88%E7%BB%8F%E5%85%B8%E9%87%8D%E8%AF%91%E7%89%88%EF%BC%89.webp",
       "rating": "9.2",
       "doubanUrl": "https://book.douban.com/subject/30230309/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=cca32710717e5b4dcca649e",
@@ -6463,7 +6463,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E5%88%9B%E4%B8%9A%E7%BB%B4%E8%89%B0%EF%BC%9A%E5%A6%82%E4%BD%95%E5%AE%8C%E6%88%90%E6%AF%94%E9%9A%BE%E6%9B%B4%E9%9A%BE%E7%9A%84%E4%BA%8B.webp",
       "rating": "8.3",
       "doubanUrl": "https://book.douban.com/subject/26306686/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=74132530599c68741363189",
@@ -6477,7 +6477,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E5%86%B2%E6%B5%AA%E6%9D%BF%E4%B8%8A%E7%9A%84%E5%85%AC%E5%8F%B8%EF%BC%9A%E5%B7%B4%E5%A1%94%E5%93%A5%E5%B0%BC%E4%BA%9A%E7%9A%84%E5%88%9B%E4%B8%9A%E5%93%B2%E5%AD%A6.webp",
       "rating": "8.4",
       "doubanUrl": "https://book.douban.com/subject/26986362/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=b64323e0716aaf2fb645631",
@@ -6491,7 +6491,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E5%A5%88%E9%A3%9E%E6%96%87%E5%8C%96%E6%89%8B%E5%86%8C%EF%BC%9A%E6%94%AF%E6%92%91%20827%20%E4%BA%BF%20IP%20%E6%95%B4%E5%90%88%E7%9A%84%E5%BA%95%E5%B1%82%E9%80%BB%E8%BE%91.webp",
       "rating": "8.0",
       "doubanUrl": "https://book.douban.com/subject/30356081/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=4a632bf07166ca854a6182e",
@@ -6505,7 +6505,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E5%A6%82%E4%BD%95%E5%BF%AB%E9%80%9F%E4%BA%86%E8%A7%A3%E4%B8%80%E4%B8%AA%E8%A1%8C%E4%B8%9A.webp",
       "rating": "8.3",
       "doubanUrl": "https://book.douban.com/subject/37496051/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=4a1321f0813aba52eg011a0a",
@@ -6519,7 +6519,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E4%B8%80%E6%9C%AC%E4%B9%A6%E8%AF%BB%E6%87%82%E6%97%A5%E6%9C%ACIP%E4%BA%A7%E4%B8%9A%EF%BC%9A%E7%9A%AE%E5%8D%A1%E4%B8%98%E4%B8%BA%E4%BB%80%E4%B9%88%E5%80%BC1000%E4%BA%BF%E7%BE%8E%E5%85%83.webp",
       "rating": "6.5",
       "doubanUrl": "https://book.douban.com/subject/4237518/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=4d732840813abbecbg017835",
@@ -6533,7 +6533,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E8%B5%9A1000%E5%85%83%E7%9A%841000%E7%A7%8D%E6%96%B9%E6%B3%95.webp",
       "rating": "6.2",
       "doubanUrl": "https://book.douban.com/subject/36413780/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=0af327e0813abb0aag01345b",
@@ -6547,7 +6547,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E8%83%96%E4%B8%9C%E6%9D%A5%C2%B7%E5%BF%83%E9%9B%B6%E5%94%AE.webp",
       "rating": "7.4",
       "doubanUrl": "https://book.douban.com/subject/37143527/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=79532ec0813abbc8dg013161",
@@ -6561,7 +6561,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E5%88%9B%E6%96%B0%E4%B8%8E%E4%BC%81%E4%B8%9A%E5%AE%B6%E7%B2%BE%E7%A5%9E.webp",
       "rating": "9.3",
       "doubanUrl": "https://book.douban.com/subject/36649378/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=09a32a207169840f09a372b",
@@ -6575,7 +6575,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E7%94%9F%E7%94%9F%E4%B8%8D%E6%81%AF.webp",
       "rating": "7.8",
       "doubanUrl": "https://book.douban.com/subject/35562019/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=aa932f907264c463aa96e47",
@@ -6589,7 +6589,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E5%88%9B%E4%B8%9A%E5%8D%81%E5%85%AB%E5%B9%B4.webp",
       "rating": "7.8",
       "doubanUrl": "https://book.douban.com/subject/37462144/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=e3f32b80813aba3c7g0167aa",
@@ -6603,7 +6603,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E6%8A%8A%E4%B8%96%E7%95%8C%E8%A3%85%E8%BF%9B%E7%93%B6%E5%AD%90%EF%BC%9A%E5%8F%AF%E5%8F%A3%E5%8F%AF%E4%B9%90%E7%99%BE%E5%B9%B4%E4%BC%A0%E5%A5%87.webp",
       "rating": "6.6",
       "doubanUrl": "https://book.douban.com/subject/30423345/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=5ab3248071e592765abc713",
@@ -6617,7 +6617,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BB%8E%E4%BC%98%E7%A7%80%E5%88%B0%E5%8D%93%E8%B6%8A.webp",
       "rating": "8.0",
       "doubanUrl": "https://book.douban.com/subject/1059769/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=1233263058c21512321ccf1",
@@ -6631,7 +6631,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BF%9E%E5%86%9B%E4%BA%A7%E5%93%81%E6%96%B9%E6%B3%95%E8%AE%BA.webp",
       "rating": "7.8",
       "doubanUrl": "https://book.douban.com/subject/34907971/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=1cc3252071adc3b11cc0162",
@@ -6645,7 +6645,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E4%B8%80%E8%B7%AF%E5%90%91%E5%89%8D%EF%BC%88%E7%8F%8D%E8%97%8F%E7%89%88%EF%BC%89.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/26148103/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=f583291052eeb7f58387d24",
@@ -6659,7 +6659,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E7%B2%BE%E7%9B%8A%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90.webp",
       "rating": "8.2",
       "doubanUrl": "https://book.douban.com/subject/26278639/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=ec332e805dd9f3ec333cba8",
@@ -6673,7 +6673,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E5%95%86%E4%B8%9A%E7%9A%84%E6%9C%AC%E8%B4%A8.webp",
       "rating": "7.5",
       "doubanUrl": "https://book.douban.com/subject/26743607/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=4a232bb05c71d64a2ea0506",
@@ -6687,7 +6687,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E5%86%B3%E8%83%9CB%E7%AB%AF%EF%BC%9A%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86%E5%8D%87%E7%BA%A7%E4%B9%8B%E8%B7%AF.webp",
       "rating": "8.2",
       "doubanUrl": "https://book.douban.com/subject/33454250/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=bbb321b07191461abbba586",
@@ -6701,7 +6701,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E9%A9%AC%E6%96%AF%E5%85%8B%EF%BC%9A%E7%81%AB%E7%AE%AD%E9%9D%A9%E5%91%BD.webp",
       "rating": "8.3",
       "doubanUrl": "https://book.douban.com/subject/38391755/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=f5c32070813abb30bg0189de",
@@ -6715,7 +6715,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E6%91%86%E6%91%8A%E5%BC%8F%E5%88%9B%E4%B8%9A%EF%BC%9A%E4%BC%9A%E6%91%86%E6%91%8A%E5%B0%B1%E4%BC%9A%E5%81%9A%E7%94%9F%E6%84%8F.webp",
       "rating": "7.5",
       "doubanUrl": "https://book.douban.com/subject/37097315/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=d1f32840813ab99d2g012788",
@@ -6729,7 +6729,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E9%87%8D%E6%9D%A53%EF%BC%9A%E5%81%9A%E5%BE%97%E6%9B%B4%E5%B0%91%EF%BC%8C%E4%BD%86%E8%B5%9A%E5%BE%97%E6%9B%B4%E5%A4%9A.webp",
       "rating": "8.6",
       "doubanUrl": "https://book.douban.com/subject/37367276/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=b6a32ed0813ab9fb5g015181",
