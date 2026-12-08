@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T05:30:06.310Z",
+  "generatedAt": "2026-12-08T11:54:42.900Z",
   "total": 1629,
   "books": [
     {
@@ -14,7 +14,7 @@
       "doubanUrl": "https://book.douban.com/subject/32391694/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=db842fc3643425f47365934716b346e58335773373771373958374e69306f4b554",
       "readingStatus": "想读(P2)",
-      "collectionStatus": null
+      "collectionStatus": "导入书籍"
     },
     {
       "id": "reczz28dMiL79ZiN",
@@ -1493,7 +1493,7 @@
       "categories": [
         "搞钱·自由职业·一人公司"
       ],
-      "cover": null,
+      "cover": "covers/%E9%87%8D%E8%BF%94%E5%A4%A7%E5%8E%82%EF%BC%9A%E5%88%9B%E4%B8%9A%E6%B2%BB%E5%A5%BD%E4%BA%86%E6%88%91%E7%9A%84%E4%B8%8A%E7%8F%AD%E7%84%A6%E8%99%91.webp",
       "rating": "7.7",
       "doubanUrl": "https://book.douban.com/subject/37308880/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=d2d322f0813ab99fdg012f73",
@@ -1507,7 +1507,7 @@
       "categories": [
         "搞钱·自由职业·一人公司"
       ],
-      "cover": null,
+      "cover": "covers/%E5%81%9A%E9%9A%BE%E8%80%8C%E6%AD%A3%E7%A1%AE%E7%9A%84%E4%BA%8B%EF%BC%9A%E8%BF%9B%E6%AD%A5%E6%9C%80%E5%BF%AB%E7%9A%84%E6%96%B9%E5%BC%8F.webp",
       "rating": "7.4",
       "doubanUrl": "https://book.douban.com/subject/37054102/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=aa032fb0813ab9461g018406",
@@ -4195,7 +4195,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E5%A4%A7%E9%81%93%EF%BC%9A%E6%AE%B5%E6%B0%B8%E5%B9%B3%E6%8A%95%E8%B5%84%E9%97%AE%E7%AD%94%E5%BD%95.webp",
       "rating": "8.5",
       "doubanUrl": "https://book.douban.com/subject/37322503/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=48f42f73643425f354d4641395841424444573937376c37354f345364304d36c78",
@@ -4223,7 +4223,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E5%AF%8C%E7%88%B8%E7%88%B8%E7%A9%B7%E7%88%B8%E7%88%B8.webp",
       "rating": "8.2",
       "doubanUrl": "https://book.douban.com/subject/27153484/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=ada325807168230aada7458",
@@ -4237,7 +4237,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E9%81%93%E6%B0%8F%E7%90%86%E8%AE%BA%EF%BC%88%E4%B8%93%E4%B8%9A%E8%A7%A3%E8%AF%BB%E7%89%88%EF%BC%89.webp",
       "rating": "5.6",
       "doubanUrl": "https://book.douban.com/subject/26665672/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=e1d32850813aba7d8g014c51",
@@ -4251,7 +4251,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E8%AE%A9%E6%97%B6%E9%97%B4%E9%99%AA%E4%BD%A0%E6%85%A2%E6%85%A2%E5%8F%98%E5%AF%8C.webp",
       "rating": "7.3",
       "doubanUrl": "https://book.douban.com/subject/34906885/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=8ab32c2071a400338ab8bb8",
@@ -4265,7 +4265,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E8%81%AA%E6%98%8E%E7%9A%84%E6%8A%95%E8%B5%84%E8%80%85%EF%BC%88%E7%AC%AC4%E7%89%88%EF%BC%8C%E6%B3%A8%E7%96%8F%E7%82%B9%E8%AF%84%E7%89%88%EF%BC%89.webp",
       "rating": "9.0",
       "doubanUrl": "https://book.douban.com/subject/26752026/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=08d329d0813ab6c03g016242",
@@ -4279,7 +4279,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E8%8A%92%E6%A0%BC%E4%B9%8B%E9%81%93%E2%80%94%E2%80%94%E6%9F%A5%E7%90%86%C2%B7%E8%8A%92%E6%A0%BC%E8%82%A1%E4%B8%9C%E4%BC%9A%E8%AE%B2%E8%AF%9D1987-2022.webp",
       "rating": "9.3",
       "doubanUrl": "https://book.douban.com/subject/36438791/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=88132470813ab7eeag012b8d",
@@ -4293,7 +4293,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E4%B8%83%E6%AD%A5%E8%AF%BB%E6%87%82%E8%B4%A2%E5%8A%A1%E6%8A%A5%E8%A1%A8%EF%BC%9A%E8%82%A1%E7%A5%A8%E6%8A%95%E8%B5%84%E7%9A%84%E7%AE%80%E8%A6%81%E8%B4%A2%E5%8A%A1%E5%88%86%E6%9E%90%E6%B3%95.webp",
       "rating": "8.8",
       "doubanUrl": "https://book.douban.com/subject/36078801/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=62a32360813ab711cg013789",
@@ -4307,7 +4307,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E5%B7%B4%E8%8F%B2%E7%89%B9%E7%9A%84%E4%BC%AF%E5%85%8B%E5%B8%8C%E5%B0%94%E5%B4%9B%E8%B5%B7%EF%BC%9A%E4%BB%8E1%E4%BA%BF%E5%88%B010%E4%BA%BF%E7%BE%8E%E9%87%91%E7%9A%84%E5%8E%86%E7%A8%8B.webp",
       "rating": "7.9",
       "doubanUrl": "https://book.douban.com/subject/36745400/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=200324f0813ab8be7g0174cc",
@@ -4321,7 +4321,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E6%97%A0%E4%BB%B7%EF%BC%9A%E6%B4%9E%E6%82%89%E5%A4%A7%E4%BC%97%E5%BF%83%E7%90%86%E7%8E%A9%E8%BD%AC%E4%BB%B7%E6%A0%BC%E6%B8%B8%E6%88%8F.webp",
       "rating": "7.9",
       "doubanUrl": "https://book.douban.com/subject/5914475/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=c95324f0597e20c95aba9da",
@@ -4335,7 +4335,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E8%A7%A3%E8%AF%BB%E5%9F%BA%E9%87%91%EF%BC%9A%E6%88%91%E7%9A%84%E6%8A%95%E8%B5%84%E8%A7%82%E4%B8%8E%E5%AE%9E%E8%B7%B5%EF%BC%88%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%89.webp",
       "rating": "8.3",
       "doubanUrl": "https://book.douban.com/subject/2051332/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=213325907198b82a213eb72",
@@ -4349,7 +4349,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E8%AF%81%E5%88%B8%E5%88%86%E6%9E%90%EF%BC%9A%E6%8A%95%E8%B5%84%E8%80%85%E7%9A%84%E5%9C%A3%E7%BB%8F.webp",
       "rating": "8.8",
       "doubanUrl": "https://book.douban.com/subject/1013378/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=52032b107193a9465202478",
@@ -4363,7 +4363,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E6%8A%95%E8%B5%84%E4%B8%AD%EF%BC%8C%E6%88%91%E7%9B%B8%E4%BF%A1%E7%9A%84%E4%BA%8B.webp",
       "rating": "7.8",
       "doubanUrl": "https://book.douban.com/subject/38394684/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=e7a32530813ab9c7cg014c8a",
@@ -4377,7 +4377,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/1%E5%B0%8F%E6%97%B6%E6%90%9E%E5%AE%9A%E5%85%A8%E5%AE%B6%E4%BF%9D%E9%99%A9.webp",
       "rating": "7.0",
       "doubanUrl": "https://book.douban.com/subject/35232580/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=06f3271071fcfdb306f62d9",
@@ -4391,7 +4391,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BF%9D%E9%99%A9%E5%B8%B8%E8%AF%86100%E9%97%AE.webp",
       "rating": "8.3",
       "doubanUrl": "https://book.douban.com/subject/36164088/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=26132c20813ab85ccg010caf",
@@ -4405,7 +4405,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E8%82%A1%E5%B8%82%E9%95%BF%E7%BA%BF%E6%B3%95%E5%AE%9D%EF%BC%88%E5%85%B8%E8%97%8F%E7%89%88%EF%BC%89.webp",
       "rating": "8.1",
       "doubanUrl": "https://book.douban.com/subject/3351179/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=5ef32a20724ad4895efd547",
@@ -4419,7 +4419,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E6%8A%95%E8%B5%84%E4%B8%AD%E6%9C%80%E7%AE%80%E5%8D%95%E7%9A%84%E4%BA%8B%EF%BC%88%E5%85%A8%E6%96%B0%E5%8D%87%E7%BA%A7%E7%89%88%EF%BC%89.webp",
       "rating": "8.7",
       "doubanUrl": "https://book.douban.com/subject/26163553/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=e2e32c3071c5f3e4e2e7eac",
@@ -4433,7 +4433,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E9%87%91%E9%92%B1%E5%BF%83%E7%90%86%E5%AD%A6%EF%BC%9A%E8%B4%A2%E5%AF%8C%E3%80%81%E4%BA%BA%E6%80%A7%E5%92%8C%E5%B9%B8%E7%A6%8F%E7%9A%84%E6%B0%B8%E6%81%92%E7%9C%9F%E7%9B%B8.webp",
       "rating": "8.2",
       "doubanUrl": "https://book.douban.com/subject/36415996/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=6ab326d0813ab7f97g014662",
@@ -4447,7 +4447,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E4%B8%87%E4%BA%BF%E6%8C%87%E6%95%B0.webp",
       "rating": "7.7",
       "doubanUrl": "https://book.douban.com/subject/36782886/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=cae32940813ab8b51g017552",
@@ -4461,7 +4461,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E9%87%91%E8%9E%8D%E6%80%AA%E6%9D%B0%EF%BC%9A%E5%8D%8E%E5%B0%94%E8%A1%97%E7%9A%84%E9%A1%B6%E7%BA%A7%E4%BA%A4%E6%98%93%E5%91%98%EF%BC%88%E5%85%B8%E8%97%8F%E7%89%88%EF%BC%89.webp",
       "rating": "9.0",
       "doubanUrl": "https://book.douban.com/subject/26376773/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=a25326b0715a4f2ea255814",
@@ -4475,7 +4475,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E6%9F%A5%E7%90%86%C2%B7%E8%8A%92%E6%A0%BC%E7%9A%84%E6%99%BA%E6%85%A7%EF%BC%9A%E6%8A%95%E8%B5%84%E7%9A%84%E6%A0%BC%E6%A0%85%E7%90%86%E8%AE%BA%EF%BC%88%E5%8E%9F%E4%B9%A6%E7%AC%AC2%E7%89%88%EF%BC%89%EF%BC%88%E7%BA%AA%E5%BF%B5%E7%89%88%EF%BC%89.webp",
       "rating": "7.7",
       "doubanUrl": "https://book.douban.com/subject/26374572/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=329321a0813ab9470g012a3d",
@@ -4489,7 +4489,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E6%88%91%E7%9A%84%E8%82%A1%E5%B8%82%E4%BA%BA%E7%94%9F%EF%BC%9A%E4%B8%80%E4%B8%AA%E5%8D%8E%E5%B0%94%E8%A1%97%E8%82%A1%E7%A5%A8%E7%BB%8F%E7%BA%AA%E4%BA%BA%E7%9A%84%E8%87%AA%E8%BF%B0.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/38180750/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=b4c32060813abaf27g012c9e",
@@ -4503,7 +4503,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E9%95%BF%E8%B5%A2%EF%BC%9A%E7%A9%BF%E8%B6%8A%E8%82%A1%E5%B8%82%E7%9A%84%E7%89%9B%E7%86%8A%E5%91%A8%E6%9C%9F.webp",
       "rating": "7.8",
       "doubanUrl": "https://book.douban.com/subject/38541549/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=6aa32c70813abbe43g01556a",
@@ -4517,7 +4517,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BB%B7%E5%80%BC%E6%8A%95%E8%B5%84%EF%BC%9A%E4%BB%8E%E6%A0%BC%E9%9B%B7%E5%8E%84%E5%A7%86%E5%88%B0%E5%B7%B4%E8%8F%B2%E7%89%B9%EF%BC%88%E7%AC%AC2%E7%89%88%EF%BC%89.webp",
       "rating": "8.7",
       "doubanUrl": "https://book.douban.com/subject/1511636/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=4f632770813ab90a0g01524b",
@@ -4531,7 +4531,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E9%A3%8E%E9%99%A9%E6%8A%95%E8%B5%84%E5%8F%B2.webp",
       "rating": "8.6",
       "doubanUrl": "https://book.douban.com/subject/36171394/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=c3e32420813ab75c0g0148cf",
@@ -4545,7 +4545,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E9%87%91%E9%92%B1%E5%BF%83%E7%90%86%E5%AD%A6%20%EF%BC%88%E5%85%A8%E6%96%B0%E5%A2%9E%E8%AE%A2%E7%89%88%EF%BC%89.webp",
       "rating": "8.2",
       "doubanUrl": "https://book.douban.com/subject/36415996/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=63132920813abb66eg010015",
@@ -4573,7 +4573,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E6%8A%95%E8%B5%84%E6%9C%80%E9%87%8D%E8%A6%81%E7%9A%84%E4%BA%8B.webp",
       "rating": "8.7",
       "doubanUrl": "https://book.douban.com/subject/10799082/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=23b32190718129b023bebda",
@@ -4587,7 +4587,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E6%8C%81%E7%BB%AD%E4%B9%B0%E5%85%A5.webp",
       "rating": "7.3",
       "doubanUrl": "https://book.douban.com/subject/37165036/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=474328c0813ab9918g0157ba",
@@ -4601,7 +4601,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E9%BB%91%E5%A4%A9%E9%B9%85.webp",
       "rating": "7.6",
       "doubanUrl": "https://book.douban.com/subject/30422558/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=32e32c707186fbb332e15c0",
@@ -4615,7 +4615,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BC%9F%E5%A4%A7%E7%9A%84%E5%8D%9A%E5%BC%88.webp",
       "rating": "8.7",
       "doubanUrl": "https://book.douban.com/subject/4012143/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=819323a0717d45ed8199718",
@@ -4629,7 +4629,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E5%B7%B4%E8%8F%B2%E7%89%B9%E8%87%B4%E8%82%A1%E4%B8%9C%E7%9A%84%E4%BF%A1%EF%BC%9A%E6%8A%95%E8%B5%84%E8%80%85%E5%92%8C%E5%85%AC%E5%8F%B8%E9%AB%98%E7%AE%A1%E6%95%99%E7%A8%8B%EF%BC%88%E5%8E%9F%E4%B9%A6%E7%AC%AC4%E7%89%88%EF%BC%89.webp",
       "rating": "8.8",
       "doubanUrl": "https://book.douban.com/subject/30164963/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=8cb322605e2c008cb4c4217",
@@ -4643,7 +4643,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E9%9B%AA%E7%90%83%E4%B8%93%E5%88%8A%C2%B7%E7%89%B9%E5%88%AB%E7%89%88%EF%BC%9A%E6%AE%B5%E6%B0%B8%E5%B9%B3%E6%8A%95%E8%B5%84%E9%97%AE%E7%AD%94%E5%BD%95%E5%95%86%E4%B8%9A%E9%80%BB%E8%BE%91%E7%AF%87.webp",
       "rating": "8.8",
       "doubanUrl": "https://book.douban.com/subject/35254511/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=6a632b90720f5b316a67279",
@@ -4657,7 +4657,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E7%90%86%E8%B4%A2%E5%B0%B1%E6%98%AF%E7%90%86%E7%94%9F%E6%B4%BB.webp",
       "rating": "7.7",
       "doubanUrl": "https://book.douban.com/subject/30344774/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=d54329d0716ce8cfd543896",
@@ -4671,7 +4671,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E6%8A%95%E8%B5%84%E6%96%B0%E6%89%8B%E8%BA%BA%E8%B5%9A%E6%8C%87%E5%8D%97%EF%BC%9A%E6%99%AE%E9%80%9A%E4%BA%BA%E9%83%BD%E8%83%BD%E6%8E%8C%E6%8F%A1%E7%9A%84%E6%8A%95%E8%B5%84%E6%96%B9%E6%B3%95.webp",
       "rating": "5.9",
       "doubanUrl": "https://book.douban.com/subject/35264378/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=2c832c40726e71982c892e5",
@@ -4685,7 +4685,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E8%B7%9F%E7%BA%B3%E7%93%A6%E5%B0%94%E5%AD%A6%E8%B5%9A%E9%92%B1%E2%80%94%E7%BA%B3%E7%93%A6%E5%B0%94%E6%8A%95%E8%B5%84%E5%AE%9D%E5%85%B8.webp",
       "rating": "8.3",
       "doubanUrl": "https://book.douban.com/subject/35876121/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=fe7321f0813abb9adg017f4d",
@@ -4699,7 +4699,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/The%20Psychology%20of%20Money.webp",
       "rating": "8.2",
       "doubanUrl": "https://book.douban.com/subject/36415996/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=05842bc3643425f34487646734e467452344d49367034366f6f367842436e4dc95",
@@ -4713,7 +4713,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E6%8A%95%E8%B5%84%E5%BF%83%E7%90%86%E5%AD%A6%EF%BC%9A%E7%BB%99%E6%99%AE%E9%80%9A%E4%BA%BA%E7%9A%84%E9%A1%B6%E7%BA%A7%E6%8A%95%E8%B5%84%E6%B3%95%E5%88%99.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/25836033/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=39a323a0813abbcd2g0182b6",
@@ -4727,7 +4727,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E8%82%96%E6%98%9F%E7%9A%84%E8%B4%A2%E5%8A%A1%E6%80%9D%E7%BB%B4%E8%AF%BE.webp",
       "rating": "8.5",
       "doubanUrl": "https://book.douban.com/subject/35033236/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=e0932e4071d567e6e09b9dc",
@@ -4741,7 +4741,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E7%9D%A1%E5%90%8E%E6%94%B6%E5%85%A5%E7%9A%84%E7%9C%9F%E7%9B%B8%EF%BC%9A%E6%80%8E%E6%A0%B7%E8%AE%A9%E4%BD%A0%E8%BA%BA%E7%9D%80%E5%B0%B1%E8%83%BD%E8%B5%9A%E9%92%B1.webp",
       "rating": "7.2",
       "doubanUrl": "https://book.douban.com/subject/36482186/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=d84323b0813abb1f3g018d8f",
@@ -4755,7 +4755,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E8%82%A1%E7%A5%A8%E9%AD%94%E6%B3%95%E5%B8%88%20%E2%85%A1%EF%BC%9A%E5%83%8F%E5%86%A0%E5%86%9B%E4%B8%80%E6%A0%B7%E6%80%9D%E8%80%83%E5%92%8C%E4%BA%A4%E6%98%93.webp",
       "rating": "9.0",
       "doubanUrl": "https://book.douban.com/subject/30179602/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=b7532ef0716ce8dbb75db67",
@@ -4769,7 +4769,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E8%82%A1%E7%A5%A8%E5%A4%A7%E4%BD%9C%E6%89%8B%E5%9B%9E%E5%BF%86%E5%BD%95.webp",
       "rating": "8.4",
       "doubanUrl": "https://book.douban.com/subject/27601129/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=1b5325907159cacc1b5e0e1",
@@ -4783,7 +4783,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E6%9B%B4%E5%AF%8C%E6%9C%89%E3%80%81%E6%9B%B4%E7%9D%BF%E6%99%BA%E3%80%81%E6%9B%B4%E5%BF%AB%E4%B9%90%EF%BC%9A%E4%B8%96%E7%95%8C%E9%A1%B6%E5%B0%96%E6%8A%95%E8%B5%84%E8%80%85%E6%98%AF%E5%A6%82%E4%BD%95%E5%9C%A8%E5%B8%82%E5%9C%BA%E5%92%8C%E7%94%9F%E6%B4%BB%E4%B8%AD%E5%AE%9E%E7%8E%B0%E5%8F%8C%E8%B5%A2%E7%9A%84.webp",
       "rating": "8.4",
       "doubanUrl": "https://book.douban.com/subject/3110321/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=d4332ff0813ab71c4g014aae",
@@ -4797,7 +4797,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BF%9D%E9%99%A9%E8%BF%99%E4%B9%88%E4%B9%B0%E5%B0%B1%E5%AF%B9%E4%BA%86%EF%BC%9A%E6%8A%95%E4%BF%9D%E3%80%81%E6%A0%B8%E4%BF%9D%E3%80%81%E7%90%86%E8%B5%94%E5%85%A8%E6%94%BB%E7%95%A5.webp",
       "rating": "7.6",
       "doubanUrl": "https://book.douban.com/subject/35714884/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=17532bb0813ab6c01g014a7f",
@@ -4811,7 +4811,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E8%82%A1%E7%A5%A8%E6%8A%95%E8%B5%84%E5%85%A5%E9%97%A8%E3%80%81%E8%BF%9B%E9%98%B6%E4%B8%8E%E5%AE%9E%E6%88%98.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/35714877/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=b2432a80813ab6ea6g018b18",
@@ -4825,7 +4825,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E5%BE%90%E8%BF%9C%E7%9A%84%E6%8A%95%E8%B5%84%E8%AF%BE%EF%BC%9A%E6%8A%95%E8%B5%84%E5%8E%9F%E5%88%99%E4%B8%8E%E5%AE%9E%E6%88%98%E6%96%B9%E6%B3%95.webp",
       "rating": "7.5",
       "doubanUrl": "https://book.douban.com/subject/35233472/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=a1a320c0720ac813a1a03d3",
@@ -4839,7 +4839,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E6%9F%A5%E7%90%86%C2%B7%E8%8A%92%E6%A0%BC%E7%9A%84%E6%8A%95%E8%B5%84%E9%80%BB%E8%BE%91.webp",
       "rating": "6.7",
       "doubanUrl": "https://book.douban.com/subject/30515887/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=afc321a0717c0f55afc35c6",
@@ -4853,7 +4853,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E5%B7%B4%E8%8F%B2%E7%89%B9%E7%9A%84%E6%8A%A4%E5%9F%8E%E6%B2%B3.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/30439122/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=f90326d0723bdc49f905db3",
@@ -4867,7 +4867,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E5%8F%8D%E8%84%86%E5%BC%B1%EF%BC%9A%E4%BB%8E%E4%B8%8D%E7%A1%AE%E5%AE%9A%E6%80%A7%E4%B8%AD%E8%8E%B7%E7%9B%8A.webp",
       "rating": "7.9",
       "doubanUrl": "https://book.douban.com/subject/25782902/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=0633241059b4260632af2bf",
@@ -4881,7 +4881,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E8%B4%A2%E5%AF%8C%E6%96%B9%E7%A8%8B%E5%BC%8F%EF%BC%9A%E6%8B%A5%E6%8A%B1%E5%AF%8C%E8%B6%B3%E3%80%81%E8%87%AA%E6%B4%BD%E4%B8%8E%E5%B9%B8%E7%A6%8F%E7%9A%84%E4%BA%BA%E7%94%9F.webp",
       "rating": "7.4",
       "doubanUrl": "https://book.douban.com/subject/37110620/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=1a7327b0813ab989eg012194",
@@ -4895,7 +4895,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BB%A5%E4%BA%A4%E6%98%93%E4%B8%BA%E7%94%9F%EF%BC%88%E5%8E%9F%E4%B9%A6%E7%AC%AC2%E7%89%88%EF%BC%89.webp",
       "rating": "8.6",
       "doubanUrl": "https://book.douban.com/subject/27093851/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=8fa32a205dde488fa6bc2a6",
@@ -4909,7 +4909,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/The%20Bogleheads%20Guide%20to%20Investing.webp",
       "rating": "8.3",
       "doubanUrl": "https://book.douban.com/subject/2783330/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=698422a3643425f385a4445704c457037394e3537366837354f39424f396a6ad8f",
@@ -4923,7 +4923,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E6%9F%A5%E7%90%86%C2%B7%E8%8A%92%E6%A0%BC%E4%BC%A0.webp",
       "rating": "7.5",
       "doubanUrl": "https://book.douban.com/subject/26894720/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=1c232090813aba33dg011d32",
@@ -4937,7 +4937,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E7%A8%B3%E5%81%A5%E6%8A%95%E8%B5%84%EF%BC%9A%E5%B9%B4%E5%8C%9610%25%E6%94%B6%E7%9B%8A%E7%8E%87%E7%9A%84%E5%9F%BA%E9%87%91%E7%BB%84%E5%90%88.webp",
       "rating": "7.8",
       "doubanUrl": "https://book.douban.com/subject/36304472/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=84232cb0813ab8f69g01809f",
@@ -4951,7 +4951,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BD%A0%E7%9A%84%E4%BF%9D%E9%99%A9%E6%8C%87%E5%8D%97%EF%BC%9A%E4%BB%8E%E5%81%A5%E5%BA%B7%E7%AE%A1%E7%90%86%E7%9A%84%E8%A7%92%E5%BA%A6%E8%A7%84%E5%88%92%E4%BF%9D%E9%99%A9.webp",
       "rating": "7.8",
       "doubanUrl": "https://book.douban.com/subject/36105842/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=42532540813ab6e7bg0164f1",
@@ -4965,7 +4965,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E9%9B%AA%E7%90%83%E4%B8%93%E5%88%8A%C2%B7%E7%89%B9%E5%88%AB%E7%89%88%EF%BC%9A%E6%AE%B5%E6%B0%B8%E5%B9%B3%E6%8A%95%E8%B5%84%E9%97%AE%E7%AD%94%E5%BD%95%E6%8A%95%E8%B5%84%E9%80%BB%E8%BE%91%E7%AF%87.webp",
       "rating": "8.8",
       "doubanUrl": "https://book.douban.com/subject/35279134/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=238324d072206eb4238d918",
@@ -4979,7 +4979,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%95%99%E4%BD%A0%E8%AF%BB%E8%B4%A2%E6%8A%A5.webp",
       "rating": "7.3",
       "doubanUrl": "https://book.douban.com/subject/26663786/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=2a4325c0813ab820ag011183",
@@ -4993,7 +4993,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E7%BA%A2%E5%88%A9%E6%8C%87%E6%95%B0%E5%9F%BA%E9%87%91%E6%8A%95%E8%B5%84%E6%8C%87%E5%8D%97.webp",
       "rating": "6.6",
       "doubanUrl": "https://book.douban.com/subject/38202239/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=de2324c0813abb409g012ae6",
@@ -5007,7 +5007,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E6%8A%95%E8%B5%84%E8%80%85%E7%9A%84%E6%9C%AA%E6%9D%A5%EF%BC%88%E7%8F%8D%E8%97%8F%E7%89%88%EF%BC%89.webp",
       "rating": "8.7",
       "doubanUrl": "https://book.douban.com/subject/30313572/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=8f632810723fb5458f6b19b",
@@ -5021,7 +5021,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E5%AF%B9%E8%AF%9D%E6%AE%B5%E6%B0%B8%E5%B9%B3%EF%BC%9A%E5%81%9A%E8%87%AA%E5%B7%B1%E8%83%BD%E5%A4%9F%E5%96%9C%E6%AC%A2%E7%9A%84%E4%BA%8B%E6%83%85%E5%BE%88%E9%87%8D%E8%A6%81.webp",
       "rating": "8.8",
       "doubanUrl": "https://book.douban.com/subject/35279134/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=ff732100813abad23g019d52",
@@ -5035,7 +5035,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E6%99%AE%E9%80%9A%E4%BA%BA%E7%9A%84%E8%B4%A2%E5%AF%8C%E8%87%AA%E7%94%B1.webp",
       "rating": "7.5",
       "doubanUrl": "https://book.douban.com/subject/35276370/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=0cd329b0813abb058g01791b",
@@ -5049,7 +5049,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E5%B7%B4%E8%8F%B2%E7%89%B9%E8%87%B4%E8%82%A1%E4%B8%9C%E7%9A%84%E4%BF%A1.%20%E6%8A%95%E8%B5%84%E5%8E%9F%E5%88%99%E7%AF%87.webp",
       "rating": "7.5",
       "doubanUrl": "https://book.douban.com/subject/30359303/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=d6232430716aec97d620a10",
@@ -5063,7 +5063,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BB%B7%E5%80%BC%E6%8A%95%E8%B5%84%E4%BA%94%E9%83%A8%E6%9B%B2.webp",
       "rating": "8.7",
       "doubanUrl": "https://book.douban.com/subject/30416923/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=c0332a50721a4eefc03c35c",
@@ -5077,7 +5077,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E4%B8%8E%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%85%B1%E8%BF%9B%E5%8D%88%E9%A4%90%E6%97%B6%EF%BC%8C%E6%88%91%E9%A1%BF%E6%82%9F%E5%88%B0%E7%9A%845%E4%B8%AA%E7%9C%9F%E7%90%86%EF%BC%9A%E6%8E%A2%E5%AF%BB%E8%B4%A2%E5%AF%8C%E3%80%81%E6%99%BA%E6%85%A7%E4%B8%8E%E4%BB%B7%E5%80%BC%E6%8A%95%E8%B5%84%E7%9A%84%E8%BD%AC%E5%8F%98%E4%B9%8B%E6%97%85.webp",
       "rating": "8.2",
       "doubanUrl": "https://book.douban.com/subject/26427201/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=e183280071f8f0fee18f4cc",
@@ -5091,7 +5091,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E6%96%87%E6%98%8E%E3%80%81%E7%8E%B0%E4%BB%A3%E5%8C%96%E3%80%81%E4%BB%B7%E5%80%BC%E6%8A%95%E8%B5%84%E4%B8%8E%E4%B8%AD%E5%9B%BD.webp",
       "rating": "8.1",
       "doubanUrl": "https://book.douban.com/subject/34997975/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=6f5323f071bd7f7b6f521e8",
@@ -5105,7 +5105,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E6%88%98%E8%83%9C%E5%8D%8E%E5%B0%94%E8%A1%97%EF%BC%88%E5%85%B8%E8%97%8F%E7%89%88%EF%BC%89.webp",
       "rating": "8.3",
       "doubanUrl": "https://book.douban.com/subject/4772963/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=e7e320c05e2763e7e2297e5",
@@ -5119,7 +5119,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E6%8A%95%E8%B5%84%E4%B8%AD%E6%9C%80%E5%B8%B8%E7%8A%AF%E7%9A%84%E9%94%99%EF%BC%9A%E4%B8%8D%E5%8F%AF%E4%B8%8D%E7%9F%A5%E7%9A%84%E6%8A%95%E8%B5%84%E5%BF%83%E7%90%86%E4%B8%8E%E8%AE%A4%E7%9F%A5%E5%81%8F%E5%B7%AE%E8%AF%AF%E5%8C%BA.webp",
       "rating": "7.2",
       "doubanUrl": "https://book.douban.com/subject/36018992/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=0d632150813ab6e24g017ad2",
@@ -5133,7 +5133,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E6%88%91%E4%BB%8E%E8%BE%BE%E5%B0%94%E6%96%87%E9%82%A3%E9%87%8C%E5%AD%A6%E5%88%B0%E7%9A%84%E6%8A%95%E8%B5%84%E7%9F%A5%E8%AF%86.webp",
       "rating": "8.6",
       "doubanUrl": "https://book.douban.com/subject/37213040/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=b1b326b0813abb75ag014f79",
@@ -5161,7 +5161,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BF%9D%E5%8D%AB%E9%92%B1%E5%8C%85%EF%BC%9A%E5%AE%B6%E5%BA%AD%E8%B4%A2%E5%AF%8C%E6%96%B0%E6%96%B9%E7%A8%8B.webp",
       "rating": "6.8",
       "doubanUrl": "https://book.douban.com/subject/37190190/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=99932de0813ab98a0g012e7e",
@@ -5175,7 +5175,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E5%85%B1%E5%90%8C%E5%9F%BA%E9%87%91%E5%B8%B8%E8%AF%86%EF%BC%8810%E5%91%A8%E5%B9%B4%E7%BA%AA%E5%BF%B5%E7%89%88%EF%BC%89.webp",
       "rating": "8.0",
       "doubanUrl": "https://book.douban.com/subject/27153416/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=7d632970716980587d6d025",
@@ -5189,7 +5189,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E6%8A%95%E8%B5%84%E8%87%B3%E7%AE%80%EF%BC%9A%E4%BB%8E%E5%8E%9F%E7%82%B9%E5%87%BA%E5%8F%91%E6%9E%84%E5%BB%BA%E4%BB%B7%E5%80%BC%E6%8A%95%E8%B5%84%E4%BD%93%E7%B3%BB.webp",
       "rating": "8.7",
       "doubanUrl": "https://book.douban.com/subject/34912485/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=c0632ff071db38e8c06c716",
@@ -5203,7 +5203,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E9%9A%8F%E6%9C%BA%E6%BC%AB%E6%AD%A5%E7%9A%84%E5%82%BB%E7%93%9C.webp",
       "rating": "7.8",
       "doubanUrl": "https://book.douban.com/subject/34839690/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=7d9327605e10bf7d9560267",
@@ -5217,7 +5217,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E5%8A%9B%E5%93%A5%E8%AF%B4%E7%90%86%E8%B4%A2%EF%BC%9A%E6%89%8B%E6%8A%8A%E6%89%8B%E6%95%99%E4%BD%A0%E7%8E%A9%E8%BD%AC%E5%9F%BA%E9%87%91.webp",
       "rating": "7.7",
       "doubanUrl": "https://book.douban.com/subject/30264446/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=ec13277071543b00ec1e1cd",
@@ -5231,7 +5231,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BA%BA%E7%94%9F%E8%B4%A2%E5%AF%8C%E9%9D%A0%E5%BA%B7%E6%B3%A2.webp",
       "rating": "8.0",
       "doubanUrl": "https://book.douban.com/subject/37128565/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=b5e325b0813ab989eg01578a",
@@ -5245,7 +5245,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E5%AF%8C%E7%88%B8%E7%88%B8%E6%8A%95%E8%B5%84%E6%8C%87%E5%8D%97.webp",
       "rating": "8.4",
       "doubanUrl": "https://book.douban.com/subject/27153579/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=56632a305c44cf56687271e",
@@ -5259,7 +5259,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E6%9F%A5%E7%90%86%C2%B7%E8%8A%92%E6%A0%BC%E7%9A%84%E6%8A%95%E8%B5%84%E6%80%9D%E6%83%B3.webp",
       "rating": "7.2",
       "doubanUrl": "https://book.douban.com/subject/30488866/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=72732d40717dd553727b883",
@@ -5273,7 +5273,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E8%82%A1%E7%A5%A8%E5%A4%A7%E4%BD%9C%E6%89%8B%E6%93%8D%E7%9B%98%E6%9C%AF%EF%BC%9A%E8%9E%8D%E5%90%88%E6%97%B6%E9%97%B4%E5%92%8C%E4%BB%B7%E6%A0%BC%E7%9A%84%E5%88%A9%E5%BC%97%E8%8E%AB%E5%B0%94%E5%87%86%E5%88%99.webp",
       "rating": "8.4",
       "doubanUrl": "https://book.douban.com/subject/19952930/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=f09327905b29dcf09c59740",
@@ -5287,7 +5287,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E4%B8%80%E5%A6%82%E6%97%A2%E5%BE%80%EF%BC%9A%20%E4%B8%8D%E5%8F%98%E7%9A%84%E4%BA%BA%E6%80%A7%E4%B8%8E%E8%87%B4%E5%AF%8C%E5%BF%83%E6%80%81.webp",
       "rating": "7.2",
       "doubanUrl": "https://book.douban.com/subject/36810988/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=f8e322b0813ab8db0g01952e",
@@ -5301,7 +5301,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E4%B8%80%E4%BD%8D%E6%8A%95%E8%B5%84%E4%BA%BA%E7%9A%84%E9%98%85%E8%AF%BB%E3%80%81%E6%80%9D%E8%80%83%E4%B8%8E%E8%A7%81%E9%97%BB%EF%BC%9A63%E6%9C%AC%E6%9C%89%E7%94%A8%E6%9C%89%E8%B6%A3%E5%A5%BD%E4%B9%A6%E7%9A%84%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0.webp",
       "rating": "6.6",
       "doubanUrl": "https://book.douban.com/subject/36637602/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=0a932c90813ab85e9g019b9f",
@@ -5315,7 +5315,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/Simple%20Choices%20for%20a%20Richer%20Life.webp",
       "rating": "7.3",
       "doubanUrl": "https://book.douban.com/subject/37379930/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=52c42253643425f333843467a36473176317751373045373146374f483731767b2",
@@ -5329,7 +5329,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E6%BC%AB%E6%AD%A5%E5%8D%8E%E5%B0%94%E8%A1%97%EF%BC%88%E5%8E%9F%E4%B9%A6%E7%AC%AC13%E7%89%88%EF%BC%89.webp",
       "rating": "8.4",
       "doubanUrl": "https://book.douban.com/subject/37220253/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=77232330813ab9312g018232",
@@ -5343,7 +5343,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E7%AE%A1%E5%A5%BD%E5%9B%9B%E7%AC%94%E9%92%B1%20%E8%B4%A2%E5%AF%8C%E6%BB%9A%E9%9B%AA%E7%90%83.webp",
       "rating": "6.8",
       "doubanUrl": "https://book.douban.com/subject/36696360/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=f1532fe0813ab8753g013d09",
@@ -5357,7 +5357,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E5%AE%9A%E6%8A%95%E5%8D%81%E5%B9%B4%E8%B4%A2%E5%8A%A1%E8%87%AA%E7%94%B1.webp",
       "rating": "7.2",
       "doubanUrl": "https://book.douban.com/subject/34836784/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=49d32d20719997e949dba3b",
@@ -5371,7 +5371,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E8%B4%A2%E5%AF%8C%E7%9A%84%E7%9C%9F%E7%9B%B8.webp",
       "rating": "7.6",
       "doubanUrl": "https://book.douban.com/subject/36687475/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=ef1329c0813ababe6g0130d1",
@@ -5385,7 +5385,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E7%AE%80%E5%8D%95%E8%87%B4%E5%AF%8C%EF%BC%9A%E5%AE%9E%E7%8E%B0%E8%B4%A2%E5%8A%A1%E8%87%AA%E7%94%B1%E4%B8%8E%E5%AF%8C%E8%B6%B3%E4%BA%BA%E7%94%9F%E7%9A%84%E8%B7%AF%E7%BA%BF%E5%9B%BE.webp",
       "rating": "8.0",
       "doubanUrl": "https://book.douban.com/subject/37169307/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=c3f32970813ab9918g01643e",
@@ -5399,7 +5399,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E6%85%A2%E6%85%A2%E5%8F%98%E5%AF%8C.webp",
       "rating": "7.6",
       "doubanUrl": "https://book.douban.com/subject/33437521/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=861320907186fbcb861428a",
@@ -5413,7 +5413,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E5%A4%8D%E5%88%A9%EF%BC%9A%E5%85%A8%E7%90%83%E9%A1%B6%E5%B0%96%E6%8A%95%E8%B5%84%E8%80%85%E7%9A%8431%E8%8A%82%E8%AE%A4%E7%9F%A5%E4%B8%8E%E5%86%B3%E7%AD%96%E6%80%9D%E7%BB%B4%E8%AF%BE.webp",
       "rating": "8.0",
       "doubanUrl": "https://book.douban.com/subject/36998491/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=f7d32730813ab9423g0162bb",
@@ -5427,7 +5427,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E5%BD%BC%E5%BE%97%C2%B7%E6%9E%97%E5%A5%87%E7%9A%84%E6%88%90%E5%8A%9F%E6%8A%95%E8%B5%84%EF%BC%88%E5%85%B8%E8%97%8F%E7%89%88%EF%BC%89.webp",
       "rating": "9.1",
       "doubanUrl": "https://book.douban.com/subject/4827219/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=cd632df05e4e8acd67586ab",
@@ -5441,7 +5441,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E5%91%A8%E6%9C%9F.webp",
       "rating": "7.8",
       "doubanUrl": "https://book.douban.com/subject/30443502/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=af132b10717c563aaf1555f",
@@ -5455,7 +5455,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E6%BB%9A%E9%9B%AA%E7%90%83%EF%BC%9A%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%92%8C%E4%BB%96%E7%9A%84%E8%B4%A2%E5%AF%8C%E4%BA%BA%E7%94%9F%EF%BC%88%E5%A5%97%E8%A3%85%E5%85%B12%E5%86%8C%EF%BC%89.webp",
       "rating": "7.6",
       "doubanUrl": "https://book.douban.com/subject/3605924/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=75d327605dd94175d0ee94a",
@@ -5469,7 +5469,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E6%9C%89%E9%92%B1%E4%BA%BA%E5%92%8C%E4%BD%A0%E6%83%B3%E7%9A%84%E4%B8%8D%E4%B8%80%E6%A0%B7.webp",
       "rating": "8.6",
       "doubanUrl": "https://book.douban.com/subject/38226186/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=fd232e40720a8cd2fd23457",
@@ -5483,7 +5483,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E4%B8%80%E6%9C%AC%E4%B9%A6%E8%AF%BB%E6%87%82%E8%B4%A2%E6%8A%A5.webp",
       "rating": "8.7",
       "doubanUrl": "https://book.douban.com/subject/36076424/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=15332930813ab7572g018073",
@@ -5497,7 +5497,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E9%95%BF%E8%B5%A2%E6%8A%95%E8%B5%84.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/35248091/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=8a132bd072956c2a8a19861",
@@ -5511,7 +5511,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E5%B7%B4%E8%8F%B2%E7%89%B9%E4%BC%A0%EF%BC%88%E7%BA%AA%E5%BF%B5%E7%89%88%EF%BC%89.webp",
       "rating": "8.4",
       "doubanUrl": "https://book.douban.com/subject/25749745/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=0ef32320543c290efcb91aa",
@@ -5525,7 +5525,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BF%9D%E9%99%A9%E4%B8%A5%E9%80%89%E6%8C%87%E5%8D%97.webp",
       "rating": "8.1",
       "doubanUrl": "https://book.douban.com/subject/35422107/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=1e0327d0723b634f1e054f1",
@@ -5539,7 +5539,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E9%87%91%E9%92%B1%E7%9A%84%E8%89%BA%E6%9C%AF.webp",
       "rating": "7.7",
       "doubanUrl": "https://book.douban.com/subject/37437589/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=c6032f00813abb0a2g019f7e",
@@ -5553,7 +5553,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E8%82%A5%E5%B0%BE%E6%95%88%E5%BA%94.webp",
       "rating": "7.7",
       "doubanUrl": "https://book.douban.com/subject/35989414/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=fd132ac0813ab70f8g016eb9",
@@ -5567,7 +5567,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E5%B7%B4%E8%8F%B2%E7%89%B9%E4%B9%8B%E9%81%93%EF%BC%88%E5%8E%9F%E4%B9%A6%E7%AC%AC3%E7%89%88%EF%BC%89.webp",
       "rating": "8.8",
       "doubanUrl": "https://book.douban.com/subject/35300401/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=4dd323305934c44ddfdc1c0",
@@ -5595,7 +5595,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BD%A0%E7%9A%84%E7%AC%AC%E4%B8%80%E6%9C%AC%E4%BF%9D%E9%99%A9%E6%8C%87%E5%8D%97.webp",
       "rating": "8.3",
       "doubanUrl": "https://book.douban.com/subject/30302000/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=00a327e07166cd9100a0a11",
@@ -5609,7 +5609,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E8%B4%A2%E5%8A%A1%E8%87%AA%E7%94%B1%E7%AC%AC%E4%B8%80%E8%AF%BE.webp",
       "rating": "7.0",
       "doubanUrl": "https://book.douban.com/subject/35381506/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=38332040813ab6e1ag011a0c",
@@ -5623,7 +5623,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E6%8C%87%E6%95%B0%E5%9F%BA%E9%87%91%E6%8A%95%E8%B5%84%E6%8C%87%E5%8D%97.webp",
       "rating": "8.1",
       "doubanUrl": "https://book.douban.com/subject/27204860/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=d6b324105e0e02d6b1ec8cf",
@@ -5637,7 +5637,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E9%9D%9E%E5%AF%B9%E7%A7%B0%E9%A3%8E%E9%99%A9.webp",
       "rating": "8.2",
       "doubanUrl": "https://book.douban.com/subject/30417612/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=26a32c10716d376726aee58",
@@ -5651,7 +5651,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E5%91%A8%E6%9C%9F%E3%80%81%E4%BC%B0%E5%80%BC%E4%B8%8E%E4%BA%BA%E6%80%A7.webp",
       "rating": "8.3",
       "doubanUrl": "https://book.douban.com/subject/36576111/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=4e932c70813ab8609g0186c4",
@@ -5665,7 +5665,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E8%A1%8C%E7%A8%B3%E8%87%B4%E8%BF%9C%EF%BC%9A%E4%BB%B7%E5%80%BC%E6%8A%95%E8%B5%84%E7%9A%84%E5%BA%95%E5%B1%82%E9%80%BB%E8%BE%91.webp",
       "rating": "7.5",
       "doubanUrl": "https://book.douban.com/subject/36402479/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=d3f32f80813ab8024g017c9d",
@@ -5679,7 +5679,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E6%99%AE%E9%80%9A%E4%BA%BA%E5%A6%82%E4%BD%95%E4%BF%9D%E5%8D%AB%E8%87%AA%E5%B7%B1%E7%9A%84%E8%B4%A2%E5%AF%8C.webp",
       "rating": "6.5",
       "doubanUrl": "https://book.douban.com/subject/36320902/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=e76325e0813ab9726g015e13",
@@ -5693,7 +5693,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E6%9F%A5%E7%90%86%C2%B7%E8%8A%92%E6%A0%BC%E7%9A%84%E6%99%BA%E6%85%A7%EF%BC%9A%E6%8A%95%E8%B5%84%E7%9A%84%E6%A0%BC%E6%A0%85%E7%90%86%E8%AE%BA%EF%BC%88%E5%8E%9F%E4%B9%A6%E7%AC%AC2%E7%89%88%EF%BC%89.webp",
       "rating": "7.7",
       "doubanUrl": "https://book.douban.com/subject/26374572/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=f8032880813ab85b2g01790b",
@@ -5707,7 +5707,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E5%BC%A0%E6%96%B0%E6%B0%91%E6%95%99%E4%BD%A0%E8%AF%BB%E8%B4%A2%E6%8A%A5.webp",
       "rating": "8.3",
       "doubanUrl": "https://book.douban.com/subject/36162233/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=a6932010813ab789bg0155e6",
@@ -5721,7 +5721,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E5%A4%8D%E5%88%A9%E4%BA%BA%E7%94%9F.webp",
       "rating": "7.2",
       "doubanUrl": "https://book.douban.com/subject/37232159/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=464321e0813ab9d84g01761b",
@@ -5735,7 +5735,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E8%AF%81%E5%88%B8%E5%88%86%E6%9E%90%EF%BC%88%E5%85%A8%E6%96%B0%E5%8D%87%E7%BA%A7%E7%89%88%EF%BC%89.webp",
       "rating": "9.4",
       "doubanUrl": "https://book.douban.com/subject/37375296/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=89c32460813aba25fg01310e",
@@ -5749,7 +5749,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E8%B7%B3%E7%9D%80%E8%B8%A2%E8%B8%8F%E8%88%9E%E5%8E%BB%E4%B8%8A%E7%8F%AD%EF%BC%9A%E5%B7%B4%E8%8F%B2%E7%89%B9%E7%9A%84%E6%8A%95%E8%B5%84%E4%B8%8E%E4%BA%BA%E7%94%9F.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/27187084/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=20932580715608ef2094493",
@@ -5777,7 +5777,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E6%8A%95%E8%B5%84%E7%AC%AC1%E8%AF%BE.webp",
       "rating": "8.2",
       "doubanUrl": "https://book.douban.com/subject/36295222/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=89b322f0813aba568g0116d0",
@@ -5791,7 +5791,7 @@
       "categories": [
         "投资"
       ],
-      "cover": null,
+      "cover": "covers/%E5%B7%B4%E6%AF%94%E4%BC%A6%E6%9C%80%E5%AF%8C%E6%9C%89%E7%9A%84%E4%BA%BA.webp",
       "rating": "7.5",
       "doubanUrl": "https://book.douban.com/subject/26628808/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=34f32f30813aba09eg013b63",
@@ -6743,7 +6743,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E8%80%81%E6%9D%BF%E6%98%AF%E6%80%8E%E6%A0%B7%E7%82%BC%E6%88%90%E7%9A%84.webp",
       "rating": "7.0",
       "doubanUrl": "https://book.douban.com/subject/1224779/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=c7332210813aba1f3g017987",
@@ -6757,7 +6757,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E6%88%91%E5%9C%A8%E9%80%9A%E7%94%A8%E6%B1%BD%E8%BD%A6%E7%9A%84%E5%B2%81%E6%9C%88.webp",
       "rating": "8.3",
       "doubanUrl": "https://book.douban.com/subject/35429213/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=a6c3250072377333a6c7b53",
@@ -6771,7 +6771,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E9%BB%91%E7%9F%B3%E4%BC%A0.webp",
       "rating": "6.4",
       "doubanUrl": "https://book.douban.com/subject/38175343/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=620326e0813abb3d0g019b1c",
@@ -6785,7 +6785,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E5%88%9B%E9%80%A0%EF%BC%9A%E7%94%A8%E9%9D%9E%E4%BC%A0%E7%BB%9F%E6%96%B9%E5%BC%8F%E5%81%9A%E6%9C%89%E4%BB%B7%E5%80%BC%E7%9A%84%E4%BA%8B.webp",
       "rating": "8.3",
       "doubanUrl": "https://book.douban.com/subject/36071759/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=13832ac0813ab725fg018645",
@@ -6799,7 +6799,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E8%AE%A9%E5%A4%A7%E8%B1%A1%E9%A3%9E.webp",
       "rating": "7.7",
       "doubanUrl": "https://book.douban.com/subject/26981115/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=855326f05d0f0b85503ade1",
@@ -6813,7 +6813,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E5%B9%95%E5%90%8E%E4%BA%A7%E5%93%81%EF%BC%9A%E6%89%93%E9%80%A0%E7%AA%81%E7%A0%B4%E5%BC%8F%E4%BA%A7%E5%93%81%E6%80%9D%E7%BB%B4%EF%BC%88%E5%85%A8%E5%BD%A9%EF%BC%89.webp",
       "rating": "8.3",
       "doubanUrl": "https://book.douban.com/subject/33396395/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=e9c326407187b524e9c1560",
@@ -6827,7 +6827,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E5%B8%B8%E5%8F%98%E4%B8%8E%E9%95%BF%E9%9D%92_%E9%80%9A%E8%BF%87%E5%8F%98%E9%9D%A9%E6%9E%84%E5%BB%BA%E5%8D%8E%E4%B8%BA%E7%BB%84%E7%BB%87%E7%BA%A7%E8%83%BD%E5%8A%9B.webp",
       "rating": "8.3",
       "doubanUrl": "https://book.douban.com/subject/36864762/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=5b432c50813aba5d3g015fee",
@@ -6841,7 +6841,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E7%BB%8F%E8%90%A5%E5%8D%81%E4%BA%8C%E6%9D%A1.webp",
       "rating": "8.3",
       "doubanUrl": "https://book.douban.com/subject/36420440/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=cd932dc0813ab7eb2g011984",
@@ -6855,7 +6855,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E5%B0%8F%E7%B1%B3%E5%88%9B%E4%B8%9A%E6%80%9D%E8%80%83.webp",
       "rating": "8.2",
       "doubanUrl": "https://book.douban.com/subject/36057097/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=43832a10813ab703dg011c78",
@@ -6869,7 +6869,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E5%B2%A9%E7%94%B0%E5%85%88%E7%94%9F%EF%BC%9A%E4%BB%BB%E5%A4%A9%E5%A0%82%E4%BC%A0%E5%A5%87%E7%A4%BE%E9%95%BF%E5%A6%82%E6%98%AF%E8%AF%B4.webp",
       "rating": "7.7",
       "doubanUrl": "https://book.douban.com/subject/35506252/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=ce432c007256dcebce440a9",
@@ -6883,7 +6883,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BB%8E0%E5%88%B01%EF%BC%9A%E5%BC%80%E5%90%AF%E5%95%86%E4%B8%9A%E4%B8%8E%E6%9C%AA%E6%9D%A5%E7%9A%84%E7%A7%98%E5%AF%86.webp",
       "rating": "7.5",
       "doubanUrl": "https://book.douban.com/subject/26297606/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=3973284058a49f39706f0c0",
@@ -6897,7 +6897,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E5%A2%9E%E9%95%BF%E9%BB%91%E5%AE%A2.webp",
       "rating": "8.3",
       "doubanUrl": "https://book.douban.com/subject/27593848/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=0c8326e05e12740c876a134",
@@ -6911,7 +6911,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E8%BF%90%E8%90%A5%E4%B9%8B%E5%85%89%EF%BC%9A%E6%88%91%E7%9A%84%E4%BA%92%E8%81%94%E7%BD%91%E8%BF%90%E8%90%A5%E6%96%B9%E6%B3%95%E8%AE%BA%E4%B8%8E%E8%87%AA%E7%99%BD2.0.webp",
       "rating": "8.0",
       "doubanUrl": "https://book.douban.com/subject/30370639/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=7dd32d007159f0cb7dd1beb",
@@ -6925,7 +6925,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E7%A9%BF%E8%B6%8A%E5%AF%92%E5%86%AC%EF%BC%9A%E5%88%9B%E4%B8%9A%E8%80%85%E7%9A%84%E8%9E%8D%E8%B5%84%E7%AD%96%E7%95%A5%E4%B8%8E%E7%8B%AC%E8%A7%92%E5%85%BD%E6%80%9D%E7%BB%B4.webp",
       "rating": "8.2",
       "doubanUrl": "https://book.douban.com/subject/34913571/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=acf3291071a3542bacf8a9f",
@@ -6939,7 +6939,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E8%83%96%E4%B8%9C%E6%9D%A5%20%E4%BA%8E%E4%B8%9C%E6%9D%A5%20%E5%A4%A7%E5%99%A8%E5%BF%85%E6%88%90%E8%83%96%E4%B8%9C%E6%9D%A5%E7%9A%84%E7%BE%8E%E5%A5%BD%E4%BC%81%E4%B8%9A%E4%B9%8B%E8%B7%AF.webp",
       "rating": "7.5",
       "doubanUrl": "https://book.douban.com/subject/37317748/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=e1d321b0813ab95f6g016bb1",
@@ -6953,7 +6953,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E5%B0%86%E5%BF%83%E6%B3%A8%E5%85%A5.webp",
       "rating": "8.1",
       "doubanUrl": "https://book.douban.com/subject/6080059/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=1ee32e705935091ee780501",
@@ -6967,7 +6967,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E5%A6%82%E4%BD%95%E5%BC%80%E4%B8%80%E5%AE%B6%E5%B0%8F%E8%80%8C%E7%BE%8E%E7%9A%84%E5%BA%97.webp",
       "rating": "8.2",
       "doubanUrl": "https://book.douban.com/subject/35714434/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=baf32110729c7061bafd96c",
@@ -6981,7 +6981,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E5%81%9A%E5%AF%B9%E4%BA%A7%E5%93%81.webp",
       "rating": "8.2",
       "doubanUrl": "https://book.douban.com/subject/35607961/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=254322a0726fbf1125472c9",
@@ -6995,7 +6995,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E5%8D%8E%E4%B8%BA%E4%B8%89%E5%8D%81%E5%B9%B4%E2%80%94%E2%80%94%E4%BB%8E%E4%B8%AD%E5%9B%BD%E5%87%BA%E5%8F%91%E7%9A%84%E5%85%A8%E7%90%83%E5%8C%96.webp",
       "rating": "7.8",
       "doubanUrl": "https://book.douban.com/subject/36351833/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=15332a60813ab7c92g010080",
@@ -7009,7 +7009,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E5%8D%8E%E4%B8%BA%E8%AE%BF%E8%B0%88%E5%BD%95.webp",
       "rating": "8.6",
       "doubanUrl": "https://book.douban.com/subject/35323588/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=6ba32140722e27676baa34f",
@@ -7023,7 +7023,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E4%B8%80%E5%BE%80%E6%97%A0%E5%89%8D%EF%BC%9A%E5%B0%8F%E7%B1%B3%E5%8D%81%E5%91%A8%E5%B9%B4%20%E9%9B%B7%E5%86%9B%E5%85%AC%E5%BC%80%E6%BC%94%E8%AE%B2%E5%85%A8%E6%96%87.webp",
       "rating": "8.0",
       "doubanUrl": "https://book.douban.com/subject/35174681/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=6be32b2081312d000g0159a2",
@@ -7037,7 +7037,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E7%A1%85%E8%B0%B7%E5%A2%9E%E9%95%BF%E9%BB%91%E5%AE%A2%E5%AE%9E%E6%88%98%E7%AC%94%E8%AE%B0.webp",
       "rating": "8.9",
       "doubanUrl": "https://book.douban.com/subject/30186119/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=29432c40719710e429448a1",
@@ -7051,7 +7051,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E4%B9%90%E9%AB%98%E4%BC%A0%EF%BC%88%E4%B9%90%E9%AB%98%E5%AE%B6%E6%97%8F%E5%94%AF%E4%B8%80%E6%8E%88%E6%9D%83%E5%AE%98%E6%96%B9%E4%BC%A0%E8%AE%B0%EF%BC%89.webp",
       "rating": "6.4",
       "doubanUrl": "https://book.douban.com/subject/36790868/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=37d32150813ab8a0ag011c33",
@@ -7065,7 +7065,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E5%8D%8E%E4%B8%BA%E6%88%90%E9%95%BF%E4%B9%8B%E8%B7%AF%EF%BC%9A%E5%BD%B1%E5%93%8D%E5%8D%8E%E4%B8%BA%E7%9A%8422%E4%B8%AA%E5%85%B3%E9%94%AE%E4%BA%8B%E4%BB%B6.webp",
       "rating": "8.0",
       "doubanUrl": "https://book.douban.com/subject/35216808/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=1f732de07207dc2c1f7c832",
@@ -7079,7 +7079,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E7%AE%A1%E7%90%86%E7%9A%84%E5%AE%9E%E8%B7%B5.webp",
       "rating": "9.0",
       "doubanUrl": "https://book.douban.com/subject/30384057/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=d2132b7071667756d21fd9b",
@@ -7093,7 +7093,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E9%9B%B6%E5%94%AE%E7%9A%84%E5%93%B2%E5%AD%A6.webp",
       "rating": "8.1",
       "doubanUrl": "https://book.douban.com/subject/26270679/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=11032a1058990c110e3b83e",
@@ -7107,7 +7107,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E6%9C%AA%E6%9D%A5%E4%B8%96%E7%95%8C%E7%9A%84%E5%B9%B8%E5%AD%98%E8%80%85.webp",
       "rating": "7.6",
       "doubanUrl": "https://book.douban.com/subject/30259509/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=b7632c90715c01b7b766b2a",
@@ -7121,7 +7121,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E9%87%8D%E6%96%B0%E5%AE%9A%E4%B9%89%E5%85%AC%E5%8F%B8%EF%BC%9A%E8%B0%B7%E6%AD%8C%E6%98%AF%E5%A6%82%E4%BD%95%E8%BF%90%E8%90%A5%E7%9A%84.webp",
       "rating": "8.2",
       "doubanUrl": "https://book.douban.com/subject/26582822/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=82d329d07186fbb182d1e1d",
@@ -7135,7 +7135,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E6%B2%B8%E8%85%BE%E6%96%B0%E5%8D%81%E5%B9%B4%EF%BC%9A%E7%A7%BB%E5%8A%A8%E4%BA%92%E8%81%94%E7%BD%91%E4%B8%9B%E6%9E%97%E9%87%8C%E7%9A%84%E5%8B%87%E6%95%A2%E7%A9%BF%E8%B6%8A%E8%80%85%EF%BC%88%E5%A5%97%E8%A3%85%E5%85%B12%E5%86%8C%EF%BC%89.webp",
       "rating": "8.1",
       "doubanUrl": "https://book.douban.com/subject/35567300/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=95332d70726c2a90953daed",
@@ -7149,7 +7149,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E9%87%8D%E6%96%B0%E5%AE%9A%E4%B9%89%E5%9B%A2%E9%98%9F%EF%BC%9A%E8%B0%B7%E6%AD%8C%E5%A6%82%E4%BD%95%E5%B7%A5%E4%BD%9C.webp",
       "rating": "8.3",
       "doubanUrl": "https://book.douban.com/subject/26608585/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=508321205c31d7508645755",
@@ -7163,7 +7163,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E5%81%9A%E7%94%9F%E6%84%8F%E7%9A%84%E8%89%BA%E6%9C%AF%EF%BC%88%E5%85%A8%E6%96%B0%E5%8D%87%E7%BA%A7%E7%89%88%EF%BC%89.webp",
       "rating": "7.9",
       "doubanUrl": "https://book.douban.com/subject/1073106/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=71e32b205de40d71e162630",
@@ -7177,7 +7177,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E6%B2%B8%E8%85%BE%E5%8D%81%E4%BA%94%E5%B9%B4%EF%BC%9A%E4%B8%AD%E5%9B%BD%E4%BA%92%E8%81%94%E7%BD%911995-2009%EF%BC%88%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%89.webp",
       "rating": "8.1",
       "doubanUrl": "https://book.douban.com/subject/3816827/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=9de32770813ab6d14g013223",
@@ -7191,7 +7191,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E4%B8%8D%E6%8B%98%E4%B8%80%E6%A0%BC%EF%BC%9A%E7%BD%91%E9%A3%9E%E7%9A%84%E8%87%AA%E7%94%B1%E4%B8%8E%E8%B4%A3%E4%BB%BB%E5%B7%A5%E4%BD%9C%E6%B3%95.webp",
       "rating": "8.2",
       "doubanUrl": "https://book.douban.com/subject/35102294/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=04d32ae0721b9f6004dff5c",
@@ -7205,7 +7205,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E4%B8%B0%E7%94%B0%E6%A8%A1%E5%BC%8F%EF%BC%9A%E7%B2%BE%E7%9B%8A%E5%88%B6%E9%80%A0%E7%9A%8414%E9%A1%B9%E7%AE%A1%E7%90%86%E5%8E%9F%E5%88%99%EF%BC%88%E7%8F%8D%E8%97%8F%E7%89%88%EF%BC%89.webp",
       "rating": "7.8",
       "doubanUrl": "https://book.douban.com/subject/26703782/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=d36320e05d0993d3629f7d6",
@@ -7219,7 +7219,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E8%8C%85%E5%8F%B0%E4%BC%A0.webp",
       "rating": "6.6",
       "doubanUrl": "https://book.douban.com/subject/36696697/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=48e329e0813ab875ag0188c9",
@@ -7233,7 +7233,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E4%B8%BA%E6%88%90%E6%9E%9C%E8%80%8C%E7%AE%A1%E7%90%86.webp",
       "rating": "8.9",
       "doubanUrl": "https://book.douban.com/subject/35067426/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=b80329b0813ab888fg019d26",
@@ -7247,7 +7247,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E9%A9%AC%E6%96%AF%E5%85%8B%EF%BC%9A%E9%87%8D%E5%9B%9E%E5%A4%AA%E7%A9%BA.webp",
       "rating": "8.3",
       "doubanUrl": "https://book.douban.com/subject/38385777/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=c2d32b90813abb6a8g016c61",
@@ -7261,7 +7261,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E5%9F%BA%E4%B8%9A%E9%95%BF%E9%9D%92%EF%BC%88%E7%8F%8D%E8%97%8F%E7%89%88%EF%BC%89.webp",
       "rating": "8.1",
       "doubanUrl": "https://book.douban.com/subject/4050758/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=4993214059b411499dc1b44",
@@ -7275,7 +7275,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E5%AF%8C%E7%94%B2%E7%BE%8E%E5%9B%BD%EF%BC%9A%E6%B2%83%E5%B0%94%E7%8E%9B%E5%88%9B%E5%A7%8B%E4%BA%BA%E5%B1%B1%E5%A7%86%C2%B7%E6%B2%83%E5%B0%94%E9%A1%BF%E8%87%AA%E4%BC%A0.webp",
       "rating": "8.2",
       "doubanUrl": "https://book.douban.com/subject/26411602/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=29f320c05acd2c29f3608f1",
@@ -7289,7 +7289,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E5%85%AC%E5%8F%B8%E7%9A%84%E6%A6%82%E5%BF%B5.webp",
       "rating": "8.4",
       "doubanUrl": "https://book.douban.com/subject/1759797/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=b2432510813abbcbeg019e09",
@@ -7303,7 +7303,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E5%88%9B%E6%96%B0%E8%80%85%E7%9A%84%E7%AA%98%E5%A2%83.webp",
       "rating": "8.9",
       "doubanUrl": "https://book.douban.com/subject/35148452/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=7d532f107193a88f7d5ffeb",
@@ -7317,7 +7317,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E5%BC%A0%E4%B8%80%E9%B8%A3%E7%AE%A1%E7%90%86%E6%97%A5%E5%BF%97.webp",
       "rating": "6.6",
       "doubanUrl": "https://book.douban.com/subject/35818731/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=8f132b10813ab6c62g013a7b",
@@ -7331,7 +7331,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E4%B8%B0%E7%94%B0%E7%94%9F%E4%BA%A7%E6%96%B9%E5%BC%8F.webp",
       "rating": "8.3",
       "doubanUrl": "https://book.douban.com/subject/1792212/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=d39322f0813ab8db2g01897d",
@@ -7345,7 +7345,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E4%B8%80%E5%BE%80%E6%97%A0%E5%89%8D.webp",
       "rating": "8.0",
       "doubanUrl": "https://book.douban.com/subject/35174681/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=50732ef071f827db507bad1",
@@ -7359,7 +7359,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E8%B0%B7%E6%AD%8C%E5%92%8C%E4%BA%9A%E9%A9%AC%E9%80%8A%E5%A6%82%E4%BD%95%E5%81%9A%E4%BA%A7%E5%93%81.webp",
       "rating": "7.7",
       "doubanUrl": "https://book.douban.com/subject/25879027/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=a3332cc0715c01aba33a5f2",
@@ -7373,7 +7373,7 @@
       "categories": [
         "开店·创业·商业·产品"
       ],
-      "cover": null,
+      "cover": "covers/%E8%85%BE%E8%AE%AF%E4%BC%A01998-2016%EF%BC%9A%E4%B8%AD%E5%9B%BD%E4%BA%92%E8%81%94%E7%BD%91%E5%85%AC%E5%8F%B8%E8%BF%9B%E5%8C%96%E8%AE%BA.webp",
       "rating": "7.8",
       "doubanUrl": "https://book.douban.com/subject/26929955/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=51732ec05699575171090a9",
@@ -7429,7 +7429,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E7%BD%91%EF%BC%9A%E9%98%BF%E5%8A%A0%E8%A5%BF%E8%87%AA%E4%BC%A0.webp",
       "rating": "9.2",
       "doubanUrl": "https://book.douban.com/subject/30164685/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=c2632db05e3809c263d301b",
@@ -7443,7 +7443,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E8%B4%9D%E4%BD%90%E6%96%AF%E4%BC%A0.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/35575892/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=8f732b80726c187a8f7c44f",
@@ -7457,7 +7457,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E6%9E%97%E5%BE%BD%E5%9B%A0%EF%BC%9A%E4%B8%8D%E6%85%8C%E4%B8%8D%E5%BF%99%E7%9A%84%E5%9D%9A%E5%BC%BA.webp",
       "rating": "7.1",
       "doubanUrl": "https://book.douban.com/subject/30132617/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=a2332ce0813ab8c3cg011cce",
@@ -7471,7 +7471,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E6%AD%8C%E5%BE%B7%E8%B0%88%E8%AF%9D%E5%BD%95.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/35724858/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=a6e32cf05c8ee1a6e6bc761",
@@ -7485,7 +7485,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E6%9D%8E%E5%B0%8F%E9%BE%99%EF%BC%9A%E7%A5%9E%E8%AF%9D%E5%92%8C%E7%9C%9F%E5%AE%9E.webp",
       "rating": "9.1",
       "doubanUrl": "https://book.douban.com/subject/35467916/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=c2f32040813ab7f9eg0114af",
@@ -7499,7 +7499,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E6%88%91%E5%BF%83%E5%BD%92%E5%A4%84%E6%98%AF%E6%95%A6%E7%85%8C%EF%BC%9A%E6%A8%8A%E9%94%A6%E8%AF%97%E8%87%AA%E8%BF%B0.webp",
       "rating": "8.0",
       "doubanUrl": "https://book.douban.com/subject/34799573/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=57932e00719bdcf4579d9fe",
@@ -7513,7 +7513,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E6%9D%9C%E7%94%AB%E8%AF%84%E4%BC%A0%EF%BC%88%E5%85%A8%E4%B8%89%E5%86%8C%EF%BC%89.webp",
       "rating": "9.2",
       "doubanUrl": "https://book.douban.com/subject/1130448/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=ed332a7072b9523eed35308",
@@ -7527,7 +7527,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E7%BB%9D%E9%9D%9E%E5%81%B6%E7%84%B6.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/19949881/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=1bf32a005ae2791bf06c5b9",
@@ -7541,7 +7541,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BA%BA%E7%94%9F%E7%94%B1%E6%88%91.webp",
       "rating": "7.8",
       "doubanUrl": "https://book.douban.com/subject/35097551/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=f3e32eb071e74637f3e8311",
@@ -7555,7 +7555,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E6%88%91%E7%9A%84%E4%B8%80%E7%94%9F%E7%95%A5%E5%B0%8F%E4%BA%8E%E7%BE%8E%E5%9B%BD%E7%8E%B0%E4%BB%A3%E5%8F%B2%EF%BC%9A%E5%87%AF%E7%91%9F%E7%90%B3%C2%B7%E6%A0%BC%E9%9B%B7%E5%8E%84%E5%A7%86%E8%87%AA%E4%BC%A0.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/27599200/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=08f3294071600c0808fdedd",
@@ -7569,7 +7569,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BA%BA%E7%94%9F%E5%BE%97%E9%81%87%E8%8B%8F%E4%B8%9C%E5%9D%A1.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/37194626/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=3e4329d0813ab9e2bg013519",
@@ -7583,7 +7583,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E6%B0%91%E5%9B%BD%E5%A4%A7%E5%B8%88%E5%88%97%E4%BC%A0%20%C2%B7%20%E5%82%85%E6%96%AF%E5%B9%B4.webp",
       "rating": null,
       "doubanUrl": null,
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=773320b0813ab6be0g018548",
@@ -7597,7 +7597,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E9%92%B1%E5%AD%A6%E6%A3%AE.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/author/125289/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=c7a329b0813ab6963g017e2f",
@@ -7611,7 +7611,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E6%AF%9B%E5%A7%86%E8%87%AA%E4%BC%A0.webp",
       "rating": "8.7",
       "doubanUrl": "https://book.douban.com/subject/30162906/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=47c32f80813ab7c3eg01965e",
@@ -7625,7 +7625,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E5%8F%91%E7%8E%B0%E7%9A%84%E4%B9%90%E8%B6%A3.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/26776967/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=7af32ba05e01507af3447c7",
@@ -7639,7 +7639,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E7%BB%B4%E7%89%B9%E6%A0%B9%E6%96%AF%E5%9D%A6%E4%BC%A0%EF%BC%9A%E5%A4%A9%E6%89%8D%E4%B9%8B%E4%B8%BA%E8%B4%A3%E4%BB%BB.webp",
       "rating": "9.1",
       "doubanUrl": "https://book.douban.com/subject/6152040/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=0ea320005e3c810ea1cf0c4",
@@ -7667,7 +7667,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E5%A4%A7%E5%B8%88%E5%B7%A8%E5%8C%A0.webp",
       "rating": "7.5",
       "doubanUrl": "https://book.douban.com/subject/34812473/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=b5b32620719f48f8b5b950b",
@@ -7681,7 +7681,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E5%B1%A0%E5%91%A6%E5%91%A6%E4%BC%A0.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/26682962/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=c0c3208071ca4d47c0c7de2",
@@ -7695,7 +7695,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E6%98%A8%E6%97%A5%E7%9A%84%E4%B8%96%E7%95%8C.webp",
       "rating": "9.3",
       "doubanUrl": "https://book.douban.com/subject/27615361/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=80a324f0716b1a6480af682",
@@ -7709,7 +7709,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E6%9E%97%E5%BE%BD%E5%9B%A0%E4%BC%A0.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/26659926/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=df3325b0813ab7e30g0189d9",
@@ -7723,7 +7723,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E6%9D%A8%E6%8C%AF%E5%AE%81%EF%BC%9A%E3%80%8C%E4%B8%AA%E4%BA%BA%E7%9A%84%E7%94%9F%E5%91%BD%EF%BC%8C%E5%9C%A8%E5%AE%87%E5%AE%99%E4%B9%8B%E9%97%B4%E6%98%AF%E9%9D%9E%E5%B8%B8%E6%B8%BA%E5%B0%8F%E7%9A%84%E4%BA%8B%E6%83%85%E3%80%8D%EF%BC%88%E8%BD%BB%E7%BA%AA%E5%AE%9E%EF%BC%89.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/author/4541601/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=7ba322b0813aba93eg01871c",
@@ -7737,7 +7737,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E8%83%A1%E9%80%82%E5%9B%9B%E5%8D%81%E8%87%AA%E8%BF%B0.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/21362933/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=3ac322305c49183acd133c4",
@@ -7751,7 +7751,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E9%BB%84%E6%B2%B3%E9%9D%92%E5%B1%B1%EF%BC%9A%E9%BB%84%E4%BB%81%E5%AE%87%E5%9B%9E%E5%BF%86%E5%BD%95%EF%BC%88%E7%B2%BE%E8%A3%85%E7%89%88%EF%BC%89.webp",
       "rating": "8.4",
       "doubanUrl": "https://book.douban.com/subject/1051231/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=cd132ba05cd51fcd162857a",
@@ -7765,7 +7765,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E8%B6%81%E7%9D%80%E5%B9%B4%E8%BD%BB%EF%BC%8C%E6%88%91%E5%81%8F%E8%A6%81%E5%8B%89%E5%BC%BA.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/35685549/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=03632890729fc921036eaf1",
@@ -7779,7 +7779,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E8%8B%8F%E4%B8%9C%E5%9D%A1%E4%BC%A0%EF%BC%88%E5%85%A83%E5%86%8C%EF%BC%89.webp",
       "rating": "7.6",
       "doubanUrl": "https://book.douban.com/subject/34454934/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=6c732620724752936c79fc2",
@@ -7793,7 +7793,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E8%AE%B8%E5%80%AC%E4%BA%91%EF%BC%9A92%E5%B2%81%20%E6%97%B7%E9%87%8E%E5%91%BC%E5%96%8A.webp",
       "rating": "9.1",
       "doubanUrl": "https://book.douban.com/subject/37443880/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=9f632630813ab9d6ag011c10",
@@ -7807,7 +7807,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E6%AF%9B%E6%B3%BD%E4%B8%9C%E5%B9%B4%E8%B0%B1%EF%BC%9A1893%EF%BD%9E1949%EF%BC%88%E5%85%A83%E5%8D%B7%EF%BC%89%EF%BC%88%E4%BF%AE%E8%AE%A2%E6%9C%AC%EF%BC%89.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/38382255/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=d4e32a707168bb58d4e7c9f",
@@ -7821,7 +7821,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E6%88%91%E6%98%AF%E6%80%8E%E6%A0%B7%E8%AE%BE%E8%AE%A1%E9%A3%9E%E6%9C%BA%E7%9A%84%EF%BC%9A%E7%BE%8E%E5%9B%BD%E9%A3%9E%E6%9C%BA%E8%AE%BE%E8%AE%A1%E5%B8%88%E5%87%AF%E5%88%A9%C2%B7%E7%BA%A6%E7%BF%B0%E9%80%8A%E8%87%AA%E4%BC%A0.webp",
       "rating": "7.9",
       "doubanUrl": "https://book.douban.com/subject/33377948/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=c7332a90813ab71d9g019a42",
@@ -7835,7 +7835,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E5%90%8D%E4%BA%BA%E4%BC%A0.webp",
       "rating": "8.0",
       "doubanUrl": "https://book.douban.com/subject/4881640/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=e1e32b20715b9ffee1e2ff4",
@@ -7849,7 +7849,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E5%A5%A5%E6%9C%AC%E6%B5%B7%E9%BB%98%E4%BC%A0%EF%BC%88%E8%AF%BA%E5%85%B0%E5%AF%BC%E6%BC%94%E7%94%B5%E5%BD%B1%E3%80%8A%E5%A5%A5%E6%9C%AC%E6%B5%B7%E9%BB%98%E3%80%8B%20%E7%81%B5%E6%84%9F%E6%9D%A5%E6%BA%90%E3%80%81%E6%99%AE%E5%88%A9%E7%AD%96%E5%A5%96%E8%8E%B7%E5%A5%96%E4%BC%A0%E8%AE%B0%EF%BC%89.webp",
       "rating": "9.3",
       "doubanUrl": "https://book.douban.com/subject/36795043/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=e1232d40813ab81a5g011c9a",
@@ -7863,7 +7863,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E6%9B%BC%E5%B7%B4%E7%B2%BE%E7%A5%9E%EF%BC%9A%E7%A7%91%E6%AF%94%E8%87%AA%E4%BC%A0.webp",
       "rating": "7.8",
       "doubanUrl": "https://book.douban.com/subject/35727756/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=9c6322f07165f38e9c6ea43",
@@ -7877,7 +7877,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E5%9B%9E%E5%BF%86%E3%80%81%E6%A2%A6%E3%80%81%E6%80%9D%E8%80%83%EF%BC%9A%E8%8D%A3%E6%A0%BC%E8%87%AA%E4%BC%A0%EF%BC%88Loft%EF%BC%89.webp",
       "rating": "9.1",
       "doubanUrl": "https://book.douban.com/subject/35088137/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=c783210071f535e2c7807b6",
@@ -7891,7 +7891,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E7%82%B9%E4%BA%AE%E9%BB%91%E5%A4%9C%EF%BC%9A%E7%88%B1%E8%BF%AA%E7%94%9F%E4%BC%A0.webp",
       "rating": "8.1",
       "doubanUrl": "https://book.douban.com/subject/36452656/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=32732d90813ab7f4ag018177",
@@ -7905,7 +7905,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E6%88%91%E7%9A%84%E8%8B%A6%E9%9A%BE%EF%BC%8C%E6%88%91%E7%9A%84%E5%A4%A7%E5%AD%A6.webp",
       "rating": "7.8",
       "doubanUrl": "https://book.douban.com/subject/1326991/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=264328b05cdf13264eb269c",
@@ -7919,7 +7919,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E4%B8%8D%E5%A6%82%E5%8E%BB%E9%97%AF.webp",
       "rating": "8.2",
       "doubanUrl": "https://book.douban.com/subject/26925607/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=1ff324205d152d1ff858ecc",
@@ -7933,7 +7933,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E6%AF%9B%E6%B3%BD%E4%B8%9C%E4%BC%A0%EF%BC%9A%E5%90%8D%E8%91%97%E7%8F%8D%E8%97%8F%E7%89%88%EF%BC%88%E6%8F%92%E5%9B%BE%E6%9C%AC%EF%BC%89.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/6097470/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=110322705bfdf6110a98949",
@@ -7947,7 +7947,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E6%B0%91%E5%9B%BD%E5%A4%A7%E5%B8%88%E5%88%97%E4%BC%A0%C2%B7%E6%A2%81%E6%80%9D%E6%88%90.webp",
       "rating": null,
       "doubanUrl": null,
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=f5832c50813ab6e33g019c2e",
@@ -7961,7 +7961,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E8%BE%BE%E5%B0%94%E6%96%87%E4%BC%A0.webp",
       "rating": "7.3",
       "doubanUrl": "https://book.douban.com/subject/34970354/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=161323907218c5d41613963",
@@ -7975,7 +7975,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E5%88%98%E6%98%8E%E6%98%8E%EF%BC%9A%E4%B8%8D%E8%AE%BE%E9%99%90%E7%9A%84%E4%BA%BA%E7%94%9F.webp",
       "rating": "8.0",
       "doubanUrl": "https://book.douban.com/subject/36285083/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=22c32460813ab7a8cg011100",
@@ -7989,7 +7989,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BA%BA%E7%94%9F%E8%B7%AF%E9%81%A5%20%20%E8%B7%AF%E9%81%A5%E4%BC%A0%E8%AE%B0%20%E8%8B%A6%E9%9A%BE%E4%BA%BA%E7%94%9F%E7%A3%A8%E7%82%BC.webp",
       "rating": "7.9",
       "doubanUrl": "https://book.douban.com/subject/34429116/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=4dd32c7071d282964dd59b8",
@@ -8003,7 +8003,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E5%AF%8C%E5%85%B0%E5%85%8B%E6%9E%97%E8%87%AA%E4%BC%A0.webp",
       "rating": "9.1",
       "doubanUrl": "https://book.douban.com/subject/4270025/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=c8b320d05dd65fc8bb0693a",
@@ -8017,7 +8017,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E6%B0%91%E5%9B%BD%E5%A4%A7%E5%B8%88%E5%88%97%E4%BC%A0%EF%BC%88%E5%85%A88%E5%86%8C%EF%BC%89.webp",
       "rating": "8.2",
       "doubanUrl": "https://book.douban.com/subject/1273757/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=25b32170813ab6e0dg011fb9",
@@ -8031,7 +8031,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E8%B6%85%E8%B6%8A%E5%A5%BD%E5%A5%87.webp",
       "rating": "7.6",
       "doubanUrl": "https://book.douban.com/subject/36328043/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=1d132f10813ab7be1g0165d4",
@@ -8045,7 +8045,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E6%B4%BB%E7%9D%80%E4%B8%BA%E4%BA%86%E8%AE%B2%E8%BF%B0.webp",
       "rating": "8.9",
       "doubanUrl": "https://book.douban.com/subject/26657570/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=c1c32660813ab6e82g01846a",
@@ -8059,7 +8059,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BB%A5%E5%9B%BD%E5%AE%B6%E9%9C%80%E8%A6%81%E4%B8%BA%E4%B8%93%E4%B8%9A%E7%9A%84%E7%A7%91%E5%AD%A6%E5%AE%B6%EF%BC%9A%E9%92%B1%E4%BC%9F%E9%95%BF%E4%BC%A0.webp",
       "rating": null,
       "doubanUrl": null,
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=0ba324e059c7d90bab4c6a6",
@@ -8073,7 +8073,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E8%AE%B8%E6%B8%8A%E5%86%B2%E7%99%BE%E5%B2%81%E8%87%AA%E8%BF%B0.webp",
       "rating": "8.0",
       "doubanUrl": "https://book.douban.com/subject/35412658/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=f7d32d607294692af7d8217",
@@ -8087,7 +8087,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E6%B4%9B%E5%85%8B%E8%8F%B2%E5%8B%92%E8%87%AA%E4%BC%A0.webp",
       "rating": "8.4",
       "doubanUrl": "https://book.douban.com/subject/26772784/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=3fb328905e447f3fbf9f22f",
@@ -8101,7 +8101,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E8%A2%AB%E4%B8%96%E7%95%8C%E9%81%97%E5%BF%98%E7%9A%84%E5%A4%A9%E6%89%8D%EF%BC%9A%E7%89%B9%E6%96%AF%E6%8B%89%E5%9B%9E%E5%BF%86%E5%BD%95.webp",
       "rating": "7.7",
       "doubanUrl": "https://book.douban.com/subject/4882550/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=6ec3214071ed2ad16ec6355",
@@ -8129,7 +8129,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E4%B8%89%E4%BD%9C%E5%AE%B6%E4%BC%A0%EF%BC%9A%E5%8D%A1%E8%90%A8%E8%AF%BA%E7%93%A6%EF%BC%8C%E5%8F%B8%E6%B1%A4%E8%BE%BE%EF%BC%8C%E6%89%98%E5%B0%94%E6%96%AF%E6%B3%B0.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/27056404/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=99b32d00716b1b4f99bb137",
@@ -8143,7 +8143,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E6%9D%8E%E7%99%BD%E4%BC%A0.webp",
       "rating": "6.0",
       "doubanUrl": "https://book.douban.com/subject/38580890/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=25232cf0813abbc65g018fc4",
@@ -8157,7 +8157,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E8%8B%B1%E9%9B%84%E4%B9%8B%E6%97%85%EF%BC%9A%E7%BA%A6%E7%91%9F%E5%A4%AB%C2%B7%E5%9D%8E%E8%B4%9D%E5%B0%94%E4%BA%B2%E8%BF%B0%E4%BB%96%E7%9A%84%E7%94%9F%E6%B4%BB%E4%B8%8E%E5%B7%A5%E4%BD%9C.webp",
       "rating": "7.5",
       "doubanUrl": "https://book.douban.com/subject/36841296/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=b3632e80716aaf39b36d851",
@@ -8171,7 +8171,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E7%AB%BA%E5%8F%AF%E6%A1%A2%E4%BC%A0.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/37130296/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=08b32d60813ab78d5g0102c4",
@@ -8185,7 +8185,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E4%B8%81%E8%82%87%E4%B8%AD%20%E4%BC%9F%E5%A4%A7%E7%9A%84%E6%98%AF%E7%89%A9%E7%90%86%EF%BC%88%E8%BD%BB%E7%BA%AA%E5%AE%9E%EF%BC%89.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/30217732/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=16232c20813ab9ff5g016e11",
@@ -8199,7 +8199,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E4%B8%80%E7%94%9F%E7%9A%84%E6%97%85%E7%A8%8B%EF%BC%9A%E8%BF%AA%E5%A3%AB%E5%B0%BCCEO%E8%87%AA%E8%BF%B0.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/35009826/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=f12326b071d88314f12ac8e",
@@ -8213,7 +8213,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E5%AE%89%E8%BF%AA%C2%B7%E6%A0%BC%E9%B2%81%E5%A4%AB%E8%87%AA%E4%BC%A0.webp",
       "rating": "8.6",
       "doubanUrl": "https://book.douban.com/subject/30389696/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=b55323b0716aec9bb558813",
@@ -8227,7 +8227,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E7%A8%BB%E7%9B%9B%E5%92%8C%E5%A4%AB%E8%87%AA%E4%BC%A0.webp",
       "rating": "8.0",
       "doubanUrl": "https://book.douban.com/subject/26413804/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=a3f329a0813ab81bfg016dde",
@@ -8241,7 +8241,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E6%8B%BF%E7%A0%B4%E4%BB%91%E4%BC%A0%EF%BC%88%E5%85%A8%E6%96%B0%E5%8D%87%E7%BA%A7%E7%89%88%EF%BC%89.webp",
       "rating": "7.2",
       "doubanUrl": "https://book.douban.com/subject/30678540/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=90832dd071907a3f9082800",
@@ -8255,7 +8255,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E7%BA%A2%E6%98%9F%E7%85%A7%E8%80%80%E4%B8%AD%E5%9B%BD%EF%BC%88%E5%90%8D%E5%AE%B6%E8%AF%91%E3%80%81%E6%B7%B1%E5%BA%A6%E6%B3%A8%E9%87%8A%E3%80%81%E4%BA%BA%E7%89%A9%E5%85%B3%E7%B3%BB%E5%9B%BE%EF%BC%89.webp",
       "rating": null,
       "doubanUrl": null,
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=82e32970813abb6beg0143b8",
@@ -8269,7 +8269,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E6%AF%AB%E6%97%A0%E6%84%8F%E4%B9%89%20_%20%E4%BC%8D%E8%BF%AA%C2%B7%E8%89%BE%E4%BC%A6%E8%87%AA%E4%BC%A0.webp",
       "rating": "7.6",
       "doubanUrl": "https://book.douban.com/subject/36028322/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=a1d32dc0813ab7945g011daf",
@@ -8283,7 +8283,7 @@
       "categories": [
         "人物传记"
       ],
-      "cover": null,
+      "cover": "covers/%E7%BA%A2%E6%98%9F%E7%85%A7%E8%80%80%E4%B8%AD%E5%9B%BD.webp",
       "rating": "9.2",
       "doubanUrl": "https://book.douban.com/subject/26820347/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=d6432be0813abb048g018fb3",
@@ -12021,7 +12021,7 @@
       "categories": [
         "认知和心态"
       ],
-      "cover": null,
+      "cover": "covers/%E7%A9%B7%E6%9F%A5%E7%90%86%E5%AE%9D%E5%85%B8%EF%BC%9A%E6%9F%A5%E7%90%86%C2%B7%E8%8A%92%E6%A0%BC%E6%99%BA%E6%85%A7%E7%AE%B4%E8%A8%80%E5%BD%95%EF%BC%88%E5%85%A8%E6%96%B0%E5%A2%9E%E8%AE%A2%E6%9C%AC%EF%BC%89.webp",
       "rating": "8.4",
       "doubanUrl": "https://book.douban.com/subject/35557542/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=2e0320e05cc92c2e0796c5a",

@@ -16,6 +16,11 @@ const COVER_OVERRIDES = new Map([
   ['经济学通识课.webp', 'reczz28dMtbVptRw'],
   // 封面为林毅夫《解读中国经济》2025 版（副标题「百年变局加速演进下的民族复兴之路」）
   ['解读中国经济_2.webp', 'reczz28dMtbVpJv1'],
+  // 以下书籍在飞书表格中存在同名重复记录，封面绑定到信息更完整的一条
+  ['不如去闯.webp', 'reczz28dMtdyXvw6'],
+  ['红星照耀中国.webp', 'reczz28dMtdyXbJl'],
+  ['金钱心理学：财富、人性和幸福的永恒真相.webp', 'reczz28dMtbVqrov'],
+  ['洛克菲勒自传.webp', 'reczz28dMtdyYIWE'],
 ]);
 const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const coversDirectory = resolve(projectRoot, 'public/covers');
