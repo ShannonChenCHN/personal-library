@@ -64,7 +64,7 @@ select:disabled {
 .site-header {
   max-width: 1440px;
   margin: 0 auto;
-  padding: 52px 40px 0;
+  padding: 52px 56px 0;
 }
 
 .header-top {
@@ -154,7 +154,7 @@ select:disabled {
   max-width: 1440px;
   min-height: 45vh;
   margin: 0 auto;
-  padding: 0 40px 72px;
+  padding: 0 56px 72px;
 }
 
 .results-bar {
@@ -183,9 +183,9 @@ select:disabled {
 
 .book-grid {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  column-gap: 24px;
-  row-gap: 38px;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  column-gap: 36px;
+  row-gap: 44px;
 }
 
 .book-card {
@@ -568,7 +568,7 @@ select:disabled {
 
 @media (max-width: 1199px) {
   .book-grid {
-    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-template-columns: repeat(6, minmax(0, 1fr));
   }
 }
 
@@ -580,8 +580,8 @@ select:disabled {
   }
 
   .book-grid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    column-gap: 20px;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    column-gap: 24px;
   }
 }
 
@@ -591,8 +591,8 @@ select:disabled {
   }
 
   .book-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    row-gap: 30px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    row-gap: 32px;
   }
 
   .book-dialog__panel {
