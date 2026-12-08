@@ -71,11 +71,21 @@ export function BookDetail({ book, onClose }: BookDetailProps) {
             )}
           </dl>
 
-          {book.doubanUrl && (
-            <a className="douban-link" href={book.doubanUrl} target="_blank" rel="noopener noreferrer">
-              在豆瓣查看
-              <span aria-hidden="true"> ↗</span>
-            </a>
+          {(book.doubanUrl || book.wereadUrl) && (
+            <div className="detail-links">
+              {book.doubanUrl && (
+                <a className="detail-link" href={book.doubanUrl} target="_blank" rel="noopener noreferrer">
+                  在豆瓣查看
+                  <span aria-hidden="true"> ↗</span>
+                </a>
+              )}
+              {book.wereadUrl && (
+                <a className="detail-link" href={book.wereadUrl} target="_blank" rel="noopener noreferrer">
+                  去阅读
+                  <span aria-hidden="true"> ↗</span>
+                </a>
+              )}
+            </div>
           )}
         </div>
       </div>

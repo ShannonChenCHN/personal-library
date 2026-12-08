@@ -54,6 +54,7 @@ export function normalizeBook(value: RawBook): Book | null {
     cover: toCoverPath(value.cover),
     rating: toRating(value.rating),
     doubanUrl: toHttpUrl(value.doubanUrl),
+    wereadUrl: toHttpUrl(value.wereadUrl),
     readingStatus: toText(value.readingStatus),
     collectionStatus: toText(value.collectionStatus),
   };

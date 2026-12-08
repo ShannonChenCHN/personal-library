@@ -9,7 +9,7 @@ const SOURCE = {
   viewId: 'vewW3bUOVg',
 };
 const PAGE_SIZE = 200;
-const FIELDS = ['书名', '作者', '豆瓣链接', '豆瓣评分', '分类', '阅读状态', '收藏状态'];
+const FIELDS = ['书名', '作者', '豆瓣链接', '微信读书链接', '豆瓣评分', '分类', '阅读状态', '收藏状态'];
 const COVER_EXTENSIONS = new Set(['.jpg', '.jpeg', '.png', '.webp']);
 const COVER_OVERRIDES = new Map([['你的误区.webp', 'reczz28dMtj1kZcH']]);
 const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -136,6 +136,7 @@ function normalizeBook({ id, record }) {
     cover: null,
     rating: text(record['豆瓣评分']),
     doubanUrl: httpUrl(record['豆瓣链接']),
+    wereadUrl: httpUrl(record['微信读书链接']),
     readingStatus: readingStatus[0] ?? null,
     collectionStatus: collectionStatus[0] ?? null,
   };

@@ -6,6 +6,7 @@ export interface RawBook {
   cover?: unknown;
   rating?: unknown;
   doubanUrl?: unknown;
+  wereadUrl?: unknown;
   readingStatus?: unknown;
   collectionStatus?: unknown;
 }
@@ -18,6 +19,7 @@ export interface Book {
   cover: string | null;
   rating: string | null;
   doubanUrl: string | null;
+  wereadUrl: string | null;
   readingStatus: string | null;
   collectionStatus: string | null;
 }

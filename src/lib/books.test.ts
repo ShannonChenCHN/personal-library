@@ -18,6 +18,7 @@ function makeBook(overrides: Partial<Book> = {}): Book {
     cover: 'covers/how-finance-works.webp',
     rating: '9.8',
     doubanUrl: 'https://book.douban.com/subject/32391694/',
+    wereadUrl: 'https://weread.qq.com/book-detail?type=1&v=example',
     readingStatus: '想读(P2)',
     collectionStatus: null,
     ...overrides,
@@ -84,6 +85,7 @@ describe('normalizeBook', () => {
         rating: 9.1,
         cover: 'not-a-url',
         doubanUrl: 'javascript:alert(1)',
+        wereadUrl: 'javascript:alert(1)',
       }),
     ).toEqual({
       id: 'empty-book',
@@ -93,6 +95,7 @@ describe('normalizeBook', () => {
       cover: null,
       rating: '9.1',
       doubanUrl: null,
+      wereadUrl: null,
       readingStatus: null,
       collectionStatus: null,
     });
@@ -103,6 +106,11 @@ describe('normalizeBook', () => {
     expect(normalizeBook({ id: 'local', cover: localPath })?.cover).toBe(localPath);
     expect(normalizeBook({ id: 'remote', cover: 'https://img3.doubanio.com/cover.webp' })?.cover).toBeNull();
     expect(normalizeBook({ id: 'traversal', cover: 'covers/../secret.webp' })?.cover).toBeNull();
+  });
+
+  it('保留安全的微信读书链接', () => {
+    const url = 'https://weread.qq.com/book-detail?type=1&v=example';
+    expect(normalizeBook({ id: 'weread', wereadUrl: url })?.wereadUrl).toBe(url);
   });
 
   it('拒绝缺少 ID 的记录', () => {

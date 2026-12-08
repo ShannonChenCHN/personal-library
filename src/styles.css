@@ -457,9 +457,15 @@ select:disabled {
   color: #62625c;
 }
 
-.douban-link {
-  display: inline-block;
+.detail-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
   margin-top: 28px;
+}
+
+.detail-link {
+  display: inline-block;
   padding-bottom: 4px;
   border-bottom: 1px solid #a9ada2;
   color: #61695b;
@@ -467,7 +473,7 @@ select:disabled {
   text-decoration: none;
 }
 
-.douban-link:hover {
+.detail-link:hover {
   color: #343c30;
 }
 
