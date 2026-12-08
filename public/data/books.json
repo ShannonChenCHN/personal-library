@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T01:06:50.784Z",
+  "generatedAt": "2026-12-08T03:37:34.579Z",
   "total": 1629,
   "books": [
     {
@@ -620,13 +620,13 @@
     },
     {
       "id": "reczz28dMtbVpDOx",
-      "title": "解读中国经济",
+      "title": "解读中国经济（2018版）",
       "author": "林毅夫",
       "categories": [
         "政治·经济·金融"
       ],
       "cover": null,
-      "rating": "9.1",
+      "rating": "9.0",
       "doubanUrl": "https://book.douban.com/subject/30329810/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=8d742673643425f46564834694e34663344573937376c37354f39536841446ef21",
       "readingStatus": "想读(P3)",
@@ -891,7 +891,7 @@
       "categories": [
         "政治·经济·金融"
       ],
-      "cover": "covers/%E6%9B%BC%E6%98%86%E3%80%8A%E7%BB%8F%E6%B5%8E%E5%AD%A6%E5%8E%9F%E7%90%86%EF%BC%88%E5%BE%AE%E8%A7%82%E7%BB%8F%E6%B5%8E%E5%AD%A6%E5%88%86%E5%86%8C%EF%BC%89%E3%80%8B%EF%BC%88%E7%AC%AC7%E7%89%88%EF%BC%89%E5%A4%8D%E4%B9%A0%E5%85%A8%E4%B9%A6%E3%80%90%E6%A0%B8%E5%BF%83%E8%AE%B2%E4%B9%89%EF%BC%8B%E6%A8%A1%E6%8B%9F%E8%AF%95%E9%A2%98%E8%AF%A6%E8%A7%A3%E3%80%91.webp",
+      "cover": null,
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/30680167/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=049329c0719cbd66049355a",
@@ -1250,14 +1250,14 @@
     },
     {
       "id": "reczz28dMtbVpJv1",
-      "title": "解读中国经济",
+      "title": "解读中国经济（2025版）",
       "author": "林毅夫",
       "categories": [
         "政治·经济·金融"
       ],
       "cover": null,
-      "rating": "9.1",
-      "doubanUrl": "https://book.douban.com/subject/30329810/",
+      "rating": "8.0",
+      "doubanUrl": "https://book.douban.com/subject/37146345/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=ee242533643425f376f5131675931676b44573937376c37354f38346339576e20d",
       "readingStatus": "想读(P3)",
       "collectionStatus": null
