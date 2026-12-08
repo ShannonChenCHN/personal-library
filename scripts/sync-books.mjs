@@ -11,7 +11,10 @@ const SOURCE = {
 const PAGE_SIZE = 200;
 const FIELDS = ['书名', '作者', '豆瓣链接', '微信读书链接', '豆瓣评分', '分类', '阅读状态', '收藏状态'];
 const COVER_EXTENSIONS = new Set(['.jpg', '.jpeg', '.png', '.webp']);
-const COVER_OVERRIDES = new Map([['你的误区.webp', 'reczz28dMtj1kZcH']]);
+const COVER_OVERRIDES = new Map([
+  ['你的误区.webp', 'reczz28dMtj1kZcH'],
+  ['经济学通识课.webp', 'reczz28dMtbVptRw'],
+]);
 const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const coversDirectory = resolve(projectRoot, 'public/covers');
 const outputPath = resolve(projectRoot, 'public/data/books.json');
