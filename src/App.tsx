@@ -71,6 +71,7 @@ export default function App() {
   const visibleBooks = filteredBooks.slice(0, visibleCount);
   const selectedBook = selectedId ? books.find((book) => book.id === selectedId) : undefined;
   const hasUncategorized = books.some((book) => book.categories.length === 0);
+  const uncategorizedCount = categoryCountSource.filter((book) => book.categories.length === 0).length;
   const hasFilters =
     Boolean(query.trim()) || category !== ALL_CATEGORIES || ratingTier !== ALL_RATINGS;
   const remaining = Math.max(filteredBooks.length - visibleBooks.length, 0);
@@ -132,7 +133,7 @@ export default function App() {
                   {option.label}（{option.count}）
                 </option>
               ))}
-              {hasUncategorized && <option value={UNCATEGORIZED}>未分类</option>}
+              {hasUncategorized && <option value={UNCATEGORIZED}>未分类（{uncategorizedCount}）</option>}
             </select>
           </label>
           <label className="rating-field">
