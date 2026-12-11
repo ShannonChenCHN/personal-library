@@ -56,8 +56,18 @@ export default function App() {
     () => filterBooks(books, query, category, ratingTier),
     [books, query, category, ratingTier],
   );
-  const categoryOptions = useMemo(() => getCategoryOptions(books), [books]);
-  const ratingTierOptions = useMemo(() => getRatingTierOptions(books), [books]);
+  // 各筛选项的数量按「其它筛选条件已生效、自身除外」统计，
+  // 这样选中某一项时括号里的数字就等于当前结果数
+  const categoryCountSource = useMemo(
+    () => filterBooks(books, query, ALL_CATEGORIES, ratingTier),
+    [books, query, ratingTier],
+  );
+  const ratingTierCountSource = useMemo(
+    () => filterBooks(books, query, category, ALL_RATINGS),
+    [books, query, category],
+  );
+  const categoryOptions = useMemo(() => getCategoryOptions(categoryCountSource), [categoryCountSource]);
+  const ratingTierOptions = useMemo(() => getRatingTierOptions(ratingTierCountSource), [ratingTierCountSource]);
   const visibleBooks = filteredBooks.slice(0, visibleCount);
   const selectedBook = selectedId ? books.find((book) => book.id === selectedId) : undefined;
   const hasUncategorized = books.some((book) => book.categories.length === 0);
