@@ -21,6 +21,11 @@ const COVER_OVERRIDES = new Map([
   ['红星照耀中国.webp', 'reczz28dMtdyXbJl'],
   ['金钱心理学：财富、人性和幸福的永恒真相.webp', 'reczz28dMtbVqrov'],
   ['洛克菲勒自传.webp', 'reczz28dMtdyYIWE'],
+  // 同名但作者不同：封面为罗大伦版《道德经说什么》
+  ['道德经说什么.webp', 'reczz28dMtj1jzfe'],
+  ['人生的智慧.webp', 'reczz28dMtj1l3qk'],
+  ['幸福的方法.webp', 'reczz28dMtj1j4Ql'],
+  ['The Elements of Style.webp', 'reczz28dMtoof5j0'],
 ]);
 const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const coversDirectory = resolve(projectRoot, 'public/covers');
