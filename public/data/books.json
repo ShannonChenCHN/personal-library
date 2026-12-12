@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T06:57:47.035Z",
+  "generatedAt": "2026-12-12T06:42:46.056Z",
   "total": 1629,
   "books": [
     {
@@ -2347,7 +2347,7 @@
       "categories": [
         "Relationship"
       ],
-      "cover": null,
+      "cover": "covers/%E5%88%86%E6%89%8B%E5%BF%83%E7%90%86%E5%AD%A6.webp",
       "rating": "8.8",
       "doubanUrl": "https://book.douban.com/subject/35256710/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=250326607216960c250fe75",
@@ -2361,7 +2361,7 @@
       "categories": [
         "Relationship"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BB%80%E4%B9%88%E6%A0%B7%E7%9A%84%E7%88%B1%E5%80%BC%E5%BE%97%E5%8B%87%E6%95%A2%E4%B8%80%E6%AC%A1.webp",
       "rating": "8.1",
       "doubanUrl": "https://book.douban.com/subject/35719470/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=27c32ac0813ab77d1g016ff1",
@@ -11237,7 +11237,7 @@
       "categories": [
         "医学"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BA%BA%E4%BD%93%E7%AE%80%E5%8F%B2.webp",
       "rating": "8.6",
       "doubanUrl": "https://book.douban.com/subject/35041685/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=698326e071eda5e269837c3",
@@ -14961,7 +14961,7 @@
       "categories": [
         "AI"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%EF%BC%9A%E7%8E%B0%E4%BB%A3%E6%96%B9%E6%B3%95%EF%BC%88%E7%AC%AC4%E7%89%88%EF%BC%89%EF%BC%88%E4%B8%8A%E4%B8%8B%E5%86%8C%EF%BC%89.webp",
       "rating": "9.1",
       "doubanUrl": "https://book.douban.com/subject/36152133/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=fc332020813ab7942g0102ad",
@@ -14975,7 +14975,7 @@
       "categories": [
         "AI"
       ],
-      "cover": null,
+      "cover": "covers/WorkBuddy%E6%9C%80%E7%B3%BB%E7%BB%9F%E6%89%8B%E6%8A%8A%E6%89%8B%E6%95%99%E7%A8%8B%EF%BC%9A%E4%BB%8E%E5%85%A5%E9%97%A8%E5%88%B0%E7%B2%BE%E9%80%9A%EF%BC%88%E8%BD%BB%E7%A7%91%E6%8A%80%EF%BC%89.webp",
       "rating": "7.4",
       "doubanUrl": "https://book.douban.com/subject/4156311/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=c2732bd0813abbee6g017742",
@@ -14989,7 +14989,7 @@
       "categories": [
         "AI"
       ],
-      "cover": null,
+      "cover": "covers/%E5%A5%A5%E5%B0%94%E7%89%B9%E6%9B%BC%E4%BC%A0.webp",
       "rating": "7.7",
       "doubanUrl": "https://book.douban.com/subject/37077375/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=ad1320e0813ab968fg01929d",
@@ -15003,7 +15003,7 @@
       "categories": [
         "AI"
       ],
-      "cover": null,
+      "cover": "covers/%E7%94%A8AI%E7%8E%A9%E8%BD%AC%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/38546492/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=830326e0813abbca6g0112a0",
@@ -15017,7 +15017,7 @@
       "categories": [
         "AI"
       ],
-      "cover": null,
+      "cover": "covers/%E9%87%8D%E5%90%AF%E4%B8%96%E7%95%8C%EF%BC%9AChatGPT%E4%B9%8B%E7%88%B6%E5%B1%B1%E5%A7%86%E2%80%A2%E5%A5%A5%E7%89%B9%E6%9B%BC%E4%BC%A0%EF%BC%88%E8%AF%91%E6%9E%97%E5%B9%BB%E7%B3%BB%E5%88%97%EF%BC%89.webp",
       "rating": "7.2",
       "doubanUrl": "https://book.douban.com/subject/36545666/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=6f332f00813ab8c0fg017da8",
@@ -15031,7 +15031,7 @@
       "categories": [
         "AI"
       ],
-      "cover": null,
+      "cover": "covers/%E6%95%99%E8%82%B2%E6%96%B0%E8%AF%AD%EF%BC%9A%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%97%B6%E4%BB%A3%E6%95%99%E4%BB%80%E4%B9%88%EF%BC%8C%E6%80%8E%E4%B9%88%E5%AD%A6.webp",
       "rating": "6.7",
       "doubanUrl": "https://book.douban.com/subject/36873315/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=28c326a0813ab91d5g011bd1",
@@ -15045,7 +15045,7 @@
       "categories": [
         "AI"
       ],
-      "cover": null,
+      "cover": "covers/Codex%E6%9C%80%E7%B3%BB%E7%BB%9F%E6%89%8B%E6%8A%8A%E6%89%8B%E6%95%99%E7%A8%8B%EF%BC%9A%E5%85%A5%E9%97%A8%E3%80%81%E7%B2%BE%E9%80%9A%E5%92%8C%E5%BF%85%E8%A3%85Skills%EF%BC%88%E8%BD%BB%E7%A7%91%E6%8A%80%EF%BC%89.webp",
       "rating": null,
       "doubanUrl": null,
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=32c32290813abba09g013b7b",
@@ -15059,7 +15059,7 @@
       "categories": [
         "AI"
       ],
-      "cover": null,
+      "cover": "covers/%E7%94%A8Claude%E3%80%81Codex%E3%80%81Workbuddy%2010%E5%80%8D%E9%80%9F%E5%AD%A6%E4%B9%A0%E4%BB%BB%E4%BD%95%E7%9F%A5%E8%AF%86%EF%BC%88%E8%BD%BB%E7%A7%91%E6%8A%80%EF%BC%89.webp",
       "rating": null,
       "doubanUrl": null,
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=552323d0813abbc5cg01570e",
@@ -15073,7 +15073,7 @@
       "categories": [
         "AI"
       ],
-      "cover": null,
+      "cover": "covers/%E8%BF%99%E5%B0%B1%E6%98%AFChatGPT.webp",
       "rating": "7.4",
       "doubanUrl": "https://book.douban.com/subject/36449803/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=74332a90813ab86c4g019d98",
@@ -15199,7 +15199,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E9%87%8D%E8%BF%94%E4%B8%96%E7%95%8C%E5%B0%BD%E5%A4%B4%E7%9A%84%E5%92%96%E5%95%A1%E9%A6%86.webp",
       "rating": "7.4",
       "doubanUrl": "https://book.douban.com/subject/35763738/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=ef232840813ab6b1cg0100b8",
@@ -15213,7 +15213,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/0%E6%AC%A1%E4%B8%8E10000%E6%AC%A1%EF%BC%9A%E5%A6%82%E4%BD%95%E5%88%9B%E9%80%A0%E5%85%A8%E6%96%B0%E7%9A%84%E4%BA%BA%E7%94%9F%E8%84%9A%E6%9C%AC.webp",
       "rating": "7.6",
       "doubanUrl": "https://book.douban.com/subject/35602271/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=13132c607273ebf21317370",
@@ -15227,7 +15227,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E8%87%AA%E5%8D%91%E4%B8%8E%E8%B6%85%E8%B6%8A%EF%BC%88%E5%AE%8C%E6%95%B4%E5%85%A8%E8%AF%91%E6%9C%AC%EF%BC%89.webp",
       "rating": "7.6",
       "doubanUrl": "https://book.douban.com/subject/36139149/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=cb13259071c935e6cb13a8e",
@@ -15241,7 +15241,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BA%BA%E5%BF%83%EF%BC%9A%E5%90%91%E5%96%84%E8%A1%8C%E6%81%B6%E4%B9%8B%E7%A7%89%E8%B5%8B%EF%BC%88%E5%BC%97%E6%B4%9B%E5%A7%86%E4%BD%9C%E5%93%81%E7%B3%BB%E5%88%97%EF%BC%89.webp",
       "rating": "8.5",
       "doubanUrl": "https://book.douban.com/subject/35574975/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=9ea32d407270fbe09ea41a9",
@@ -15255,7 +15255,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E6%B2%99%E5%8F%91%E4%B8%8A%E7%9A%84%E5%BF%83%E7%90%86%E5%AD%A6.webp",
       "rating": "8.5",
       "doubanUrl": "https://book.douban.com/subject/35494341/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=2ef322907261046b2ef56f2",
@@ -15269,7 +15269,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E5%BF%83%E7%90%86%E5%AD%A6%E5%B7%A8%E5%8C%A0%E7%9A%84%E5%BF%83%E7%90%86%E7%A7%98%E7%B1%8D%EF%BC%886%E5%86%8C%EF%BC%89.webp",
       "rating": "8.8",
       "doubanUrl": "https://book.douban.com/subject/2143904/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=b9e329f0727abf91b9efbef",
@@ -15283,7 +15283,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E9%AB%98%E6%95%88%E7%9A%84%E6%96%B9%E6%B3%95.webp",
       "rating": "6.8",
       "doubanUrl": "https://book.douban.com/subject/34430780/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=0d432c007186fbda0d4f08a",
@@ -15297,7 +15297,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E7%A7%AF%E6%9E%81%E5%BF%83%E7%90%86%E5%AD%A6%E4%B9%8B%E7%88%B6%E5%A1%9E%E5%88%A9%E6%A0%BC%E6%9B%BC%E5%B9%B8%E7%A6%8F%E5%90%AF%E7%A4%BA%E5%BD%95%EF%BC%88%E5%A5%97%E8%A3%856%E5%86%8C%EF%BC%89.webp",
       "rating": "8.1",
       "doubanUrl": "https://book.douban.com/subject/4934733/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=8b832f10721fbe688b87e21",
@@ -15311,7 +15311,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BA%BA%E7%9A%84%E6%BD%9C%E8%83%BD%E5%92%8C%E4%BB%B7%E5%80%BC.webp",
       "rating": "8.9",
       "doubanUrl": "https://book.douban.com/subject/1475128/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=04b32ca0729cabdd04bb2cb",
@@ -15325,7 +15325,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E4%B8%BA%E4%BD%95%E7%88%B1%E4%BC%9A%E4%BC%A4%E4%BA%BA%EF%BC%88%E7%8F%8D%E8%97%8F%E7%89%88%EF%BC%89.webp",
       "rating": "8.1",
       "doubanUrl": "https://book.douban.com/subject/20270670/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=f9c32100813ab67cdg015376",
@@ -15339,7 +15339,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BD%A0%E4%B8%8D%E7%9F%A5%E9%81%93%E7%9A%84%E8%87%AA%E5%B7%B1.webp",
       "rating": "8.1",
       "doubanUrl": "https://book.douban.com/subject/1734002/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=43532330813ab6c5dg01997f",
@@ -15367,7 +15367,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E6%83%85%E5%95%86%EF%BC%9A%E4%B8%BA%E4%BB%80%E4%B9%88%E6%83%85%E5%95%86%E6%AF%94%E6%99%BA%E5%95%86%E6%9B%B4%E9%87%8D%E8%A6%81.webp",
       "rating": "7.6",
       "doubanUrl": "https://book.douban.com/subject/4929897/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=69632d20597c6d6963b501b",
@@ -15381,7 +15381,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E9%9A%90%E7%A7%98%E7%9A%84%E4%BA%BA%E6%A0%BC%EF%BC%9A%E4%BA%BA%E6%A0%BC%E6%80%8E%E6%A0%B7%E5%86%B3%E5%AE%9A%E5%91%BD%E8%BF%90.webp",
       "rating": "8.5",
       "doubanUrl": "https://book.douban.com/subject/35951744/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=d0832bd0813ab73d6g01732c",
@@ -15395,7 +15395,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E8%B5%B0%E8%BF%9B%E9%AB%98%E6%95%8F%E6%84%9F%E4%BA%BA%E7%BE%A4%E7%9A%84%E5%86%85%E5%BF%83%E4%B8%96%E7%95%8C%EF%BC%88%E5%A5%97%E8%A3%854%E5%86%8C%EF%BC%89.webp",
       "rating": "8.0",
       "doubanUrl": "https://book.douban.com/subject/30337311/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=fdc32db0719dbb69fdc6929",
@@ -15409,7 +15409,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E6%A2%A6%E7%9A%84%E8%A7%A3%E6%9E%90%EF%BC%9A%E6%9C%80%E4%BD%B3%E8%AF%91%E6%9C%AC.webp",
       "rating": "7.6",
       "doubanUrl": "https://book.douban.com/subject/26472167/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=b53325005e2390b5373b09c",
@@ -15423,7 +15423,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E6%AD%A6%E5%BF%97%E7%BA%A2%E5%BF%83%E7%90%86%E5%AD%A6%E5%A5%97%E8%A3%85%EF%BC%88%E5%85%B1%E5%9B%9B%E5%86%8C%EF%BC%89.webp",
       "rating": "7.6",
       "doubanUrl": "https://book.douban.com/subject/26952307/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=4de3251071691c424de41d5",
@@ -15437,7 +15437,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E6%88%91%E4%BB%AC%E5%86%85%E5%BF%83%E7%9A%84%E5%86%B2%E7%AA%81.webp",
       "rating": "8.9",
       "doubanUrl": "https://book.douban.com/subject/38434966/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=5cf322f0813ab9b69g013443",
@@ -15451,7 +15451,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E7%94%9F%E5%91%BD%E7%9A%84%E6%8E%A2%E9%97%AE%EF%BC%9A%E5%BC%97%E5%85%B0%E5%85%8B%E5%B0%94%E8%B0%88%E7%94%9F%E5%91%BD%E7%9A%84%E6%84%8F%E4%B9%89%E4%B8%8E%E4%BB%B7%E5%80%BC.webp",
       "rating": "8.1",
       "doubanUrl": "https://book.douban.com/subject/35372470/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=07f3232072477f0b07f7d19",
@@ -15465,7 +15465,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E7%A4%BE%E4%BC%9A%E5%8A%A8%E7%89%A9.webp",
       "rating": "8.4",
       "doubanUrl": "https://book.douban.com/subject/10539126/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=13d328005cf08213deed693",
@@ -15479,7 +15479,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E4%B8%8E%E8%87%AA%E5%B7%B1%E5%AF%B9%E8%AF%9D%E7%9A%843%E4%B8%AA%E7%BB%B4%E5%BA%A6.webp",
       "rating": "7.1",
       "doubanUrl": "https://book.douban.com/subject/30228359/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=6fb322907193aa846fb4e7b",
@@ -15507,7 +15507,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E7%90%86%E8%A7%A3%E6%84%A4%E6%80%92.webp",
       "rating": "7.8",
       "doubanUrl": "https://book.douban.com/subject/35650490/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=40e32370813ab7047g013d30",
@@ -15521,7 +15521,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E8%87%AA%E5%8D%91%E4%B8%8E%E8%B6%85%E8%B6%8A.webp",
       "rating": "7.6",
       "doubanUrl": "https://book.douban.com/subject/36139149/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=ffd32be0726dffb5ffdee26",
@@ -15535,7 +15535,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E7%A7%AF%E6%9E%81%E5%BF%83%E7%90%86%E5%AD%A6%E6%B2%BB%E7%96%97%E6%89%8B%E5%86%8C.webp",
       "rating": "7.8",
       "doubanUrl": "https://book.douban.com/subject/35246887/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=04332e307210609d043190a",
@@ -15549,7 +15549,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E5%AE%89%E5%AE%9A%E6%AD%A4%E5%BF%83%EF%BC%9A%E6%88%91%E5%BD%93%E7%B2%BE%E7%A5%9E%E7%A7%91%E5%8C%BB%E7%94%9F%E7%9A%8412000%E5%A4%A9.webp",
       "rating": "8.4",
       "doubanUrl": "https://book.douban.com/subject/37502923/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=a8032f50813abb37cg019b75",
@@ -15563,7 +15563,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E8%B0%88%E8%AF%9D%E7%96%97%E6%B3%95%EF%BC%9A%E4%B8%9C%E8%A5%BF%E6%96%B9%E5%BF%83%E7%90%86%E6%B2%BB%E7%96%97%E7%9A%84%E5%8E%86%E5%8F%B2.webp",
       "rating": "8.6",
       "doubanUrl": "https://book.douban.com/subject/1755137/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=d7532d50727abffad758e88",
@@ -15577,7 +15577,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E5%BF%83%E6%B5%81%EF%BC%9A%E6%9C%80%E4%BC%98%E4%BD%93%E9%AA%8C%E5%BF%83%E7%90%86%E5%AD%A6.webp",
       "rating": "8.1",
       "doubanUrl": "https://book.douban.com/subject/27186106/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=65e328b05e10e265eb76e03",
@@ -15591,7 +15591,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E7%99%BB%E5%A4%A9%E7%9A%84%E6%84%9F%E8%A7%89%EF%BC%9A%E6%88%91%E5%9C%A8%E5%93%88%E4%BD%9B%E5%A4%A7%E5%AD%A6%E5%81%9A%E5%BF%83%E7%90%86%E5%92%A8%E8%AF%A2%EF%BC%882023%E7%89%88%EF%BC%89.webp",
       "rating": "7.7",
       "doubanUrl": "https://book.douban.com/subject/1002815/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=18a32510716987d718a524c",
@@ -15605,7 +15605,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E5%8F%91%E7%8E%B0%E5%BF%83%E6%B5%81%EF%BC%9A%E6%97%A5%E5%B8%B8%E7%94%9F%E6%B4%BB%E4%B8%AD%E7%9A%84%E6%9C%80%E4%BC%98%E4%BD%93%E9%AA%8C.webp",
       "rating": "7.4",
       "doubanUrl": "https://book.douban.com/subject/27619988/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=8a3320b05e1bc68a3cd391f",
@@ -15619,7 +15619,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E6%83%85%E5%95%86%EF%BC%9A%E4%B8%BA%E4%BB%80%E4%B9%88%E6%83%85%E5%95%86%E6%AF%94%E6%99%BA%E5%95%86%E6%9B%B4%E9%87%8D%E8%A6%81%EF%BC%88%E7%AC%AC2%E7%89%88%EF%BC%89.webp",
       "rating": "7.6",
       "doubanUrl": "https://book.douban.com/subject/4929897/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=6c4322505e24ef6c41114b8",
@@ -15633,7 +15633,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E5%BD%93%E5%B0%BC%E9%87%87%E5%93%AD%E6%B3%A3.webp",
       "rating": "8.9",
       "doubanUrl": "https://book.douban.com/subject/27018918/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=a7f32c505d0ef7a7f4f3839",
@@ -15647,7 +15647,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E6%B4%BB%E5%87%BA%E6%9C%80%E4%B9%90%E8%A7%82%E7%9A%84%E8%87%AA%E5%B7%B1.webp",
       "rating": "8.4",
       "doubanUrl": "https://book.douban.com/subject/4934590/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=47632c80597e2f476b5050a",
@@ -15661,7 +15661,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E7%88%B1%E4%B8%8E%E4%BE%9D%E6%81%8B%E7%9A%84%E5%8A%9B%E9%87%8F.webp",
       "rating": "7.8",
       "doubanUrl": "https://book.douban.com/subject/35412898/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=4af325e07237fc834af8b26",
@@ -15675,7 +15675,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E7%B2%BE%E7%A5%9E%E5%88%86%E6%9E%90%E5%BC%95%E8%AE%BA%EF%BC%88%E6%9E%9C%E9%BA%A6%E7%BB%8F%E5%85%B8%EF%BC%89.webp",
       "rating": "8.6",
       "doubanUrl": "https://book.douban.com/subject/1038292/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=fb7329005cafbffb76042f9",
@@ -15689,7 +15689,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E6%8C%81%E7%BB%AD%E7%9A%84%E5%B9%B8%E7%A6%8F.webp",
       "rating": "7.3",
       "doubanUrl": "https://book.douban.com/subject/20271917/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=8e3325605c90888e3b6e7a8",
@@ -15703,7 +15703,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E4%B9%9F%E8%AE%B8%E4%BD%A0%E8%AF%A5%E6%89%BE%E4%B8%AA%E4%BA%BA%E8%81%8A%E8%81%8A.webp",
       "rating": "9.0",
       "doubanUrl": "https://book.douban.com/subject/35481512/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=16832d80726d70b6168b11e",
@@ -15717,7 +15717,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E7%9C%8B%E8%A7%81%E6%83%85%E7%BB%AA%E4%BB%B7%E5%80%BC%EF%BC%9A%E6%8E%A5%E4%BD%8FTa%E7%9A%84%E6%83%85%E7%BB%AA%EF%BC%8C%E6%8D%A7%E4%BD%8FTa%E7%9A%84%E5%BF%83.webp",
       "rating": "7.0",
       "doubanUrl": "https://book.douban.com/subject/36075434/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=f20327c0813ab748fg011d1b",
@@ -15731,7 +15731,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E6%8B%A5%E6%8A%B1%E4%BD%A0%E7%9A%84%E6%95%8F%E6%84%9F%E6%83%85%E7%BB%AA%EF%BC%9A%E7%96%97%E6%84%88%E6%83%85%E7%BB%AA%EF%BC%8C%E6%8E%A5%E7%BA%B3%E8%87%AA%E6%88%91.webp",
       "rating": "8.7",
       "doubanUrl": "https://book.douban.com/subject/35219805/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=2103255072043940210c1e7",
@@ -15745,7 +15745,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E4%B8%8D%E8%A6%81%E8%AE%A9%E7%84%A6%E8%99%91%E5%92%8C%E6%8A%91%E9%83%81%E5%BD%B1%E5%93%8D%E4%BD%A0%E7%81%BF%E7%83%82%E7%9A%84%E4%BA%BA%E7%94%9F%EF%BC%88%E5%A5%97%E8%A3%85%E5%85%B111%E5%86%8C%EF%BC%89.webp",
       "rating": null,
       "doubanUrl": null,
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=c9532b40813ab70acg014c41",
@@ -15759,7 +15759,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E6%8E%A7%E5%88%B6%E7%84%A6%E8%99%91.webp",
       "rating": "7.6",
       "doubanUrl": "https://book.douban.com/subject/25805226/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=a97322a05930dfa97f850de",
@@ -15773,7 +15773,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E6%80%A7%E6%A0%BC%E4%BF%AE%E6%AD%A3%EF%BC%9A%E5%A6%82%E4%BD%95%E7%AA%81%E7%A0%B4%E4%BD%A0%E7%9A%84%E5%8E%9F%E7%94%9F%E6%80%A7%E6%A0%BC.webp",
       "rating": "7.5",
       "doubanUrl": "https://book.douban.com/subject/35619783/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=f9d321b0813ab6c6cg011882",
@@ -15787,7 +15787,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E9%80%82%E5%BA%A6%E7%9A%84%E9%98%B2%E5%BE%A1%EF%BC%9A%E5%BB%BA%E7%AB%8B%E6%9C%89%E6%BB%8B%E5%85%BB%E4%BD%9C%E7%94%A8%E7%9A%84%E4%BA%BA%E9%99%85%E5%85%B3%E7%B3%BB.webp",
       "rating": "8.1",
       "doubanUrl": "https://book.douban.com/subject/36021327/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=40632b30813ab73d6g018052",
@@ -15801,7 +15801,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BA%B2%E5%AF%86%E5%85%B3%E7%B3%BB%E7%9A%84%E7%A7%98%E5%AF%86.webp",
       "rating": "8.0",
       "doubanUrl": "https://book.douban.com/subject/26285423/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=90e32310813ab6966g016408",
@@ -15815,7 +15815,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E8%87%AA%E6%88%91%E5%88%86%E6%9E%90%EF%BC%88Loft%EF%BC%89.webp",
       "rating": "8.4",
       "doubanUrl": "https://book.douban.com/subject/1053711/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=1fe327e07291606c1fe914f",
@@ -15829,7 +15829,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E6%88%91%E4%BB%AC%E7%9A%84%E5%BF%83%E7%90%86%E5%92%A8%E8%AF%A2%E5%B8%88%E4%B9%8B%E8%B7%AF.webp",
       "rating": "8.6",
       "doubanUrl": "https://book.douban.com/subject/35273203/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=65e32850813ab6fcdg010319",
@@ -15843,7 +15843,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BA%BA%E7%94%9F%E9%99%A4%E6%AD%A4%E6%97%A0%E5%A4%A7%E4%BA%8B.webp",
       "rating": "8.0",
       "doubanUrl": "https://book.douban.com/subject/36177043/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=95532810813ab75c0g016c35",
@@ -15857,7 +15857,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E8%87%AA%E5%B0%8A%EF%BC%88%E5%8E%9F%E4%B9%A6%E7%AC%AC4%E7%89%88%EF%BC%89.webp",
       "rating": "8.5",
       "doubanUrl": "https://book.douban.com/subject/30408726/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=5cb32e50718bd79c5cbe579",
@@ -15871,7 +15871,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E4%B9%90%E5%95%86%EF%BC%9A%E4%B8%80%E4%B8%AA%E6%AF%94%E6%99%BA%E5%95%86%E5%92%8C%E6%83%85%E5%95%86%E6%9B%B4%E8%83%BD%E5%86%B3%E5%AE%9A%E5%91%BD%E8%BF%90%E7%9A%84%E5%9B%A0%E7%B4%A0.webp",
       "rating": "7.5",
       "doubanUrl": "https://book.douban.com/subject/35376380/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=22732080813ab6bfbg016c59",
@@ -15885,7 +15885,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E8%AE%A4%E7%9F%A5%E8%A1%8C%E4%B8%BA%E7%96%97%E6%B3%95%E8%BF%9B%E9%98%B6.webp",
       "rating": "8.3",
       "doubanUrl": "https://book.douban.com/subject/35043959/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=4ad326c071d82b2b4ad606f",
@@ -15899,7 +15899,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E8%B6%8A%E8%BF%87%E5%86%85%E5%BF%83%E9%82%A3%E5%BA%A7%E5%B1%B1%EF%BC%9A12%E4%B8%AA%E6%99%AE%E9%81%8D%E5%BF%83%E7%90%86%E9%97%AE%E9%A2%98%E7%9A%84%E8%87%AA%E6%88%91%E7%96%97%E6%84%88.webp",
       "rating": "8.0",
       "doubanUrl": "https://book.douban.com/subject/35863005/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=ad3326c0813ab6d9fg012c85",
@@ -15913,7 +15913,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E5%85%BB%E8%82%B2%E4%BD%A0%E5%86%85%E5%BF%83%E7%9A%84%E5%B0%8F%E5%AD%A9.webp",
       "rating": "8.3",
       "doubanUrl": "https://book.douban.com/subject/35713938/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=97b32250728dd5ce97bf340",
@@ -15927,7 +15927,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E5%BF%83%E7%90%86%E5%AD%A6%E7%9A%84%E6%95%85%E4%BA%8B%EF%BC%9A%E6%BA%90%E8%B5%B7%E4%B8%8E%E6%BC%94%E5%8F%98%EF%BC%88%E5%A5%97%E8%A3%85%E5%85%B12%E5%86%8C%EF%BC%89.webp",
       "rating": "8.4",
       "doubanUrl": "https://book.douban.com/subject/30421951/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=cba32a8071d08f81cbaa988",
@@ -15941,7 +15941,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E5%8F%8D%E5%86%85%E8%80%97%E6%80%9D%E7%BB%B4%EF%BC%9A%E9%98%BF%E5%BE%B7%E5%8B%92%E7%9A%8416%E5%A0%82%E9%92%9D%E6%84%9F%E5%8A%9B%E8%AE%AD%E7%BB%83%E8%AF%BE.webp",
       "rating": "7.9",
       "doubanUrl": "https://book.douban.com/subject/37138317/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=39832570813ab978bg017e38",
@@ -15955,7 +15955,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E5%AF%BB%E6%89%BE%E5%86%85%E5%9C%A8%E7%9A%84%E8%87%AA%E6%88%91%EF%BC%9A%E9%A9%AC%E6%96%AF%E6%B4%9B%E8%B0%88%E5%B9%B8%E7%A6%8F%EF%BC%8832%E5%BC%80%E7%89%88%EF%BC%89.webp",
       "rating": "8.7",
       "doubanUrl": "https://book.douban.com/subject/30226976/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=4583242072620d99458b405",
@@ -15969,7 +15969,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E9%AB%98%E6%95%8F%E6%84%9F%E6%98%AF%E7%A7%8D%E5%A4%A9%E8%B5%8B%EF%BC%88%E5%A5%97%E8%A3%85%E5%85%B13%E5%86%8C%EF%BC%89.webp",
       "rating": "7.4",
       "doubanUrl": "https://book.douban.com/subject/27125070/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=118328c07268d8c0118b4f0",
@@ -15983,7 +15983,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E5%A5%BD%E7%9A%84%E7%AB%A5%E5%B9%B4%E6%98%AF%E4%B8%80%E7%94%9F%E7%9A%84%E5%BF%83%E7%90%86%E8%B5%84%E6%9C%AC%EF%BC%9A%E5%A6%82%E4%BD%95%E7%96%97%E6%84%88%E6%88%91%E4%BB%AC%E5%86%85%E5%9C%A8%E7%9A%84%E4%BC%A4.webp",
       "rating": "8.7",
       "doubanUrl": "https://book.douban.com/subject/35565852/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=04432900727381780442a74",
@@ -15997,7 +15997,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E8%87%AA%E7%84%B6%E7%A4%BE%E4%BA%A4%EF%BC%8C%E8%AE%A9%E6%83%85%E7%BB%AA%E4%B8%8D%E5%86%8D%E6%95%8F%E6%84%9F.webp",
       "rating": "7.4",
       "doubanUrl": "https://book.douban.com/subject/35163932/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=9dc32460726813f69dcdab6",
@@ -16011,7 +16011,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E8%AF%8A%E7%96%97%E6%A4%85%E4%B8%8A%E7%9A%84%E8%B0%8E%E8%A8%80.webp",
       "rating": "9.0",
       "doubanUrl": "https://book.douban.com/subject/27018914/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=57e32d005d14b257e5953c5",
@@ -16025,7 +16025,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E8%B0%81%E8%AF%B4%E6%88%91%E4%B8%8D%E5%8F%AF%E4%BB%A5%EF%BC%9A%E5%A6%82%E4%BD%95%E5%81%9C%E6%AD%A2%E8%87%AA%E6%88%91%E7%A0%B4%E5%9D%8F.webp",
       "rating": "7.5",
       "doubanUrl": "https://book.douban.com/subject/36060410/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=bf8325c0813ab7478g017316",
@@ -16039,7 +16039,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E6%88%91%E7%9A%84%E5%BF%83%E7%90%86%E6%B2%BB%E7%96%97%E4%B9%8B%E8%B7%AF%EF%BC%9A%E4%B8%AD%E5%BE%B7%E7%8F%AD25%E4%BD%8D%E5%BF%83%E7%90%86%E4%B8%93%E5%AE%B6%E8%87%AA%E8%BF%B0%E4%B8%AA%E4%BA%BA%E6%88%90%E9%95%BF%E5%92%8C%E4%B8%AA%E6%A1%88%E5%AE%9E%E6%88%98%E7%BB%8F%E9%AA%8C%20%5B%E7%B2%BE%E8%A3%85%E5%85%B8%E8%97%8F%E7%BA%AA%E5%BF%B5%E7%89%88%5D.webp",
       "rating": "8.8",
       "doubanUrl": "https://book.douban.com/subject/35084646/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=d0c32ac071f18946d0c2c7d",
@@ -16053,7 +16053,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E6%83%B3%E6%83%B3%E5%B0%B1%E5%BC%80%E5%BF%83%EF%BC%88%E4%B8%83%E7%99%BE%E5%A4%9A%E5%BC%A0%E2%80%9C%E5%9B%BE%E8%A7%A3%E2%80%9D%E8%AE%A9%E4%BD%A0%E7%9C%8B%E4%BA%86%E5%B0%B1%E8%83%BD%E5%BC%80%E5%BF%83%EF%BC%89.webp",
       "rating": "7.6",
       "doubanUrl": "https://book.douban.com/subject/35706244/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=d69322d07294a61bd693bc9",
@@ -16081,7 +16081,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E5%BD%93%E6%88%91%E4%BB%AC%E8%B5%B0%E8%BF%9B%E5%BF%83%E7%90%86%E5%92%A8%E8%AF%A2%E5%AE%A4.webp",
       "rating": "6.5",
       "doubanUrl": "https://book.douban.com/subject/36104465/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=17932fd0813ab74e8g01471a",
@@ -16095,7 +16095,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E5%8E%9F%E6%9D%A5%E6%87%82%E6%AF%94%E7%88%B1%E6%9B%B4%E9%87%8D%E8%A6%81.webp",
       "rating": "7.7",
       "doubanUrl": "https://book.douban.com/subject/26429949/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=be532390813ab6aeeg01707d",
@@ -16109,7 +16109,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E6%83%85%E7%BB%AA%EF%BC%9A%E5%BD%B1%E5%93%8D%E6%AD%A3%E7%A1%AE%E5%86%B3%E7%AD%96%E7%9A%84%E5%8F%98%E9%87%8F.webp",
       "rating": "7.9",
       "doubanUrl": "https://book.douban.com/subject/36021542/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=41532e40813ab7574g016045",
@@ -16123,7 +16123,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E5%A6%82%E4%BD%95%E5%85%8B%E6%9C%8D%E7%A4%BE%E4%BA%A4%E7%84%A6%E8%99%91.webp",
       "rating": "8.1",
       "doubanUrl": "https://book.douban.com/subject/35267568/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=e0c32d107218c5c1e0c0f89",
@@ -16137,7 +16137,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E8%87%AA%E4%BF%A1%E7%9A%84%E8%A7%89%E9%86%92%EF%BC%9A%E4%BB%8E%E8%87%AA%E5%8D%91%E8%B5%B0%E5%90%91%E8%87%AA%E4%BF%A1%E7%9A%84%E5%BF%85%E4%BF%AE%E8%AF%BE.webp",
       "rating": "7.3",
       "doubanUrl": "https://book.douban.com/subject/35684660/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=fb432230813ab6f9eg015787",
@@ -16151,7 +16151,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BA%BA%E7%94%9F%E8%84%9A%E6%9C%AC%EF%BC%9A%E6%94%B9%E5%86%99%E5%91%BD%E8%BF%90%E3%80%81%E8%B5%B0%E5%90%91%E6%B2%BB%E6%84%88%E7%9A%84%E4%BA%BA%E9%99%85%E6%B2%9F%E9%80%9A%E5%88%86%E6%9E%90.webp",
       "rating": "8.1",
       "doubanUrl": "https://book.douban.com/subject/35641353/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=f4c32cb0813ab6dc3g010c73",
@@ -16165,7 +16165,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E6%9C%89%E6%97%B6%E7%9C%9F%E7%9A%84%E5%BE%88%E7%BB%9D%E6%9C%9B.webp",
       "rating": "6.8",
       "doubanUrl": "https://book.douban.com/subject/36345675/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=a4f32fb0813ab7dbag014856",
@@ -16179,7 +16179,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E5%8F%94%E6%9C%AC%E5%8D%8E%E7%9A%84%E6%B2%BB%E7%96%97.webp",
       "rating": "8.9",
       "doubanUrl": "https://book.douban.com/subject/35404964/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=3fc3291072937a1c3fcc453",
@@ -16193,7 +16193,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E7%84%A6%E8%99%91%E7%9A%84%E4%BA%BA.webp",
       "rating": "8.5",
       "doubanUrl": "https://book.douban.com/subject/35539713/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=5c432bf0726d70995c4f25f",
@@ -16207,7 +16207,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E6%88%90%E5%B0%B1%E8%87%AA%E6%88%91%E7%9A%84%E5%BF%83%E7%90%86%E5%BF%85%E4%BF%AE%E8%AF%BE%EF%BC%88%E5%A5%97%E8%A3%8512%E5%86%8C%EF%BC%89.webp",
       "rating": "7.1",
       "doubanUrl": "https://book.douban.com/subject/36134602/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=81532230813ab77d1g0109a1",
@@ -16221,7 +16221,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E7%A7%AF%E6%9E%81%E6%83%85%E7%BB%AA%E7%9A%84%E5%8A%9B%E9%87%8F.webp",
       "rating": "7.4",
       "doubanUrl": "https://book.douban.com/subject/35314376/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=8eb322e0722245bc8eb9520",
@@ -16235,7 +16235,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BA%BA%E7%9A%84%E8%87%AA%E6%88%91%E5%AF%BB%E6%B1%82%EF%BC%882023%E7%89%88%EF%BC%89.webp",
       "rating": "9.1",
       "doubanUrl": "https://book.douban.com/subject/25768266/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=600326d0813ab7a2cg017197",
@@ -16249,7 +16249,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E5%BF%83%E7%90%86%E5%AD%A6%E4%B8%8E%E7%94%9F%E6%B4%BB%EF%BC%88%E7%AC%AC19%E7%89%88%EF%BC%8C%E4%B8%AD%E6%96%87%E7%89%88%EF%BC%89.webp",
       "rating": "8.8",
       "doubanUrl": "https://book.douban.com/subject/1032501/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=a6c32000813ab6c04g013ced",
@@ -16263,7 +16263,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E7%90%86%E6%80%A7%E6%83%85%E7%BB%AA.webp",
       "rating": "7.7",
       "doubanUrl": "https://book.douban.com/subject/25963532/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=bcf32e6058c228bcfcb3ed3",
@@ -16277,7 +16277,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E7%9C%8B%E6%B8%85%E4%BD%A0%E7%9A%84%E5%BF%83%E7%90%86%E7%B1%BB%E5%9E%8B.webp",
       "rating": "6.7",
       "doubanUrl": "https://book.douban.com/subject/27103265/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=e18325005e1585e188d5439",
@@ -16291,7 +16291,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E8%87%AA%E6%88%91%E5%88%86%E6%9E%90%E4%B8%8E%E8%87%AA%E6%88%91%E5%AE%9E%E7%8E%B0.webp",
       "rating": "9.0",
       "doubanUrl": "https://book.douban.com/subject/35329630/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=d2c32fe07273bc4ed2cf203",
@@ -16305,7 +16305,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E7%AE%80%E5%8D%95%E5%BF%83%E7%90%86%EF%BC%9A%E5%90%91%E5%86%85%E7%9C%8B%E8%A7%81.webp",
       "rating": "7.3",
       "doubanUrl": "https://book.douban.com/subject/36152386/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=dda32930813ab7a57g015a81",
@@ -16319,7 +16319,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E5%88%9B%E9%80%A0%E5%8A%9B%EF%BC%9A%E5%BF%83%E6%B5%81%E4%B8%8E%E5%88%9B%E6%96%B0%E5%BF%83%E7%90%86%E5%AD%A6.webp",
       "rating": "7.9",
       "doubanUrl": "https://book.douban.com/subject/26285299/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=b8932aa0597e1cb89d8c1d2",
@@ -16333,7 +16333,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E8%83%A1%E6%80%9D%E4%B9%B1%E6%83%B3%E6%B6%88%E9%99%A4%E6%8C%87%E5%8D%97%EF%BC%9A%E7%94%A8%E8%AE%A4%E7%9F%A5%E8%A1%8C%E4%B8%BA%E7%AD%96%E7%95%A5%E8%B5%B0%E5%87%BA%E6%83%85%E7%BB%AA%E5%9B%B0%E5%A2%83.webp",
       "rating": "8.1",
       "doubanUrl": "https://book.douban.com/subject/36221918/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=991320b0813ab7d6eg01136e",
@@ -16347,7 +16347,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E5%BC%97%E6%B4%9B%E4%BC%8A%E5%BE%B7%E5%BF%83%E7%90%86%E5%AD%A6%E7%BB%8F%E5%85%B8%E4%B8%89%E9%83%A8%E6%9B%B2%EF%BC%88%E5%A5%97%E8%A3%85%E5%85%B1%E4%B8%89%E5%86%8C%EF%BC%89.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/35834432/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=9d4323e0718624399d46cd0",
@@ -16361,7 +16361,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E7%A4%BE%E4%BC%9A%E5%BF%83%E7%90%86%E5%AD%A6%EF%BC%88%E7%AC%AC11%E7%89%88%EF%BC%89.webp",
       "rating": "9.0",
       "doubanUrl": "https://book.douban.com/subject/1476651/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=71e32c00813ab7be9g013f0e",
@@ -16375,7 +16375,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E6%B4%A5%E5%B7%B4%E5%A4%9A%E6%99%AE%E9%80%9A%E5%BF%83%E7%90%86%E5%AD%A6%EF%BC%88%E7%AC%AC8%E7%89%88%EF%BC%89.webp",
       "rating": "9.2",
       "doubanUrl": "https://book.douban.com/subject/35897952/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=631324c0813ab735bg01382c",
@@ -16389,7 +16389,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E9%98%BF%E5%BE%B7%E5%8B%92%E7%9A%84%E7%94%9F%E5%91%BD%E9%87%8D%E5%BB%BA%E8%AF%BE.webp",
       "rating": "6.2",
       "doubanUrl": "https://book.douban.com/subject/35411233/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=9a432550723717989a4abca",
@@ -16403,7 +16403,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E4%B8%8D%E5%8E%9F%E8%B0%85%E4%B9%9F%E6%B2%A1%E5%85%B3%E7%B3%BB.webp",
       "rating": "8.9",
       "doubanUrl": "https://book.douban.com/subject/36132802/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=5a832b90813ab78dag016aaa",
@@ -16417,7 +16417,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E7%A5%9E%E7%BB%8F%E7%97%87%E4%B8%8E%E4%BA%BA%E7%9A%84%E6%88%90%E9%95%BF.webp",
       "rating": "8.8",
       "doubanUrl": "https://book.douban.com/subject/26774193/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=a4732ff071d61e04a472dd1",
@@ -16431,7 +16431,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E4%B9%8C%E5%90%88%E4%B9%8B%E4%BC%97%EF%BC%9A%E5%A4%A7%E4%BC%97%E5%BF%83%E7%90%86%E7%A0%94%E7%A9%B6.webp",
       "rating": "8.1",
       "doubanUrl": "https://book.douban.com/subject/1012611/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=fbf32b105cc590fbfdc7ea2",
@@ -16445,7 +16445,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E6%83%85%E7%BB%AA%E6%80%A5%E6%95%91.webp",
       "rating": "8.0",
       "doubanUrl": "https://book.douban.com/subject/26590889/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=cd6327d0715aa36ccd6a55e",
@@ -16459,7 +16459,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E6%88%91%E5%B0%B1%E6%98%AF%E4%BD%A0%E5%95%8A%EF%BC%9A%E8%B5%B0%E8%BF%9B%E4%BB%96%E4%BA%BA%E5%86%85%E5%BF%83%E7%9A%847%E9%A1%B9%E4%BF%AE%E7%82%BC.webp",
       "rating": "8.3",
       "doubanUrl": "https://book.douban.com/subject/35445960/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=6e032890813ab6b7ag0171a5",
@@ -16473,7 +16473,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E7%A4%BE%E4%BC%9A%E6%80%A7%E5%8A%A8%E7%89%A9%EF%BC%88%E7%AC%AC12%E7%89%88%EF%BC%89.webp",
       "rating": "9.0",
       "doubanUrl": "https://book.douban.com/subject/2328458/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=fcb322c071f3f438fcb5e8c",
@@ -16487,7 +16487,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E8%8D%A3%E6%A0%BC%E6%96%87%E9%9B%86%E5%85%B8%E8%97%8F%E7%89%88%EF%BC%88%E5%85%A8%E4%B9%9D%E5%86%8C%EF%BC%8C%E9%A6%86%E8%97%8F%E7%BA%A7%E5%88%AB%EF%BC%8C%E5%BF%83%E7%90%86%E5%AD%A6%E5%85%A5%E9%97%A8%E5%BF%85%E5%A4%87%EF%BC%89.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/30630043/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=100328a0813ab694bg0160c7",
@@ -16501,7 +16501,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E8%A7%89%E9%86%92%E4%B8%8E%E8%B6%85%E8%B6%8A%EF%BC%9A%E4%BD%8F%E9%99%A2%E7%97%85%E4%BA%BA%E7%9A%84%E5%9B%A2%E4%BD%93%E5%BF%83%E7%90%86%E6%B2%BB%E7%96%97.webp",
       "rating": "8.8",
       "doubanUrl": "https://book.douban.com/subject/26574852/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=ccb32b2071e218c5ccb83be",
@@ -16515,7 +16515,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E5%B9%B8%E7%A6%8F%E7%9A%84%E7%A7%91%E5%AD%A6%E5%A5%97%E8%A3%85%EF%BC%8810%E5%86%8C%EF%BC%89.webp",
       "rating": "7.8",
       "doubanUrl": "https://book.douban.com/subject/35129950/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=dee3285072687d57dee6bd8",
@@ -16529,7 +16529,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E5%8E%9F%E7%94%9F%E5%AE%B6%E5%BA%AD%EF%BC%9A%E5%A6%82%E4%BD%95%E4%BF%AE%E8%A1%A5%E8%87%AA%E5%B7%B1%E7%9A%84%E6%80%A7%E6%A0%BC%E7%BC%BA%E9%99%B7.webp",
       "rating": "8.3",
       "doubanUrl": "https://book.douban.com/subject/30199434/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=62832a307159285262815dc",
@@ -16543,7 +16543,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E5%8D%A0%E6%9C%89%E8%BF%98%E6%98%AF%E5%AD%98%E5%9C%A8.webp",
       "rating": "8.7",
       "doubanUrl": "https://book.douban.com/subject/35574976/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=99e32ed07270fbe299ed9aa",
@@ -16557,7 +16557,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E7%85%A4%E6%B0%94%E7%81%AF%E6%95%88%E5%BA%94.webp",
       "rating": "7.4",
       "doubanUrl": "https://book.douban.com/subject/34978658/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=1df32da0813ab9e38g0101bc",
@@ -16571,7 +16571,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E9%98%BF%E5%BE%B7%E5%8B%92%E5%BF%83%E7%90%86%E5%AD%A6.webp",
       "rating": "8.3",
       "doubanUrl": "https://book.douban.com/subject/26918115/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=0c3329c07169fc2c0c3eadb",
@@ -16585,7 +16585,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E5%A6%88%E5%A6%88%E5%8F%8A%E7%94%9F%E5%91%BD%E7%9A%84%E6%84%8F%E4%B9%89.webp",
       "rating": "8.2",
       "doubanUrl": "https://book.douban.com/subject/27018927/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=362328105d0ef83627fb851",
@@ -16599,7 +16599,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E5%BF%83%E7%90%86%E5%92%A8%E8%AF%A2%E4%B8%8E%E5%BF%83%E7%90%86%E6%B2%BB%E7%96%97%E6%A1%88%E4%BE%8B%E5%88%86%E6%9E%90%EF%BC%88%E7%AC%AC2%E8%BE%91%EF%BC%89.webp",
       "rating": "6.8",
       "doubanUrl": "https://book.douban.com/subject/3216640/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=d9f3262071a556a3d9f8d4f",
@@ -16613,7 +16613,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E5%BF%83%E7%90%86%E6%B2%BB%E7%96%97%E5%A6%82%E4%BD%95%E6%94%B9%E5%8F%98%E4%BA%BA.webp",
       "rating": "8.7",
       "doubanUrl": "https://book.douban.com/subject/35281917/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=0a132c00721ea34e0a19abc",
@@ -16627,7 +16627,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E5%8A%A8%E6%9C%BA%E4%B8%8E%E4%BA%BA%E6%A0%BC.webp",
       "rating": "8.8",
       "doubanUrl": "https://book.douban.com/subject/2116916/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=ba032390728925f0ba030c2",
@@ -16641,7 +16641,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BA%BA%E7%94%9F%E5%8D%81%E4%BA%8C%E6%B3%95%E5%88%992.webp",
       "rating": "7.6",
       "doubanUrl": "https://book.douban.com/subject/35811557/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=d26322b0813ab6d8bg016f5f",
@@ -16655,7 +16655,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E8%87%AA%E6%88%91%E6%88%90%E9%95%BF%E7%9A%84%E5%8A%9B%E9%87%8F.webp",
       "rating": "8.3",
       "doubanUrl": "https://book.douban.com/subject/27088215/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=f43322f05dfad2f43e8dcc3",
@@ -16669,7 +16669,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E6%B4%9E%E5%AF%9F%E4%BA%BA%E6%80%A7.webp",
       "rating": "7.2",
       "doubanUrl": "https://book.douban.com/subject/26861540/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=aa932bd0726dffb1aa99994",
@@ -16683,7 +16683,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E7%8C%AB%E5%92%8C%E7%8B%97%E7%9A%84%E7%94%9F%E6%B4%BB%E5%93%B2%E5%AD%A6.webp",
       "rating": "8.2",
       "doubanUrl": "https://book.douban.com/subject/35639086/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=06f32040813ab6d07g018ea7",
@@ -16697,7 +16697,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/ACT%E5%B0%B1%E8%BF%99%E4%B9%88%E7%AE%80%E5%8D%95%EF%BC%9A%E6%8E%A5%E7%BA%B3%E6%89%BF%E8%AF%BA%E7%96%97%E6%B3%95%E7%AE%80%E6%98%8E%E5%AE%9E%E6%93%8D%E6%89%8B%E5%86%8C%EF%BC%88%E5%8E%9F%E4%B9%A6%E7%AC%AC2%E7%89%88%EF%BC%89.webp",
       "rating": "8.8",
       "doubanUrl": "https://book.douban.com/subject/26848724/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=81832ff0813ab6f22g011658",
@@ -16725,7 +16725,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E7%90%86%E6%80%A7%E7%94%9F%E6%B4%BB%E6%8C%87%E5%8D%97%EF%BC%88%E5%8E%9F%E4%B9%A6%E7%AC%AC3%E7%89%88%EF%BC%89.webp",
       "rating": "8.4",
       "doubanUrl": "https://book.douban.com/subject/34786947/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=09c32df0718c1feb09c0a10",
@@ -16739,7 +16739,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BA%B2%E5%AF%86%E5%85%B3%E7%B3%BB%EF%BC%88%E7%AC%AC8%E7%89%88%EF%BC%89.webp",
       "rating": "9.2",
       "doubanUrl": "https://book.douban.com/subject/26585065/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=16832420813ab90f3g019f92",
@@ -16753,7 +16753,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E7%90%86%E8%A7%A3%E4%BA%BA%E6%80%A7.webp",
       "rating": "8.1",
       "doubanUrl": "https://book.douban.com/subject/30360449/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=58b323605d1a8c58bb40dab",
@@ -16767,7 +16767,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E9%87%8D%E6%96%B0%E9%95%BF%E5%A4%A7.webp",
       "rating": "7.8",
       "doubanUrl": "https://book.douban.com/subject/35582993/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=008323a0813ab6d8bg012276",
@@ -16781,7 +16781,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E5%BF%83%E6%B5%81%2B%E5%8F%91%E7%8E%B0%E5%BF%83%E6%B5%81%EF%BC%88%E5%A5%97%E8%A3%85%E5%85%A82%E5%86%8C%EF%BC%89.webp",
       "rating": "7.4",
       "doubanUrl": "https://book.douban.com/subject/27619988/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=0dd321a05e3cb10dd843813",
@@ -16795,7 +16795,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E6%88%91%E4%BB%AC%E6%97%B6%E4%BB%A3%E7%9A%84%E7%A5%9E%E7%BB%8F%E7%97%87%E4%BA%BA%E6%A0%BC%EF%BC%88%E6%9E%9C%E9%BA%A6%E7%BB%8F%E5%85%B8%EF%BC%89.webp",
       "rating": "8.6",
       "doubanUrl": "https://book.douban.com/subject/35356018/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=09a323d0723e854209ad540",
@@ -16809,7 +16809,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E4%B8%96%E7%95%8C%E5%B0%BD%E5%A4%B4%E7%9A%84%E5%92%96%E5%95%A1%E9%A6%86.webp",
       "rating": "7.3",
       "doubanUrl": "https://book.douban.com/subject/33422386/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=62932c607184a344629996d",
@@ -16823,7 +16823,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E7%90%86%E8%A7%A3%E6%88%91%E4%BB%AC%E5%86%85%E5%9C%A8%E7%9A%84%E5%86%B0%E5%B1%B1.webp",
       "rating": null,
       "doubanUrl": null,
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=80132f80813ab99aeg019b95",
@@ -16837,7 +16837,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E6%80%A7%E5%AD%A6%E4%B8%89%E8%AE%BA%E4%B8%8E%E7%88%B1%E6%83%85%E5%BF%83%E7%90%86%E5%AD%A6.webp",
       "rating": "7.7",
       "doubanUrl": "https://book.douban.com/subject/25805027/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=34032ca0813ab7dadg018ec2",
@@ -16851,7 +16851,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E8%BA%AB%E4%BD%93%E7%9F%A5%E9%81%93%E7%AD%94%E6%A1%88%EF%BC%88%E7%8F%8D%E8%97%8F%E7%89%88%EF%BC%89.webp",
       "rating": "8.0",
       "doubanUrl": "https://book.douban.com/subject/20475794/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=02c32050813ab67cdg01422a",
@@ -16865,7 +16865,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E9%A9%AC%E6%96%AF%E6%B4%9B%E9%9C%80%E6%B1%82%E5%B1%82%E6%AC%A1%E7%90%86%E8%AE%BA%EF%BC%88%E5%A5%97%E8%A3%85%E5%85%B13%E5%86%8C%EF%BC%89%EF%BC%88%E3%80%8A%E5%8A%A8%E6%9C%BA%E4%B8%8E%E4%BA%BA%E6%A0%BC%E3%80%8B%E3%80%8A%E5%AD%98%E5%9C%A8%E5%BF%83%E7%90%86%E5%AD%A6%E6%8E%A2%E7%B4%A2%E3%80%8B%E3%80%8A%E4%BA%BA%E6%80%A7%E8%83%BD%E8%BE%BE%E5%88%B0%E7%9A%84%E5%A2%83%E7%95%8C%E3%80%8B%EF%BC%89.webp",
       "rating": "8.2",
       "doubanUrl": "https://book.douban.com/subject/36175279/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=f2b325c0813ab77b3g01550e",
@@ -16893,7 +16893,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E7%BA%A2%E4%B9%A6.webp",
       "rating": "8.8",
       "doubanUrl": "https://book.douban.com/subject/24721654/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=f0a329d07291af4af0a3f98",
@@ -16907,7 +16907,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E6%80%A7%E6%A0%BC%E5%BF%83%E7%90%86%E5%AD%A6%EF%BC%88%E6%9E%9C%E9%BA%A6%E7%BB%8F%E5%85%B8%EF%BC%89.webp",
       "rating": "7.7",
       "doubanUrl": "https://book.douban.com/subject/35709531/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=af932d60728dd5bbaf9a978",
@@ -16921,7 +16921,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E5%BC%97%E6%B4%9B%E4%BC%8A%E5%BE%B7%E5%BF%83%E7%90%86%E5%AD%A6.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/30704431/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=3ff32bb0717de7a43ff57cb",
@@ -16935,7 +16935,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E5%BF%83%E7%90%86%E5%AD%A6%E7%AE%80%E5%8F%B2.webp",
       "rating": "7.0",
       "doubanUrl": "https://book.douban.com/subject/30262809/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=ef9322707198e545ef9bf7e",
@@ -16949,7 +16949,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E5%A6%82%E4%BD%95%E4%B8%8E%E5%8E%9F%E7%94%9F%E5%AE%B6%E5%BA%AD%E7%9B%B8%E5%A4%84%EF%BC%88%E5%A5%97%E8%A3%85%E5%85%B14%E5%86%8C%EF%BC%89.webp",
       "rating": "8.3",
       "doubanUrl": "https://book.douban.com/subject/30199434/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=779327b071cd55a977935d9",
@@ -16963,7 +16963,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E8%87%AA%E6%88%91%E4%B8%8E%E6%9C%AC%E6%88%91%EF%BC%88%E6%9E%9C%E9%BA%A6%E7%BB%8F%E5%85%B8%EF%BC%89.webp",
       "rating": "8.2",
       "doubanUrl": "https://book.douban.com/subject/6797700/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=ba83280071d86f5aba8b063",
@@ -16977,7 +16977,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E8%AE%A4%E7%9F%A5%E8%A1%8C%E4%B8%BA%E7%96%97%E6%B3%95%E5%85%A5%E9%97%A8.webp",
       "rating": "8.1",
       "doubanUrl": "https://book.douban.com/subject/35043958/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=c4c32ff071d3be56c4c5e23",
@@ -16991,7 +16991,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E8%BF%99%E6%89%8D%E6%98%AF%E5%BF%83%E7%90%86%E5%AD%A6%EF%BC%88%E7%AC%AC11%E7%89%88%EF%BC%8C%E4%B8%AD%E6%96%87%E7%89%88%EF%BC%89.webp",
       "rating": "8.9",
       "doubanUrl": "https://book.douban.com/subject/35023259/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=be232300813ab6c03g015645",
@@ -17005,7 +17005,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E7%88%B1%E7%9A%84%E8%89%BA%E6%9C%AF.webp",
       "rating": "8.9",
       "doubanUrl": "https://book.douban.com/subject/5991872/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=d7d32d70722dd429d7d723d",
@@ -17019,7 +17019,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E4%B8%BA%E4%BD%95%E5%AE%B6%E4%BC%9A%E4%BC%A4%E4%BA%BA.webp",
       "rating": "8.1",
       "doubanUrl": "https://book.douban.com/subject/25907227/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=7df32f2057f18d7df6bb550",
@@ -17033,7 +17033,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BA%BA%E9%97%B4%E5%80%BC%E5%BE%97%EF%BC%88%E7%95%85%E9%94%80200%E4%B8%87%E5%86%8C%E7%BA%AA%E5%BF%B5%E7%89%88%EF%BC%89.webp",
       "rating": "8.1",
       "doubanUrl": "https://book.douban.com/subject/34797578/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=0f8325307192ef660f8c2f7",
@@ -17047,7 +17047,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E6%83%85%E7%BB%AA%E7%94%B1%E6%88%91.webp",
       "rating": "7.5",
       "doubanUrl": "https://book.douban.com/subject/36165837/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=2e2323f0813ab78dag018e45",
@@ -17061,7 +17061,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BB%A5%E7%94%9F%E5%91%BD%E7%9A%84%E5%90%8D%E4%B9%89%EF%BC%9A%E5%BC%97%E6%B4%9B%E5%A7%86%E8%B0%88%E8%AF%9D%E5%BD%95%EF%BC%88%E5%BC%97%E6%B4%9B%E5%A7%86%E4%BD%9C%E5%93%81%E7%B3%BB%E5%88%97%EF%BC%89.webp",
       "rating": "8.4",
       "doubanUrl": "https://book.douban.com/subject/36055285/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=77d32bb0813ab70b2g013251",
@@ -17075,7 +17075,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E4%B8%8D%E8%A6%81%E6%8C%91%E6%88%98%E4%BA%BA%E6%80%A7.webp",
       "rating": "7.4",
       "doubanUrl": "https://book.douban.com/subject/35637963/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=01f32e20813ab6d8ag012e3e",
@@ -17089,7 +17089,7 @@
       "categories": [
         "心理健康"
       ],
-      "cover": null,
+      "cover": "covers/%E6%88%91%E7%9A%84%E6%83%85%E7%BB%AA%E4%B8%BA%E4%BD%95%E6%80%BB%E8%A2%AB%E4%BB%96%E4%BA%BA%E5%B7%A6%E5%8F%B3.webp",
       "rating": "7.6",
       "doubanUrl": "https://book.douban.com/subject/26704096/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=85e32e605b3df285e3e7b8e",
@@ -17705,7 +17705,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E9%95%BF%E5%AF%BF%EF%BC%9A%E9%80%86%E8%BD%AC%E5%92%8C%E5%BB%B6%E7%BC%93%E8%A1%B0%E8%80%81%E7%9A%84%E7%A7%91%E5%AD%A6%E9%A5%AE%E9%A3%9F%EF%BC%88%E4%B8%8A%E4%B8%8B%E5%86%8C%EF%BC%89.webp",
       "rating": "7.6",
       "doubanUrl": "https://book.douban.com/subject/37447099/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=ea232aa0813aba50fg015668",
@@ -17719,7 +17719,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BD%8E%E8%83%BD%E9%87%8F%E4%BA%BA%E6%9C%89%E6%95%88%E4%BC%91%E6%81%AF%E6%8C%87%E5%8D%97.webp",
       "rating": "5.7",
       "doubanUrl": "https://book.douban.com/subject/37645915/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=a6932950813ababb3g014334",
@@ -17733,7 +17733,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E6%95%91%E5%91%BD%EF%BC%81%E9%80%86%E8%BD%AC%E5%92%8C%E9%A2%84%E9%98%B2%E8%87%B4%E5%91%BD%E7%96%BE%E7%97%85%E7%9A%84%E7%A7%91%E5%AD%A6%E9%A5%AE%E9%A3%9F.webp",
       "rating": "8.1",
       "doubanUrl": "https://book.douban.com/subject/30335005/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=cc832020813ab6d6bg017516",
@@ -17747,7 +17747,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E8%90%A5%E5%85%BB%E6%96%B9%E5%90%91%E5%88%AB%E8%B7%91%E5%81%8F.webp",
       "rating": "8.1",
       "doubanUrl": "https://book.douban.com/subject/30308432/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=a85322b0718c2265a85b7ff",
@@ -17761,7 +17761,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E6%8A%97%E8%A1%B0%E5%A4%A7%E8%84%91.webp",
       "rating": "7.3",
       "doubanUrl": "https://book.douban.com/subject/38197332/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=bab32e50813abb3d1g0100ff",
@@ -17775,7 +17775,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BD%A0%E5%A5%BD%EF%BC%8C%E5%BF%83%E8%84%8F%E2%80%94%E2%80%94%E6%83%A0%E5%A4%A7%E5%A4%AB%E8%AE%B2%E5%BF%83%E8%84%8F%E5%81%A5%E5%BA%B7.webp",
       "rating": "8.3",
       "doubanUrl": "https://book.douban.com/subject/36004016/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=8f632ac0813abb627g010408",
@@ -17789,7 +17789,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E5%8C%BB%E8%B7%AF%E5%90%91%E5%89%8D%E5%B7%8D%E5%AD%90%E7%BB%99%E4%B8%AD%E5%9B%BD%E4%BA%BA%E7%9A%84%E6%95%91%E6%8A%A4%E6%8C%87%E5%8D%97.webp",
       "rating": "7.7",
       "doubanUrl": "https://book.douban.com/subject/35282473/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=3af32470721b271d3afb147",
@@ -17803,7 +17803,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E9%87%8D%E7%96%BE%E4%B8%8D%E9%87%8D%E4%B9%8B3D%20%E8%AE%AD%E7%BB%83%E8%90%A5%EF%BC%9A%E4%B8%93%E5%AE%B6%E6%8E%88%E8%AF%BE%E5%AE%9E%E5%BD%95.webp",
       "rating": "8.2",
       "doubanUrl": "https://book.douban.com/subject/36141559/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=d59328e0813ab7479g01762c",
@@ -17817,7 +17817,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E5%85%8D%E7%96%AB%E5%8A%9F%E8%83%BD90%E5%A4%A9%E5%A4%8D%E5%8E%9F%E6%96%B9%E6%A1%88%EF%BC%9A%E4%BB%8E%E6%A0%B9%E6%BA%90%E4%B8%8A%E6%9E%84%E7%AD%91%E4%BA%BA%E4%BD%93%E5%85%8D%E7%96%AB%E9%98%B2%E7%BA%BF%E7%9A%84%E5%81%A5%E5%BA%B7%E7%AD%96%E7%95%A5.webp",
       "rating": "7.3",
       "doubanUrl": "https://book.douban.com/subject/36069335/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=69632030813ab856ag01554c",
@@ -17831,7 +17831,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E5%90%83%E5%87%BA%E8%87%AA%E6%84%88%E5%8A%9B.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/37428130/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=a88324c0725a7caca88f137",
@@ -17845,7 +17845,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E6%88%91%E4%BB%AC%E4%B8%BA%E4%BB%80%E4%B9%88%E5%90%83%EF%BC%88%E5%A4%AA%E5%A4%9A%EF%BC%89%EF%BC%9A%E9%A3%9F%E6%AC%B2%E7%9A%84%E6%96%B0%E7%A7%91%E5%AD%A6.webp",
       "rating": "8.2",
       "doubanUrl": "https://book.douban.com/subject/36469148/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=bf0326a0813ab8224g01545e",
@@ -17859,7 +17859,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E5%91%BD%E5%9C%A8%E8%9B%8B%E7%99%BD%E8%B4%A8%EF%BC%9A%E5%81%A5%E5%BA%B7%E5%AF%BF%E5%91%BD%E7%9A%84%E7%A7%91%E5%AD%A6%E6%96%B0%E7%AA%81%E7%A0%B4.webp",
       "rating": "7.8",
       "doubanUrl": "https://book.douban.com/subject/37862714/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=99f32530813abb16eg018831",
@@ -17873,7 +17873,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E6%AF%8F%E4%B8%AA%E4%BA%BA%E7%9A%84%E6%88%98%E4%BA%89%EF%BC%9A%E6%8A%B5%E5%BE%A1%E7%99%8C%E7%97%87%E7%9A%84%E6%9C%89%E6%95%88%E7%94%9F%E6%B4%BB%E6%96%B9%E5%BC%8F.webp",
       "rating": "8.5",
       "doubanUrl": "https://book.douban.com/subject/27131873/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=2a9328005e040e2a9417352",
@@ -17887,7 +17887,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E7%99%8C%E7%97%87%E7%9C%9F%E7%9B%B8%EF%BC%9A%E5%8C%BB%E7%94%9F%E4%B9%9F%E5%9C%A8%E8%AF%BB%EF%BC%88%E6%96%B0%E5%A2%9E%E8%AE%A2%E7%89%88%EF%BC%89.webp",
       "rating": "8.5",
       "doubanUrl": "https://book.douban.com/subject/37113111/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=22d32b20813ab9625g013449",
@@ -17901,7 +17901,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E9%80%86%E9%BE%84%E9%A5%AE%E9%A3%9F%EF%BC%9A%E9%80%86%E8%BD%AC%E6%85%A2%E6%80%A7%E7%96%BE%E7%97%85%E4%B8%8E%E8%A1%B0%E8%80%81%E7%9A%84%E5%86%8D%E7%94%9F%E5%8C%BB%E5%AD%A6%E6%96%B0%E6%88%90%E6%9E%9C.webp",
       "rating": "7.4",
       "doubanUrl": "https://book.douban.com/subject/36177508/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=82c32560813ab83a7g0113df",
@@ -17915,7 +17915,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E5%8C%BB%E7%94%9F%E6%9C%80%E6%83%B3%E8%AE%A9%E4%BD%A0%E8%AF%BB%E7%9A%84%E4%B9%A6.webp",
       "rating": "7.8",
       "doubanUrl": "https://book.douban.com/subject/30367347/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=55132c20813ab7a86g0193b2",
@@ -17929,7 +17929,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E7%9C%9F%E5%B8%8C%E6%9C%9B%E5%85%A8%E5%AE%B6%E4%B8%8D%E7%94%9F%E7%97%85.webp",
       "rating": "6.6",
       "doubanUrl": "https://book.douban.com/subject/37162935/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=9b732a10813ab9f23g01954b",
@@ -17943,7 +17943,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E6%9B%BE%E5%8C%BB%E7%94%9F%E8%AE%A9%E4%BD%A0%E6%97%A9%E7%9F%A5%E9%81%93%EF%BC%88%E5%85%A82%E5%86%8C%EF%BC%89.webp",
       "rating": "7.2",
       "doubanUrl": "https://book.douban.com/subject/35678106/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=58732e60813ab7208g01540f",
@@ -17957,7 +17957,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E5%9B%9A%E5%BE%92%E5%81%A5%E8%BA%AB%EF%BC%9A%E7%94%A8%E5%A4%B1%E4%BC%A0%E7%9A%84%E6%8A%80%E8%89%BA%E7%BB%83%E5%B0%B1%E5%BC%BA%E5%A4%A7%E7%9A%84%E7%94%9F%E5%AD%98%E5%AE%9E%E5%8A%9B.webp",
       "rating": "8.6",
       "doubanUrl": "https://book.douban.com/subject/25717097/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=a8a323405b73f2a8aeea63c",
@@ -17971,7 +17971,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E7%99%8C%E7%97%87%E4%BC%A0%EF%BC%88%E6%96%B0%E7%89%88%EF%BC%89.webp",
       "rating": "8.9",
       "doubanUrl": "https://book.douban.com/subject/34970078/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=b0e32b807292e185b0e7a13",
@@ -17985,7 +17985,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E8%81%8C%E5%9C%BA%E4%BA%BA%E8%AF%A5%E8%BF%99%E6%A0%B7%E4%BF%9D%E6%8A%A4%E5%BF%83%E8%84%8F%E4%BA%86.webp",
       "rating": "7.4",
       "doubanUrl": "https://book.douban.com/subject/37084898/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=30e32650813ab9787g013cba",
@@ -17999,7 +17999,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E7%9A%84%E8%A1%80%E8%84%82%E7%AE%A1%E7%90%86%E6%8C%87%E5%8D%97.webp",
       "rating": "7.9",
       "doubanUrl": "https://book.douban.com/subject/38409928/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=3da32890813abb364g01939a",
@@ -18013,7 +18013,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E8%82%9D%E5%A5%BD%E4%BA%BA%E4%B8%8D%E8%80%81.webp",
       "rating": "7.8",
       "doubanUrl": "https://book.douban.com/subject/26866076/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=f8732a40718c788df87af67",
@@ -18027,7 +18027,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E9%80%86%E9%BE%84%E5%A4%A7%E8%84%91%EF%BC%9A%E4%BF%9D%E6%8C%81%E5%A4%A7%E8%84%91%E5%B9%B4%E8%BD%BB%E6%95%8F%E9%94%90%E7%9A%84%E6%96%B0%E7%A7%91%E5%AD%A6.webp",
       "rating": "7.6",
       "doubanUrl": "https://book.douban.com/subject/35886213/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=41c32a10729e73e141caad9",
@@ -18041,7 +18041,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E6%88%98%E6%96%97%E7%BB%86%E8%83%9E%EF%BC%9A%E4%BA%BA%E4%BD%93%E5%85%8D%E7%96%AB%E7%B3%BB%E7%BB%9F%E5%A5%87%E5%A6%99%E4%B9%8B%E6%97%85.webp",
       "rating": "9.1",
       "doubanUrl": "https://book.douban.com/subject/36108560/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=0c732f70813ab74fbg013e2b",
@@ -18055,7 +18055,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E9%87%8D%E5%90%AF%E5%90%A7%EF%BC%81%E6%88%91%E7%9A%84%E5%81%A5%E5%BA%B7%E4%BA%BA%E7%94%9F.webp",
       "rating": "7.2",
       "doubanUrl": "https://book.douban.com/subject/36899697/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=e8a32e80813ab8de4g0191c2",
@@ -18069,7 +18069,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E9%99%88%E5%85%81%E6%96%8C%EF%BC%9A%E5%9B%9E%E5%AE%B6%E5%90%83%E9%A5%AD%E7%9A%84%E6%99%BA%E6%85%A7%EF%BC%88%E4%B8%8A%E4%B8%AD%E4%B8%8B%EF%BC%89.webp",
       "rating": "8.1",
       "doubanUrl": "https://book.douban.com/subject/5067922/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=d3532ea0813ab6de7g01126e",
@@ -18083,7 +18083,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E6%9C%80%E5%A5%BD%E7%9A%84%E6%99%9A%E5%B9%B4%EF%BC%9A%E4%BB%8E%E7%8E%B0%E5%9C%A8%E5%BC%80%E5%A7%8B%EF%BC%8C%E4%B8%BA%E7%B2%BE%E5%BD%A9%E6%B4%BB%E8%BF%87100%E5%B2%81%E5%81%9A%E5%87%86%E5%A4%87.webp",
       "rating": "7.7",
       "doubanUrl": "https://book.douban.com/subject/36431612/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=f5d32080813ab843eg011790",
@@ -18097,7 +18097,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E9%94%BB%E7%82%BC.webp",
       "rating": "7.8",
       "doubanUrl": "https://book.douban.com/subject/35949849/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=f2432ab0813ab6e75g012b2d",
@@ -18111,7 +18111,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E8%87%AA%E6%84%88%E7%9A%84%E6%96%B9%E6%B3%95.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/38612444/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=ef932630813ab8297g0123f2",
@@ -18125,7 +18125,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E8%82%8C%E8%82%89%E4%B8%8E%E5%8A%9B%E9%87%8F%EF%BC%9A%E7%B2%BE%E5%87%86%E9%94%BB%E7%82%BC%E6%AF%8F%E4%B8%80%E6%9D%A1%E8%82%8C%E7%BA%A4%E7%BB%B4.webp",
       "rating": "9.0",
       "doubanUrl": "https://book.douban.com/subject/27128869/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=714323a071db55667144130",
@@ -18139,7 +18139,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E7%A9%BA%E8%85%B9%E5%8A%9B.webp",
       "rating": "6.6",
       "doubanUrl": "https://book.douban.com/subject/36747862/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=d82322c0813abb76ag01646b",
@@ -18153,7 +18153,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E5%A4%A7%E5%9B%BD%E5%8C%BB%EF%BC%9A%E8%84%BE%E8%83%83%E8%B0%83%E5%92%8C%E7%99%BE%E7%97%85%E6%B6%88.webp",
       "rating": "7.2",
       "doubanUrl": "https://book.douban.com/subject/30641836/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=7de32f9071a685877de4861",
@@ -18167,7 +18167,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E7%97%85%E8%80%85%E7%94%9F%E5%AD%98.webp",
       "rating": "8.7",
       "doubanUrl": "https://book.douban.com/subject/30219713/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=24a32cf0717c563224a23bb",
@@ -18181,7 +18181,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E5%BC%A0%E6%96%87%E5%AE%8F%E8%AF%B4%E4%BC%A0%E6%9F%93.webp",
       "rating": "8.2",
       "doubanUrl": "https://book.douban.com/subject/35168433/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=ae132f1071f6abc2ae1cccf",
@@ -18195,7 +18195,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BD%A0%E6%98%AF%E4%BD%A0%E5%90%83%E5%87%BA%E6%9D%A5%E7%9A%84%EF%BC%9A%E5%90%83%E5%AF%B9%E5%B0%91%E7%94%9F%E7%97%85%EF%BC%8C%E7%97%85%E4%BA%86%E8%BF%99%E6%A0%B7%E5%90%83.webp",
       "rating": "8.7",
       "doubanUrl": "https://book.douban.com/subject/27590675/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=7bb32c305e0c557bbdeab81",
@@ -18209,7 +18209,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E8%AF%B8%E7%97%85%E9%80%80%E6%95%A3%EF%BC%9A%E4%BF%9D%E6%8A%A4%E5%81%A5%E5%BA%B7%E7%9A%84%E5%85%8D%E7%96%AB%E5%8A%9B.webp",
       "rating": "6.9",
       "doubanUrl": "https://book.douban.com/subject/36875795/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=02232fd0813ab8ee1g01728b",
@@ -18237,7 +18237,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E6%98%8E%E5%B9%B4%E6%9B%B4%E5%B9%B4%E8%BD%BB%EF%BC%88%E6%96%B0%E7%89%88%EF%BC%89.webp",
       "rating": "8.1",
       "doubanUrl": "https://book.douban.com/subject/37170044/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=21f322b071600bfc21fbb12",
@@ -18251,7 +18251,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E8%B6%85%E8%B6%8A%E7%99%BE%E5%B2%81%EF%BC%9A%E9%95%BF%E5%AF%BF%E7%9A%84%E7%A7%91%E5%AD%A6%E4%B8%8E%E8%89%BA%E6%9C%AF.webp",
       "rating": "8.4",
       "doubanUrl": "https://book.douban.com/subject/36696538/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=12f326c0813ab8d88g015fdf",
@@ -18265,7 +18265,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BD%8E%E7%A2%B3%E6%B0%B4.webp",
       "rating": "7.8",
       "doubanUrl": "https://book.douban.com/subject/37367718/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=16e32c50813aba461g018746",
@@ -18279,7 +18279,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E7%BB%99%E5%BF%99%E7%A2%8C%E8%80%85%E7%9A%84%E5%81%A5%E5%BA%B7%E7%9F%A5%E8%AF%86(%E5%85%A8%E5%A5%97%E5%85%B18%E5%86%8C).webp",
       "rating": "8.6",
       "doubanUrl": "https://book.douban.com/subject/30246268/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=2c132e0072021aa22c1b9ab",
@@ -18293,7 +18293,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E7%96%97%E6%84%88%E7%9A%84%E9%A5%AE%E9%A3%9F%E4%B8%8E%E6%96%AD%E9%A3%9F%EF%BC%9A%E6%96%B0%E6%97%B6%E4%BB%A3%E7%9A%84%E4%B8%AA%E4%BA%BA%E8%90%A5%E5%85%BB%E5%AD%A6.webp",
       "rating": "8.1",
       "doubanUrl": "https://book.douban.com/subject/36069255/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=60a32840813ab7122g018e43",
@@ -18307,7 +18307,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E8%BF%90%E5%8A%A8%E6%94%B9%E9%80%A0%E5%A4%A7%E8%84%91%EF%BC%9A%E5%8A%A8%E8%B5%B7%E6%9D%A5%E8%83%BD%E8%A7%A3%E5%86%B3%E4%BD%A099%25%E7%9A%84%E5%86%85%E8%80%97.webp",
       "rating": "7.7",
       "doubanUrl": "https://book.douban.com/subject/36418973/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=1f4326e0813ab7e0fg0167ca",
@@ -18321,7 +18321,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E8%8C%83%E5%BF%97%E7%BA%A2%EF%BC%9A%E5%90%83%E7%9A%84%E9%80%89%E6%8B%A9.webp",
       "rating": "7.6",
       "doubanUrl": "https://book.douban.com/subject/35425737/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=3a1329a0727deb783a1977c",
@@ -18335,7 +18335,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E5%90%83%E7%9A%84%E8%90%A5%E5%85%BB%E7%A7%91%E5%AD%A6%E8%A7%82.webp",
       "rating": "8.1",
       "doubanUrl": "https://book.douban.com/subject/1257419/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=c2232810813aba2bdg0145e1",
@@ -18349,7 +18349,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E5%85%8D%E7%96%AB%E5%8A%9B%EF%BC%9A90%25%E7%9A%84%E7%96%BE%E7%97%85%E9%83%BD%E8%83%BD%E9%9D%A0%E5%85%8D%E7%96%AB%E5%8A%9B%E9%A2%84%E9%98%B2.webp",
       "rating": "7.2",
       "doubanUrl": "https://book.douban.com/subject/35514364/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=0f5325b0813ab87c3g010d75",
@@ -18363,7 +18363,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E6%97%A0%E9%99%90%E5%8F%AF%E8%83%BD%E7%9A%84%E8%BA%AB%E4%BD%93.webp",
       "rating": "7.7",
       "doubanUrl": "https://book.douban.com/subject/36779745/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=17032c40813ab939bg011b20",
@@ -18377,7 +18377,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E8%8C%83%E5%BF%97%E7%BA%A2%EF%BC%9A%E5%90%83%E5%87%BA%E5%81%A5%E5%BA%B7%E5%A5%BD%E8%BA%AB%E6%9D%90.webp",
       "rating": "7.6",
       "doubanUrl": "https://book.douban.com/subject/34439461/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=c7832a60813ab7159g013843",
@@ -18391,7 +18391,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E6%88%92%E7%B3%96%EF%BC%9A%E6%94%B9%E5%8F%98%E4%B8%80%E7%94%9F%E7%9A%84%E7%A7%91%E5%AD%A6%E9%A5%AE%E9%A3%9F%E6%B3%95.webp",
       "rating": "7.6",
       "doubanUrl": "https://book.douban.com/subject/35219154/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=9e7326707234165d9e78773",
@@ -18405,7 +18405,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E6%8E%A7%E7%B3%96%E9%9D%A9%E5%91%BD.webp",
       "rating": "7.9",
       "doubanUrl": "https://book.douban.com/subject/36707112/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=819321e0813ab880ag01960c",
@@ -18419,7 +18419,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E8%85%B0%E8%83%8C%E7%BB%B4%E4%BF%AE%E5%B8%88.webp",
       "rating": "9.0",
       "doubanUrl": "https://book.douban.com/subject/27065907/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=c2332c70813ab7157g011108",
@@ -18433,7 +18433,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E5%88%AB%E8%AE%A9%E6%85%A2%E7%97%85%E6%89%BE%E4%B8%8A%E4%BD%A0%EF%BC%9A%E4%BB%80%E4%B9%88%E5%9C%A8%E5%A8%81%E8%83%81%E6%88%91%E4%BB%AC%E7%9A%84%E7%94%9F%E5%91%BD%EF%BC%9F.webp",
       "rating": "6.5",
       "doubanUrl": "https://book.douban.com/subject/37128560/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=635327e0813ab998fg012a57",
@@ -18447,7 +18447,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E5%8C%BB%E5%AD%A6%E8%90%A5%E5%85%BB%E5%AD%A6%EF%BC%88%E7%AC%AC4%E7%89%88%EF%BC%89.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/1420232/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=bff32250729956ebbffc87b",
@@ -18461,7 +18461,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E5%85%BB%E7%94%9F%E6%9C%AF.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/3375088/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=a3f32a10813abb286g013b2f",
@@ -18475,7 +18475,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E8%82%BA%E7%99%8C%E3%80%80%E7%9C%9F%E7%9B%B8%EF%BC%9A%E6%9D%A5%E8%87%AA%E8%83%B8%E5%A4%96%E7%A7%91%E5%8C%BB%E7%94%9F%E7%9A%84%E8%82%BA%E8%85%91%E4%B9%8B%E8%A8%80.webp",
       "rating": "6.0",
       "doubanUrl": "https://book.douban.com/subject/35113422/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=1e032880813ab6f20g017860",
@@ -18489,7 +18489,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E7%99%8C%E7%97%87%C2%B7%E7%9C%9F%E7%9B%B8%EF%BC%9A%E5%8C%BB%E7%94%9F%E4%B9%9F%E5%9C%A8%E8%AF%BB.webp",
       "rating": "8.8",
       "doubanUrl": "https://book.douban.com/subject/26592648/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=060324d05d02860604fde94",
@@ -18503,7 +18503,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E7%82%8E%E7%97%87%EF%BC%9A%E9%A3%9F%E7%89%A9%E3%80%81%E5%BE%AE%E7%94%9F%E7%89%A9%E5%92%8C%E7%96%BE%E7%97%85%E7%9A%84%E6%95%85%E4%BA%8B.webp",
       "rating": "7.5",
       "doubanUrl": "https://book.douban.com/subject/37106840/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=bf532940813aba1ddg01345a",
@@ -18517,7 +18517,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E6%95%91%E5%91%BD%E9%A5%AE%E9%A3%9F3%EF%BC%9A%E8%90%A5%E5%85%BB%E5%AD%A6%E7%9A%84%E6%9C%AA%E6%9D%A5.webp",
       "rating": "6.8",
       "doubanUrl": "https://book.douban.com/subject/36278442/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=2d732f80813ab774eg018d2e",
@@ -18531,7 +18531,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E9%A5%AE%E9%A3%9F%E7%9A%84%E8%BF%B7%E6%80%9D.webp",
       "rating": "7.8",
       "doubanUrl": "https://book.douban.com/subject/36976432/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=3a0324907198b6353a00148",
@@ -18545,7 +18545,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E5%81%9A%E8%87%AA%E5%B7%B1%E7%9A%84%E8%90%A5%E5%85%BB%E5%8C%BB%E7%94%9F.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/5403163/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=47a32490813ab964eg01711f",
@@ -18559,7 +18559,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E6%8A%97%E7%82%8E%E9%A3%9F%E7%89%A9.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/36427617/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=73d32990813ab7de2g018ff4",
@@ -18573,7 +18573,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E6%8E%A7%E7%B3%96%E9%99%8D%E5%8E%8B%E5%87%8F%E8%84%82%E9%A3%9F%E8%B0%B1.webp",
       "rating": "9.0",
       "doubanUrl": "https://book.douban.com/subject/36186285/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=c7f32d60813ab7d47g016ceb",
@@ -18587,7 +18587,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E5%85%BB%E5%A5%BD%E8%84%BE%E8%83%83%E4%B8%8D%E7%94%9F%E7%97%85.webp",
       "rating": "7.0",
       "doubanUrl": "https://book.douban.com/subject/26866091/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=aa332450718c77f3aa3e88e",
@@ -18601,7 +18601,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E7%89%99%E9%BD%BF%E5%81%A5%E5%BA%B7%E4%B8%8E%E5%8F%A3%E8%85%94%E4%BF%9D%E5%81%A5%E6%89%8B%E5%86%8C.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/36769754/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=f1532f807299588bf15b63f",
@@ -18615,7 +18615,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E6%95%88%E7%8E%87%E8%84%91%E7%A7%91%E5%AD%A6%EF%BC%9A%E5%8D%93%E6%9C%89%E6%88%90%E6%95%88%E5%9C%B0%E5%AE%8C%E6%88%90%E6%AF%8F%E4%B8%80%E9%A1%B9%E5%B7%A5%E4%BD%9C.webp",
       "rating": "8.6",
       "doubanUrl": "https://book.douban.com/subject/35688547/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=e4b32a4072898be1e4ba7ec",
@@ -18629,7 +18629,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E8%BA%AB%E4%BD%93%E9%87%8D%E7%BD%AE%EF%BC%9A50%2B%E4%BA%BA%E7%BE%A4%E9%80%86%E9%BE%84%E5%81%A5%E5%BA%B7%E6%B3%95%E5%88%99.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/36710416/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=53732a60813ab9e0ag015fef",
@@ -18643,7 +18643,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E6%95%91%E5%91%BD%EF%BC%8C%E5%85%B3%E9%94%AE%E6%97%B6%E5%88%BB%E7%9A%84%E6%8C%87%E5%8D%97%E4%B9%A6%EF%BC%88%E5%A5%97%E8%A3%85%E5%85%A85%E5%86%8C%EF%BC%89.webp",
       "rating": "8.0",
       "doubanUrl": "https://book.douban.com/subject/26817987/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=4b7321f071bbafc54b73a3f",
@@ -18657,7 +18657,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E4%B8%AD%E9%87%8C%E5%B7%B4%E4%BA%BA%EF%BC%9A%E6%B1%82%E5%8C%BB%E4%B8%8D%E5%A6%82%E6%B1%82%E5%B7%B1%EF%BC%88%E5%85%A8%E4%BA%8C%E5%86%8C%EF%BC%89.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/6825633/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=366320a0813ab6de7g015469",
@@ -18671,7 +18671,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E5%90%AC%E8%BA%AB%E4%BD%93%E7%9A%84%E8%AF%9D.webp",
       "rating": "6.7",
       "doubanUrl": "https://book.douban.com/subject/35767813/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=bce320d0813ab6dc2g011ae7",
@@ -18685,7 +18685,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E5%8C%BB%E7%9B%AE%E4%BA%86%E7%84%B6.webp",
       "rating": "8.2",
       "doubanUrl": "https://book.douban.com/subject/33379178/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=a90323b0717f59a8a90782a",
@@ -18699,7 +18699,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E6%8A%97%E8%80%81%E7%94%9F%E6%B4%BB.webp",
       "rating": "6.7",
       "doubanUrl": "https://book.douban.com/subject/36954421/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=12a327b0813ab8fc2g016092",
@@ -18713,7 +18713,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BA%BA%E4%B8%BA%E4%BB%80%E4%B9%88%E4%BC%9A%E7%94%9F%E7%97%85.webp",
       "rating": "7.7",
       "doubanUrl": "https://book.douban.com/subject/35858210/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=93a32790813ab7155g015262",
@@ -18727,7 +18727,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E8%84%91%E5%AD%90%E4%B8%8D%E4%BC%9A%E5%A5%BD%E5%A5%BD%E7%9D%A1.webp",
       "rating": "7.3",
       "doubanUrl": "https://book.douban.com/subject/35510975/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=50b321707259fe9d50b8569",
@@ -18741,7 +18741,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E8%90%A5%E5%85%BB%E5%9C%A3%E7%BB%8F.webp",
       "rating": "7.5",
       "doubanUrl": "https://book.douban.com/subject/30187990/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=7b032730813ab70afg0109a6",
@@ -18755,7 +18755,7 @@
       "categories": [
         "健康与活力"
       ],
-      "cover": null,
+      "cover": "covers/%E5%85%BB%E5%A5%BD%E8%82%BE%20%E5%B9%B4%E8%BD%BB20%E5%B2%81.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/31024036/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=d94322f07159fb29d94bd2c",
