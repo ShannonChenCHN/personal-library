@@ -29,6 +29,7 @@ const COVER_OVERRIDES = new Map([
   ['活出最乐观的自己.webp', 'reczz28dMtlyBH8K'],
   ['我们内心的冲突.webp', 'reczz28dMtlyCI6D'],
   ['自卑与超越.webp', 'reczz28dMtlyBKKQ'],
+  ['写作是门手艺.webp', 'reczz28dMtooiYfW'],
 ]);
 const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const coversDirectory = resolve(projectRoot, 'public/covers');
