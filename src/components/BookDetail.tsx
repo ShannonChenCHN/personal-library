@@ -52,29 +52,35 @@ export function BookDetail({ book, onClose }: BookDetailProps) {
           <h2 id="book-dialog-title">{book.title}</h2>
           <p className="book-dialog__author">{book.author ?? '作者不详'}</p>
           {rating !== null ? (
-            <div className="book-dialog__rating">
-              {book.doubanUrl ? (
-                <a
-                  className="book-dialog__rating-source book-dialog__rating-source--link"
-                  href={book.doubanUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  title="在豆瓣查看"
-                >
-                  <img className="brand-icon" src="icons/douban.png" alt="" width="16" height="16" />
-                  <span>豆瓣评分</span>
-                </a>
-              ) : (
+            book.doubanUrl ? (
+              <a
+                className="book-dialog__rating book-dialog__rating--link"
+                href={book.doubanUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                title="在豆瓣查看"
+              >
                 <span className="book-dialog__rating-source">
                   <img className="brand-icon" src="icons/douban.png" alt="" width="16" height="16" />
                   <span>豆瓣评分</span>
                 </span>
-              )}
-              <div className="book-dialog__rating-score">
-                <RatingStars rating={rating} />
-                <strong>{book.rating}</strong>
+                <span className="book-dialog__rating-score">
+                  <RatingStars rating={rating} />
+                  <strong>{book.rating}</strong>
+                </span>
+              </a>
+            ) : (
+              <div className="book-dialog__rating">
+                <span className="book-dialog__rating-source">
+                  <img className="brand-icon" src="icons/douban.png" alt="" width="16" height="16" />
+                  <span>豆瓣评分</span>
+                </span>
+                <span className="book-dialog__rating-score">
+                  <RatingStars rating={rating} />
+                  <strong>{book.rating}</strong>
+                </span>
               </div>
-            </div>
+            )
           ) : (
             <p className="book-dialog__rating-empty">暂无豆瓣评分</p>
           )}

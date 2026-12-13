@@ -466,7 +466,13 @@ select:disabled {
   text-decoration: none;
 }
 
-.book-dialog__rating-source--link:hover {
+.book-dialog__rating--link {
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.book-dialog__rating--link:hover .book-dialog__rating-source {
   color: #007722;
 }
 
