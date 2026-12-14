@@ -136,12 +136,18 @@ select:disabled {
   cursor: pointer;
 }
 
+/* 下拉框宽度贴合选项内容，避免右侧箭头被拉得过远 */
+.category-field,
+.rating-field {
+  flex: 0 0 auto;
+}
+
 .category-field {
-  width: min(290px, 38vw);
+  max-width: min(290px, 38vw);
 }
 
 .rating-field {
-  width: min(210px, 28vw);
+  max-width: min(210px, 28vw);
 }
 
 .category-field select,
