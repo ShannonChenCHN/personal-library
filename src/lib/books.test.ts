@@ -10,6 +10,7 @@ import {
   normalizeLibrary,
   parseRating,
   UNCATEGORIZED,
+  UNRATED,
 } from './books';
 import type { Book } from '../types';
 
@@ -140,6 +141,11 @@ describe('filterBooks 评分档位', () => {
     expect(filterBooks(tieredBooks, '', ALL_CATEGORIES, 'great').map((book) => book.id)).toEqual(['great']);
     expect(filterBooks(tieredBooks, '', ALL_CATEGORIES, 'low').map((book) => book.id)).toEqual(['low']);
     expect(filterBooks(tieredBooks, '', ALL_CATEGORIES, 'good')).toEqual([]);
+  });
+
+  it('支持筛选暂无评分的书籍', () => {
+    expect(filterBooks(tieredBooks, '', ALL_CATEGORIES, UNRATED).map((book) => book.id)).toEqual(['none']);
+    expect(filterBooks(tieredBooks, '高分', ALL_CATEGORIES, UNRATED)).toEqual([]);
   });
 
   it('与关键词条件叠加', () => {

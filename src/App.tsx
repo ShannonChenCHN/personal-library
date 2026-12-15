@@ -6,11 +6,14 @@ import {
   ALL_RATINGS,
   filterBooks,
   getCategoryOptions,
+  getRatingTier,
   getRatingTierOptions,
   normalizeLibrary,
   UNCATEGORIZED,
+  UNRATED,
 } from './lib/books';
-import type { Book, RatingTierId } from './types';
+import type { RatingFilter } from './lib/books';
+import type { Book } from './types';
 
 const PAGE_SIZE = 60;
 type LoadStatus = 'loading' | 'ready' | 'error';
@@ -21,7 +24,7 @@ export default function App() {
   const [reloadKey, setReloadKey] = useState(0);
   const [query, setQuery] = useState('');
   const [category, setCategory] = useState(ALL_CATEGORIES);
-  const [ratingTier, setRatingTier] = useState<RatingTierId | typeof ALL_RATINGS>(ALL_RATINGS);
+  const [ratingTier, setRatingTier] = useState<RatingFilter>(ALL_RATINGS);
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
   const [selectedId, setSelectedId] = useState<string | null>(null);
 
@@ -72,6 +75,8 @@ export default function App() {
   const selectedBook = selectedId ? books.find((book) => book.id === selectedId) : undefined;
   const hasUncategorized = books.some((book) => book.categories.length === 0);
   const uncategorizedCount = categoryCountSource.filter((book) => book.categories.length === 0).length;
+  const hasUnrated = books.some((book) => getRatingTier(book.rating) === null);
+  const unratedCount = ratingTierCountSource.filter((book) => getRatingTier(book.rating) === null).length;
   const hasFilters =
     Boolean(query.trim()) || category !== ALL_CATEGORIES || ratingTier !== ALL_RATINGS;
   const remaining = Math.max(filteredBooks.length - visibleBooks.length, 0);
@@ -86,7 +91,7 @@ export default function App() {
     setVisibleCount(PAGE_SIZE);
   }
 
-  function updateRatingTier(value: RatingTierId | typeof ALL_RATINGS) {
+  function updateRatingTier(value: RatingFilter) {
     setRatingTier(value);
     setVisibleCount(PAGE_SIZE);
   }
@@ -140,7 +145,7 @@ export default function App() {
             <span className="sr-only">按豆瓣评分档位筛选</span>
             <select
               value={ratingTier}
-              onChange={(event) => updateRatingTier(event.target.value as RatingTierId | typeof ALL_RATINGS)}
+              onChange={(event) => updateRatingTier(event.target.value as RatingFilter)}
               disabled={status !== 'ready'}
             >
               <option value={ALL_RATINGS}>全部评分</option>
@@ -149,6 +154,7 @@ export default function App() {
                   {option.label}（{option.count}）
                 </option>
               ))}
+              {hasUnrated && <option value={UNRATED}>暂无评分（{unratedCount}）</option>}
             </select>
           </label>
         </div>

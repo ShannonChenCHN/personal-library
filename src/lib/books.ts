@@ -3,6 +3,7 @@ import type { Book, CategoryOption, RawBook, RatingTierId, RatingTierOption } fr
 export const ALL_CATEGORIES = '';
 export const UNCATEGORIZED = '__uncategorized__';
 export const ALL_RATINGS = '';
+export const UNRATED = '__unrated__';
 
 interface RatingTierDefinition {
   id: RatingTierId;
@@ -18,6 +19,9 @@ export const RATING_TIERS: RatingTierDefinition[] = [
   { id: 'fair', label: '7.0–7.9 分', min: 7 },
   { id: 'low', label: '7.0 分以下', min: -Infinity },
 ];
+
+// 分档之外还需支持「暂无评分」，与分类筛选里的「未分类」对应
+export type RatingFilter = RatingTierId | typeof ALL_RATINGS | typeof UNRATED;
 
 function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === 'object' && value !== null && !Array.isArray(value);
@@ -126,7 +130,7 @@ export function filterBooks(
   books: Book[],
   query: string,
   category: string,
-  ratingTier: RatingTierId | typeof ALL_RATINGS = ALL_RATINGS,
+  ratingTier: RatingFilter = ALL_RATINGS,
 ): Book[] {
   const keyword = normalizeSearchText(query);
 
@@ -134,7 +138,9 @@ export function filterBooks(
     const categoryMatches =
       category === ALL_CATEGORIES ||
       (category === UNCATEGORIZED ? book.categories.length === 0 : book.categories.includes(category));
-    const ratingMatches = ratingTier === ALL_RATINGS || getRatingTier(book.rating) === ratingTier;
+    const tier = getRatingTier(book.rating);
+    const ratingMatches =
+      ratingTier === ALL_RATINGS || (ratingTier === UNRATED ? tier === null : tier === ratingTier);
 
     if (!categoryMatches || !ratingMatches) return false;
     if (!keyword) return true;
