@@ -30,6 +30,8 @@ const COVER_OVERRIDES = new Map([
   ['我们内心的冲突.webp', 'reczz28dMtlyCI6D'],
   ['自卑与超越.webp', 'reczz28dMtlyBKKQ'],
   ['写作是门手艺.webp', 'reczz28dMtooiYfW'],
+  // 同名但作者不同：封面为 [美]卡丽·莱恩《一人公司》
+  ['一人公司.webp', 'reczz28hUXWpfk7G'],
 ]);
 const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const coversDirectory = resolve(projectRoot, 'public/covers');
