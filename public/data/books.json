@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T14:33:09.946Z",
+  "generatedAt": "2026-12-18T14:38:26.515Z",
   "total": 1629,
   "books": [
     {
@@ -3299,7 +3299,7 @@
       "categories": [
         "教育"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BB%80%E4%B9%88%E6%98%AF%E6%95%99%E8%82%B2.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/35632737/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=1ff327f0813ab7b9bg0149a7",
@@ -3313,7 +3313,7 @@
       "categories": [
         "教育"
       ],
-      "cover": null,
+      "cover": "covers/%E5%A5%BD%E5%A6%88%E5%A6%88%E8%83%9C%E8%BF%87%E5%A5%BD%E8%80%81%E5%B8%882%EF%BC%9A%E8%87%AA%E7%94%B1%E7%9A%84%E5%AD%A9%E5%AD%90%E6%9C%80%E8%87%AA%E8%A7%89.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/30764209/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=14832c705cc83d148b59e92",
@@ -3327,7 +3327,7 @@
       "categories": [
         "教育"
       ],
-      "cover": null,
+      "cover": "covers/%E5%9F%B9%E5%85%BB%E9%AB%98%E6%83%85%E5%95%86%E7%9A%84%E5%AD%A9%E5%AD%90.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/36538650/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=417324505ae275417041b2f",
@@ -3341,7 +3341,7 @@
       "categories": [
         "教育"
       ],
-      "cover": null,
+      "cover": "covers/%E7%9C%8B%E8%A7%81%E5%AD%A9%E5%AD%90.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/37559566/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=55932970813ab8237g0121c3",
@@ -3355,7 +3355,7 @@
       "categories": [
         "教育"
       ],
-      "cover": null,
+      "cover": "covers/%E6%B8%B8%E6%88%8F%E5%A4%A9%E6%80%A7%EF%BC%9A%E4%B8%BA%E4%BB%80%E4%B9%88%E7%88%B1%E7%8E%A9%E7%9A%84%E5%AD%A9%E5%AD%90%E6%9B%B4%E8%81%AA%E6%98%8E.webp",
       "rating": "8.2",
       "doubanUrl": "https://book.douban.com/subject/35508721/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=0453237072517cbb0458384",
@@ -3369,7 +3369,7 @@
       "categories": [
         "教育"
       ],
-      "cover": null,
+      "cover": "covers/%E7%88%B6%E6%AF%8D%EF%BC%9A%E6%8C%91%E6%88%98%EF%BC%88%E6%9E%9C%E9%BA%A6%E7%BB%8F%E5%85%B8%EF%BC%89.webp",
       "rating": "7.5",
       "doubanUrl": "https://book.douban.com/subject/37291037/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=e5e32830813ab9c73g014418",
@@ -3383,7 +3383,7 @@
       "categories": [
         "教育"
       ],
-      "cover": null,
+      "cover": "covers/%E6%AD%A3%E5%BF%B5%E6%95%99%E5%85%BB%EF%BC%9A%E5%A6%82%E4%BD%95%E4%B8%8D%E7%84%A6%E8%99%91%E3%80%81%E4%B8%8D%E5%86%85%E8%80%97%E5%9C%B0%E4%B8%8E%E5%AD%A9%E5%AD%90%E7%9B%B8%E5%A4%84.webp",
       "rating": "8.7",
       "doubanUrl": "https://book.douban.com/subject/35941962/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=048327f0813ab6f97g015feb",
@@ -3397,7 +3397,7 @@
       "categories": [
         "教育"
       ],
-      "cover": null,
+      "cover": "covers/%E6%95%99%E8%82%B2%E7%9A%84%E5%B8%B8%E8%AF%86.webp",
       "rating": "5.2",
       "doubanUrl": "https://book.douban.com/subject/35217113/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=dad32820720cfea9dad0fba",
@@ -3411,7 +3411,7 @@
       "categories": [
         "教育"
       ],
-      "cover": null,
+      "cover": "covers/%E5%BF%83%E7%90%86%E8%90%A5%E5%85%BB%EF%BC%9A%E6%9E%97%E6%96%87%E9%87%87%E5%8D%9A%E5%A3%AB%E7%9A%84%E4%BA%B2%E5%AD%90%E6%95%99%E8%82%B2%E8%AF%BE.webp",
       "rating": "8.6",
       "doubanUrl": "https://book.douban.com/subject/26705662/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=49e32360717f288b49e15fe",
@@ -3425,7 +3425,7 @@
       "categories": [
         "教育"
       ],
-      "cover": null,
+      "cover": "covers/%E6%B8%B8%E6%88%8F%E5%8A%9B%EF%BC%9A%E7%AC%91%E5%A3%B0%EF%BC%8C%E6%BF%80%E6%B4%BB%E5%AD%A9%E5%AD%90%E5%A4%A9%E6%80%A7%E4%B8%AD%E7%9A%84%E5%90%88%E4%BD%9C%E4%B8%8E%E5%8B%87%E6%B0%94.webp",
       "rating": "8.7",
       "doubanUrl": "https://book.douban.com/subject/35879908/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=95a32e30729e73e895aa88d",
@@ -3439,7 +3439,7 @@
       "categories": [
         "教育"
       ],
-      "cover": null,
+      "cover": "covers/%E6%95%99%E8%82%B2%E4%B8%8E%E7%BE%8E%E5%A5%BD%E7%94%9F%E6%B4%BB.webp",
       "rating": "8.5",
       "doubanUrl": "https://book.douban.com/subject/35321905/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=09432ae071df7725094d0a4",
@@ -3453,7 +3453,7 @@
       "categories": [
         "教育"
       ],
-      "cover": null,
+      "cover": "covers/%E5%AD%A9%E5%AD%90%EF%BC%9A%E6%8C%91%E6%88%98.webp",
       "rating": "9.1",
       "doubanUrl": "https://book.douban.com/subject/35200665/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=3a532dc0813aba836g017081",
@@ -3467,7 +3467,7 @@
       "categories": [
         "教育"
       ],
-      "cover": null,
+      "cover": "covers/%E8%AF%BB%E6%87%82%E5%AD%A9%E5%AD%90%E7%9A%84%E6%83%85%E7%BB%AA%EF%BC%88%E5%8D%87%E7%BA%A7%E7%89%88%EF%BC%89.webp",
       "rating": "8.4",
       "doubanUrl": "https://book.douban.com/subject/35068392/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=6d7324f0813abb1abg013ec1",
@@ -3481,7 +3481,7 @@
       "categories": [
         "教育"
       ],
-      "cover": null,
+      "cover": "covers/%E6%84%BF%E4%BD%A0%E6%85%A2%E6%85%A2%E9%95%BF%E5%A4%A7.webp",
       "rating": "8.2",
       "doubanUrl": "https://book.douban.com/subject/27593934/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=83632cf0813ab81a5g0198a8",
@@ -3495,7 +3495,7 @@
       "categories": [
         "教育"
       ],
-      "cover": null,
+      "cover": "covers/%E7%88%B1%E4%B8%8E%E6%94%BE%E6%89%8B.webp",
       "rating": "8.2",
       "doubanUrl": "https://book.douban.com/subject/35081478/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=184327a071e70ebb1843340",
@@ -3551,7 +3551,7 @@
       "categories": [
         "历史·哲学·社会学"
       ],
-      "cover": null,
+      "cover": "covers/%E4%B8%AD%E5%9B%BD%E5%8E%86%E4%BB%A3%E6%94%BF%E6%B2%BB%E5%BE%97%E5%A4%B1.webp",
       "rating": "9.2",
       "doubanUrl": "https://book.douban.com/subject/1003479/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=ffa323707166ef00ffa7080",
@@ -3565,7 +3565,7 @@
       "categories": [
         "历史·哲学·社会学"
       ],
-      "cover": null,
+      "cover": "covers/%E5%85%89%E8%8D%A3%E4%B8%8E%E6%A2%A6%E6%83%B3%EF%BC%88%E5%85%A8%E5%9B%9B%E5%86%8C%EF%BC%89.webp",
       "rating": "8.9",
       "doubanUrl": "https://book.douban.com/subject/1005492/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=7d03234059b3ef7d008dc6c",
@@ -3579,7 +3579,7 @@
       "categories": [
         "历史·哲学·社会学"
       ],
-      "cover": null,
+      "cover": "covers/%E5%8D%81%E4%B8%89%E9%82%803%EF%BC%9A%E6%88%91%E4%BB%AC%E9%83%BD%E5%9C%A8%E7%BB%99%E5%A4%A7%E9%97%AE%E9%A2%98%E5%81%9A%E6%B3%A8%E8%84%9A.webp",
       "rating": "8.6",
       "doubanUrl": "https://book.douban.com/subject/35253765/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=92832720813ab7b6eg0181e2",
@@ -3593,7 +3593,7 @@
       "categories": [
         "历史·哲学·社会学"
       ],
-      "cover": null,
+      "cover": "covers/%E6%8A%8A%E8%87%AA%E5%B7%B1%E4%BD%9C%E4%B8%BA%E6%96%B9%E6%B3%95.webp",
       "rating": "8.3",
       "doubanUrl": "https://book.douban.com/subject/35092383/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=d7532f80813ab680cg012708",
@@ -3607,7 +3607,7 @@
       "categories": [
         "历史·哲学·社会学"
       ],
-      "cover": null,
+      "cover": "covers/%E5%A4%A7%E5%9B%BD%E7%9A%84%E5%85%B4%E8%A1%B0%EF%BC%88%E4%B8%8A%EF%BC%89%EF%BC%9A1500-2000%E5%B9%B4%E7%9A%84%E7%BB%8F%E6%B5%8E%E5%8F%98%E9%9D%A9%E4%B8%8E%E5%86%9B%E4%BA%8B%E5%86%B2%E7%AA%81.webp",
       "rating": "8.0",
       "doubanUrl": "https://book.douban.com/subject/20480829/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=f3b3200059351af3bc61298",
@@ -3621,7 +3621,7 @@
       "categories": [
         "历史·哲学·社会学"
       ],
-      "cover": null,
+      "cover": "covers/%E8%A5%BF%E6%96%B9%E5%93%B2%E5%AD%A6%E5%8F%B2.webp",
       "rating": "8.5",
       "doubanUrl": "https://book.douban.com/subject/2283920/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=70932ef0813ab9e31g013ae2",
@@ -3635,7 +3635,7 @@
       "categories": [
         "历史·哲学·社会学"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BD%A0%E4%B8%80%E5%AE%9A%E7%88%B1%E8%AF%BB%E7%9A%84%E6%9E%81%E7%AE%80%E6%AC%A7%E6%B4%B2%E5%8F%B2.webp",
       "rating": "8.1",
       "doubanUrl": "https://book.douban.com/subject/34663236/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=d1332a305988d0d13743ece",
@@ -3649,7 +3649,7 @@
       "categories": [
         "历史·哲学·社会学"
       ],
-      "cover": null,
+      "cover": "covers/%E4%B8%AD%E5%9B%BD%E5%8F%B2%E7%BA%B2.webp",
       "rating": "9.1",
       "doubanUrl": "https://book.douban.com/subject/1055347/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=c38325305c5591c38baf62d",
@@ -3677,7 +3677,7 @@
       "categories": [
         "历史·哲学·社会学"
       ],
-      "cover": null,
+      "cover": "covers/%E4%B8%96%E7%95%8C%E4%B8%8A%E6%9C%80%E5%B9%B8%E8%BF%90%E7%9A%84%E4%BA%BA.webp",
       "rating": "8.8",
       "doubanUrl": "https://book.douban.com/subject/36377480/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=9ad32f80813ab7a98g011af1",
