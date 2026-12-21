@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T13:49:27.890Z",
+  "generatedAt": "2026-12-21T12:38:41.426Z",
   "total": 1629,
   "books": [
     {
@@ -1451,7 +1451,7 @@
       "categories": [
         "政治·经济·金融"
       ],
-      "cover": null,
+      "cover": "covers/%E6%96%87%E6%98%8E%E7%9A%84%E5%86%B2%E7%AA%81%E4%B8%8E%E4%B8%96%E7%95%8C%E7%A7%A9%E5%BA%8F%E7%9A%84%E9%87%8D%E5%BB%BA.webp",
       "rating": "8.8",
       "doubanUrl": "https://book.douban.com/subject/21325858/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=6f732f70813ab6c3fg014604",
@@ -4167,7 +4167,7 @@
       "categories": [
         "历史·哲学·社会学"
       ],
-      "cover": null,
+      "cover": "covers/%E8%A1%80%E9%85%AC%E5%AE%9A%E5%BE%8B%EF%BC%9A%E4%B8%AD%E5%9B%BD%E5%8E%86%E5%8F%B2%E4%B8%AD%E7%9A%84%E7%94%9F%E5%AD%98%E6%B8%B8%E6%88%8F.webp",
       "rating": "8.2",
       "doubanUrl": "https://book.douban.com/subject/1006560/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=8d4328f05c90ef8d48685a7",
@@ -17607,7 +17607,7 @@
       "categories": [
         "地理人文"
       ],
-      "cover": null,
+      "cover": "covers/%E4%BA%BA%E9%97%B4%E6%9D%AD%E5%B7%9E%EF%BC%9A%E6%88%91%E4%B8%8E%E4%B8%80%E5%BA%A7%E5%9F%8E%E5%B8%82%E7%9A%84%E8%AE%B0%E5%BF%86.webp",
       "rating": "7.8",
       "doubanUrl": "https://book.douban.com/subject/35678114/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=34e329a0727cf3ef34ec1a5",
@@ -17621,7 +17621,7 @@
       "categories": [
         "地理人文"
       ],
-      "cover": null,
+      "cover": "covers/%E5%A4%B1%E8%90%BD%E7%9A%84%E5%8D%AB%E6%98%9F%20_%20%E6%B7%B1%E5%85%A5%E4%B8%AD%E4%BA%9A%E5%A4%A7%E9%99%86%E7%9A%84%E6%97%85%E7%A8%8B.webp",
       "rating": "8.6",
       "doubanUrl": "https://book.douban.com/subject/35025453/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=40532350813ab814ag014f54",
@@ -17635,7 +17635,7 @@
       "categories": [
         "地理人文"
       ],
-      "cover": null,
+      "cover": "covers/%E7%8E%AF%E7%90%83%E5%9B%BD%E5%AE%B6%E5%9C%B0%E7%90%86%E7%99%BE%E7%A7%91%E5%85%A8%E4%B9%A6%EF%BC%9A%E4%BA%9A%E6%B4%B23.webp",
       "rating": "6.2",
       "doubanUrl": "https://book.douban.com/subject/26887821/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=d6032780719d6fedd60097d",
@@ -17649,7 +17649,7 @@
       "categories": [
         "地理人文"
       ],
-      "cover": null,
+      "cover": "covers/%E7%8E%AF%E7%90%83%E5%9B%BD%E5%AE%B6%E5%9C%B0%E7%90%86%E7%99%BE%E7%A7%91%E5%85%A8%E4%B9%A6%EF%BC%9A%E5%8D%97%E7%BE%8E%E6%B4%B2%E3%80%81%E4%B8%A4%E6%9E%81%E5%9C%B0%E5%8C%BA.webp",
       "rating": "6.2",
       "doubanUrl": "https://book.douban.com/subject/26887821/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=07a32ac0719d6fe507ae9bd",
@@ -17663,7 +17663,7 @@
       "categories": [
         "地理人文"
       ],
-      "cover": null,
+      "cover": "covers/%E7%8E%AF%E7%90%83%E5%9B%BD%E5%AE%B6%E5%9C%B0%E7%90%86%E7%99%BE%E7%A7%91%E5%85%A8%E4%B9%A6%EF%BC%9A%E5%8C%97%E7%BE%8E%E6%B4%B2.webp",
       "rating": "6.2",
       "doubanUrl": "https://book.douban.com/subject/26887821/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=081327b0719d6fe70815708",
@@ -22745,7 +22745,7 @@
       "categories": [
         "生活·散文·随笔·故事"
       ],
-      "cover": null,
+      "cover": "covers/%E4%B8%96%E4%B8%8A%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E6%9C%89%E5%9B%BE%E4%B9%A6%E9%A6%86%EF%BC%88%E5%BE%AE%E4%BF%A1%E8%AF%BB%E4%B9%A6%E7%89%B9%E5%88%AB%E7%89%88%EF%BC%89.webp",
       "rating": "8.7",
       "doubanUrl": "https://book.douban.com/subject/36593622/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=8df32450813aba2fcg014514",
@@ -22759,7 +22759,7 @@
       "categories": [
         "生活·散文·随笔·故事"
       ],
-      "cover": null,
+      "cover": "covers/%E7%89%A7%E7%BE%8A%E5%B0%91%E5%B9%B4%E5%A5%87%E5%B9%BB%E4%B9%8B%E6%97%85.webp",
       "rating": null,
       "doubanUrl": "https://book.douban.com/subject/3688591/",
       "wereadUrl": "https://weread.qq.com/book-detail?type=1&v=7c932dd05b71537c9f3404d",
